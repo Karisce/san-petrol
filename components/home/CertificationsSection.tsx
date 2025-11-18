@@ -1,8 +1,8 @@
 'use client'
 
-import React from 'react'
-import { Shield, CheckCircle2 } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { CheckCircle2, Shield } from 'lucide-react'
+import React from 'react'
 
 /**
  * CertificationsSection Component

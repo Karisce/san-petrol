@@ -1,11 +1,11 @@
 import 'styles/tailwind.css'
 import { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
-import TopBanner from 'components/zapier/TopBanner'
-import Header from 'components/zapier/Header'
-import Footer from 'components/common/Footer'
-import { generateOrganizationSchema } from '@/lib/metadata'
 import { CONTACT_INFO } from '@/constants'
+import { generateOrganizationSchema } from '@/lib/metadata'
+import Footer from 'components/common/Footer'
+import Header from 'components/zapier/Header'
+import TopBanner from 'components/zapier/TopBanner'
 
 // Load Inter font
 const inter = Inter({

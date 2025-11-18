@@ -1,9 +1,9 @@
 'use client'
 
-import React, { useState } from 'react'
+import { XCircle as _XCircle, AlertCircle, BarChart3, CheckCircle2, Clock, Cookie, Eye, Mail, Settings, Shield, Target } from 'lucide-react'
+import type { Metadata as _Metadata } from 'next'
 import Link from 'next/link'
-import { Cookie, Shield, Eye, Target, BarChart3, Settings, CheckCircle2, XCircle, Clock, Mail, AlertCircle } from 'lucide-react'
-import type { Metadata } from 'next'
+import React, { useState } from 'react'
 
 const cookieTypes = [
   {
@@ -377,7 +377,7 @@ export default function CookiesPage() {
 
             <div className="rounded-xl border border-header-border bg-white p-6">
               <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-teal-100 to-teal-50">
-                <Toggle size={20} className="text-header-accent" />
+                <Settings size={20} className="text-header-accent" />
               </div>
               <h3 className="mb-3 text-lg font-bold text-header-text">Panel de Preferencias</h3>
               <p className="mb-4 text-sm text-header-text-secondary">

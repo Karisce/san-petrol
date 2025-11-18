@@ -1,6 +1,6 @@
+import { Box, Building2, Droplet, FileCheck, Gauge, Grid3x3, HardHat, Leaf, Shield, Target, Thermometer, Truck, Wrench, Zap } from 'lucide-react'
 import React from 'react'
-import { Gauge, Wrench, HardHat, Shield, FileCheck, Target, Building2, Droplet, Zap, Truck, Thermometer, Box, Tool, Leaf, Grid3x3 } from 'lucide-react'
-import { PageHero, CardGrid, FeatureCard } from '@/components/common'
+import { CardGrid, FeatureCard, PageHero } from '@/components/common'
 import { generateMetadata as genMeta } from '@/lib/metadata'
 
 export const metadata = genMeta({
@@ -115,7 +115,7 @@ const services = [
     title: 'Herramientas de Completación',
     description: 'Empacadores, camisas deslizables y mandriles para terminación',
     href: '/services/completion-tools',
-    icon: Tool,
+    icon: Wrench,
     features: ['Empacadores PCS5/PCS8', 'Camisas deslizables', 'Mandriles excéntricos'],
   },
   {

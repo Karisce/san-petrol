@@ -1,20 +1,20 @@
 'use client'
 
-import React, { useState } from 'react'
-import Link from 'next/link'
 import {
-  ClipboardCheck,
-  Shield,
-  GraduationCap,
   ArrowRight,
-  Clock,
-  CheckCircle2,
   Calendar,
+  CheckCircle2,
+  ClipboardCheck,
+  Clock,
   FileText,
+  GraduationCap,
+  Shield,
   Users,
   Zap
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import Link from 'next/link'
+import React, { useState } from 'react'
 
 /**
  * QuickAccessSection Component
@@ -130,8 +130,8 @@ const services: ServiceDetail[] = [
 ]
 
 export default function QuickAccessSection(): React.ReactElement {
-  const [selectedService, setSelectedService] = useState<string>(services[0].id)
-  const activeService = services.find(s => s.id === selectedService) || services[0]
+  const [selectedService, setSelectedService] = useState<string>(services[0]!.id)
+  const activeService = services.find(s => s.id === selectedService) || services[0]!
   const ServiceIcon = activeService.icon
 
   return (

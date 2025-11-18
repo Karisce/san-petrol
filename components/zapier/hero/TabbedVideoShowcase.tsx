@@ -1,9 +1,9 @@
 'use client'
 
-import React, { useState } from 'react'
+import { ArrowLeft, ArrowRight, Play } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { Play, ArrowLeft, ArrowRight } from 'lucide-react'
+import React, { useState } from 'react'
 
 /**
  * TabbedVideoShowcase Component

@@ -1,9 +1,9 @@
 'use client'
 
-import React from 'react'
-import Link from 'next/link'
-import { ArrowRight, Shield, Activity, Zap } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { Activity as _Activity, Zap as _Zap, ArrowRight, Shield } from 'lucide-react'
+import Link from 'next/link'
+import React from 'react'
 
 /**
  * HeaderBlock Component
@@ -30,7 +30,7 @@ const itemVariants = {
     y: 0,
     transition: {
       duration: 0.5,
-      ease: [0.25, 0.1, 0.25, 1],
+      ease: "easeOut" as const,
     },
   },
 }

@@ -1,21 +1,21 @@
+import {
+  AlertTriangle,
+  Award,
+  BookOpen,
+  Building2,
+  ChevronRight,
+  Copyright,
+  ExternalLink,
+  FileText,
+  Globe,
+  Mail,
+  MapPin,
+  Phone,
+  Scale,
+  Shield,
+} from 'lucide-react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import {
-  Scale,
-  Copyright,
-  Shield,
-  FileText,
-  ExternalLink,
-  AlertTriangle,
-  Globe,
-  Building2,
-  BookOpen,
-  Mail,
-  Phone,
-  MapPin,
-  ChevronRight,
-  Award,
-} from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Avisos Legales | OTC Petroleum',

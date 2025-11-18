@@ -1,8 +1,8 @@
-import React from 'react'
+import { BookOpen, Building2, Shield, Sparkles, TrendingUp } from 'lucide-react'
 import Link from 'next/link'
-import { BookOpen, Shield, Building2, Sparkles, TrendingUp } from 'lucide-react'
-import ProcessSection from '@/components/home/ProcessSection'
+import React from 'react'
 import CertificationsSection from '@/components/home/CertificationsSection'
+import ProcessSection from '@/components/home/ProcessSection'
 
 export const metadata = {
   title: 'Acerca de Nosotros | OTC Petroleum',

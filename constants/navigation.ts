@@ -4,22 +4,22 @@
  */
 
 import {
-  Shield,
+  GraduationCap as _GraduationCap,
+  Heart as _Heart,
+  TrendingUp as _TrendingUp,
   Award,
-  FileCheck,
-  Microscope,
-  GraduationCap,
-  Wrench,
-  HardHat,
-  Heart,
   Building2,
+  FileCheck,
   Gauge,
-  Target,
+  HardHat,
   Leaf,
-  Users,
-  TrendingUp,
-  MapPin,
   type LucideIcon,
+  MapPin,
+  Microscope,
+  Shield,
+  Target,
+  Users,
+  Wrench,
 } from 'lucide-react'
 
 export interface MegaMenuItem {

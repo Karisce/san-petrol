@@ -1,19 +1,19 @@
 'use client'
 
-import React from 'react'
-import Link from 'next/link'
 import {
-  Shield,
-  Phone,
+  Facebook as _Facebook,
+  Instagram as _Instagram,
+  Youtube as _Youtube,
+  ArrowRight,
+  Clock,
+  Linkedin,
   Mail,
   MapPin,
-  Clock,
-  Facebook,
-  Linkedin,
-  Instagram,
-  Youtube,
-  ArrowRight
+  Phone,
+  Shield
 } from 'lucide-react'
+import Link from 'next/link'
+import React from 'react'
 
 /**
  * Footer Component

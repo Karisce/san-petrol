@@ -1,22 +1,22 @@
-import React from 'react'
-import Link from 'next/link'
 import {
-  Radio,
-  Droplet,
-  Magnet,
-  Waves,
-  Eye,
-  CheckCircle2,
-  Shield,
   Building2,
-  Zap,
-  Wrench,
-  GraduationCap,
+  CheckCircle2,
+  Droplet,
+  Eye,
   FileCheck,
+  GraduationCap,
+  Magnet,
+  Radio,
+  Shield,
   TrendingUp,
-  Users
+  Users,
+  Waves,
+  Wrench,
+  Zap
 } from 'lucide-react'
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import React from 'react'
 
 export const metadata: Metadata = {
   title: 'Ensayos No Destructivos | OTC Petroleum',

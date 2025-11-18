@@ -1,7 +1,7 @@
-import React from 'react'
-import Link from 'next/link'
-import { FileText, Mail, Phone, MapPin, Clock, Shield, AlertCircle, CheckCircle2, XCircle, Scale, Users, CreditCard, BookOpen } from 'lucide-react'
+import { AlertCircle, BookOpen, CheckCircle2, Clock, CreditCard, FileText, Mail, MapPin, Phone, Scale, Shield, Users, XCircle } from 'lucide-react'
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import React from 'react'
 
 export const metadata: Metadata = {
   title: 'Términos y Condiciones | OTC Petroleum',

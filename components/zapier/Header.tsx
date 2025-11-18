@@ -1,31 +1,30 @@
 'use client'
 
 import {
+  Code as _Code,
+  FileText as _FileText,
+  Grid3x3 as _Grid3x3,
+  ArrowRight,
+  BookOpen,
+  Building2,
   ChevronDown,
-  Grid3x3,
+  Database,
+  GraduationCap,
+  Headphones,
   Menu,
+  Shield,
+  Sparkles,
+  TrendingUp,
+  Users,
+  Wand2,
+  Workflow,
   X,
   Zap,
-  Workflow,
-  Building2,
-  Sparkles,
-  Code,
-  Database,
-  Shield,
-  Users,
-  TrendingUp,
-  BookOpen,
-  Headphones,
-  GraduationCap,
-  FileText,
-  ArrowRight,
-  Wand2,
 } from 'lucide-react'
-import Image from 'next/image'
+import type { LucideIcon } from 'lucide-react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
-import type { LucideIcon } from 'lucide-react'
 
 /**
  * Header Component
@@ -229,7 +228,7 @@ export default function Header() {
   const [mobileDropdown, setMobileDropdown] = useState<string | null>(null)
   const [dropdownPosition, setDropdownPosition] = useState<'left' | 'right'>('left')
   const mobileMenuRef = useRef<HTMLDivElement>(null)
-  const dropdownRefs = useRef<Record<string, HTMLDivElement | null>>({})
+  const _dropdownRefs = useRef<Record<string, HTMLDivElement | null>>({})
 
   const handleDropdownClick = (label: string, hasDropdown?: boolean) => {
     if (hasDropdown) {
@@ -355,7 +354,7 @@ export default function Header() {
                     >
                       <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-2xl">
                         <div className="grid grid-cols-2 gap-8">
-                          {megaMenuContent[link.label].map((section, sectionIdx) => (
+                          {(megaMenuContent[link.label] ?? []).map((section, sectionIdx) => (
                             <div key={sectionIdx}>
                               <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-gray-500">
                                 {section.title}

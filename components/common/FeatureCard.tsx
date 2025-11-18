@@ -1,6 +1,6 @@
-import React, { ReactNode } from 'react'
-import Link from 'next/link'
 import { ArrowRight, type LucideIcon } from 'lucide-react'
+import Link from 'next/link'
+import React, { ReactNode } from 'react'
 
 export interface FeatureCardProps {
   /**

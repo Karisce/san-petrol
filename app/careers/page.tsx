@@ -1,16 +1,16 @@
 'use client'
 
-import { useState } from 'react'
 import {
-  Briefcase,
-  MapPin,
-  Clock,
-  ChevronDown,
-  X,
-  Search,
   ArrowRight,
+  Briefcase,
+  ChevronDown,
+  Clock,
+  MapPin,
+  Search,
   Sparkles,
+  X,
 } from 'lucide-react'
+import { useState } from 'react'
 
 /**
  * Careers Page - Minimalist & Tech-forward

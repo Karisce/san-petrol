@@ -1,8 +1,8 @@
 'use client'
 
-import { X, Shield, Clock } from 'lucide-react'
-import { useState, useEffect } from 'react'
+import { Clock, Shield, X } from 'lucide-react'
 import Link from 'next/link'
+import { useEffect, useState } from 'react'
 
 /**
  * TopBanner Component

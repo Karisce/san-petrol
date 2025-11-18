@@ -1,8 +1,8 @@
 'use client'
 
-import React, { useState } from 'react'
+import { AlertCircle, Building2, CheckCircle2, Eye, EyeOff, GraduationCap, Loader2, Lock, Mail, Phone, Shield, TrendingUp, User, XCircle } from 'lucide-react'
 import Link from 'next/link'
-import { Mail, Lock, Eye, EyeOff, CheckCircle2, Shield, GraduationCap, TrendingUp, AlertCircle, Loader2, XCircle, User, Building2, Phone } from 'lucide-react'
+import React, { useState } from 'react'
 
 interface FormErrors {
   name?: string
@@ -237,7 +237,7 @@ export default function SignupPage() {
           general: 'Este correo electrónico ya está registrado. Por favor, intenta con otro.'
         })
       }
-    } catch (error) {
+    } catch (_error) {
       setErrors({
         general: 'Ocurrió un error al crear tu cuenta. Por favor, intenta de nuevo.'
       })

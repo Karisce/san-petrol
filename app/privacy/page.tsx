@@ -1,7 +1,7 @@
-import React from 'react'
-import Link from 'next/link'
-import { Shield, Mail, Phone, MapPin, Clock, FileText, Lock, Eye, Users, Database, AlertCircle } from 'lucide-react'
+import { AlertCircle, Clock, Database, Eye, FileText, Lock, Mail, MapPin, Phone, Shield, Users } from 'lucide-react'
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import React from 'react'
 
 export const metadata: Metadata = {
   title: 'Política de Privacidad | OTC Petroleum',

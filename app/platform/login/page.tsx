@@ -1,8 +1,8 @@
 'use client'
 
-import React, { useState } from 'react'
+import { AlertCircle, CheckCircle2, Eye, EyeOff, GraduationCap, Loader2, Lock, Mail, Shield, TrendingUp, XCircle } from 'lucide-react'
 import Link from 'next/link'
-import { Mail, Lock, Eye, EyeOff, CheckCircle2, Shield, GraduationCap, TrendingUp, AlertCircle, Loader2, XCircle } from 'lucide-react'
+import React, { useState } from 'react'
 
 interface FormErrors {
   email?: string
@@ -151,7 +151,7 @@ export default function LoginPage() {
           general: 'Correo electrónico o contraseña incorrectos. Por favor, verifica tus credenciales.'
         })
       }
-    } catch (error) {
+    } catch (_error) {
       setErrors({
         general: 'Ocurrió un error al iniciar sesión. Por favor, intenta de nuevo.'
       })

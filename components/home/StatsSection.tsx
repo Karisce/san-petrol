@@ -1,9 +1,9 @@
 'use client'
 
-import React from 'react'
-import { Users, CheckCircle, Award, TrendingUp } from 'lucide-react'
-import type { LucideIcon } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { Award, CheckCircle, TrendingUp, Users } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
+import React from 'react'
 
 /**
  * StatsSection Component

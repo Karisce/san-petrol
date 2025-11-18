@@ -1,9 +1,9 @@
 'use client'
 
-import React from 'react'
-import { Gauge, Wrench, Activity, CheckCircle2 } from 'lucide-react'
-import type { LucideIcon } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { Activity, CheckCircle2, Gauge, Wrench } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
+import React from 'react'
 
 /**
  * ProcessSection Component

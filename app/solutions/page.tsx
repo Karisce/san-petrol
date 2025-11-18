@@ -1,6 +1,6 @@
-import React from 'react'
+import { Building2, GraduationCap, Headphones, Shield, Workflow, Zap } from 'lucide-react'
 import Link from 'next/link'
-import { Zap, Building2, Workflow, Shield, GraduationCap, Headphones } from 'lucide-react'
+import React from 'react'
 
 export const metadata = {
   title: 'Soluciones | OTC Petroleum',

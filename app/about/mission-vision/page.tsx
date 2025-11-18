@@ -1,5 +1,5 @@
-import React from 'react'
 import { Target } from 'lucide-react'
+import React from 'react'
 import { PageHero } from '@/components/common'
 import { generateMetadata as genMeta } from '@/lib/metadata'
 

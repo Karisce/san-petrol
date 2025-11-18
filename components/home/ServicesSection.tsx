@@ -1,10 +1,10 @@
 'use client'
 
-import React from 'react'
-import Link from 'next/link'
-import { Gauge, Droplet, Cog, ArrowRight } from 'lucide-react'
-import type { LucideIcon } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { ArrowRight, Cog, Droplet, Gauge } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
+import Link from 'next/link'
+import React from 'react'
 
 /**
  * ServicesSection Component
@@ -84,7 +84,7 @@ const itemVariants = {
     y: 0,
     transition: {
       duration: 0.5,
-      ease: [0.25, 0.1, 0.25, 1],
+      ease: "easeOut" as const,
     },
   },
 }

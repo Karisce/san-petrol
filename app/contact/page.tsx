@@ -1,8 +1,8 @@
 'use client'
 
+import { CheckCircle2, Clock, Mail, MapPin, Phone, Send } from 'lucide-react'
+import type { Metadata as _Metadata } from 'next'
 import React, { useState } from 'react'
-import { Mail, Phone, MapPin, Clock, Send, CheckCircle2 } from 'lucide-react'
-import type { Metadata } from 'next'
 
 /**
  * Contact Page

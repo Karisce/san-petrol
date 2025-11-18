@@ -1,25 +1,25 @@
 'use client'
 
-import React, { useState, useEffect } from 'react'
 import {
-  GraduationCap,
-  Award,
-  Eye,
-  ArrowRight,
+  ChevronRight as _ChevronRight,
   ArrowLeft,
-  Check,
-  Users,
-  MapPin,
-  Calendar,
-  Clock,
-  FileText,
-  Sparkles,
-  ChevronRight,
+  ArrowRight,
+  Award,
   Building2,
+  Calendar,
+  Check,
+  Clock,
+  Eye,
+  FileText,
+  GraduationCap,
   Mail,
+  MapPin,
   Phone,
+  Sparkles,
   User,
+  Users,
 } from 'lucide-react'
+import React, { useEffect, useState } from 'react'
 
 type ServiceType = 'training' | 'certification' | 'inspection' | null
 

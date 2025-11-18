@@ -1,9 +1,9 @@
 'use client'
 
-import React from 'react'
-import Link from 'next/link'
-import { ArrowRight, Phone, Mail, Shield } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { ArrowRight, Mail, Phone, Shield } from 'lucide-react'
+import Link from 'next/link'
+import React from 'react'
 
 /**
  * CTASection Component

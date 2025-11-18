@@ -1,25 +1,25 @@
-import React from 'react'
-import Link from 'next/link'
 import {
-  Eye,
-  Camera,
-  Microscope,
-  Binoculars,
-  CheckCircle2,
-  Shield,
-  Award,
-  Zap,
-  Users,
-  TrendingUp,
-  FileCheck,
-  ArrowRight,
   AlertTriangle,
+  ArrowRight,
+  Award,
+  Binoculars,
+  Camera,
+  CheckCircle2,
   ClipboardCheck,
-  Target,
+  Eye,
+  FileCheck,
   Layers,
+  Microscope,
+  Shield,
+  Target,
+  TrendingUp,
+  Users,
   Video,
+  Zap,
 } from 'lucide-react'
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import React from 'react'
 
 export const metadata: Metadata = {
   title: 'Inspección Visual | OTC Petroleum',

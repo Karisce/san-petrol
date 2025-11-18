@@ -93,7 +93,7 @@ export default function Footer(): React.ReactElement {
           {/* Company Info Column */}
           <div>
             <Link href="/" className="mb-6 inline-flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-header-accent">
+              <div className="flex h-10 w-10 items-center justify-center bg-header-accent">
                 <Shield size={24} className="text-white" />
               </div>
               <span className="text-xl font-bold text-white">SanPetrol</span>
@@ -140,7 +140,7 @@ export default function Footer(): React.ReactElement {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex h-10 w-10 items-center justify-center rounded-lg bg-gray-800 text-gray-400 transition-all hover:bg-header-accent hover:text-white"
+                    className="flex h-10 w-10 items-center justify-center bg-gray-800 text-gray-400 transition-all hover:bg-header-accent hover:text-white"
                     aria-label={social.label}
                   >
                     <Icon size={18} />
@@ -187,7 +187,7 @@ export default function Footer(): React.ReactElement {
                 {certifications.map((cert) => (
                   <span
                     key={cert}
-                    className="rounded-lg border border-gray-700 bg-gray-800 px-3 py-1.5 text-xs font-medium text-gray-300"
+                    className="border border-gray-700 bg-gray-800 px-3 py-1.5 text-xs font-medium text-gray-300"
                   >
                     {cert}
                   </span>

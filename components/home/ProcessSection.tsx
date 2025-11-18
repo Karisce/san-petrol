@@ -69,11 +69,11 @@ const itemVariants = {
 
 export default function ProcessSection(): React.ReactElement {
   return (
-    <section className="relative bg-white py-24 md:py-32">
+    <section className="section-spacing relative bg-gradient-to-b from-gray-50/30 via-white to-gray-50/30">
       {/* Subtle Grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000006_1px,transparent_1px),linear-gradient(to_bottom,#00000006_1px,transparent_1px)] bg-[size:80px_80px]" />
 
-      <div className="relative mx-auto w-full max-w-[1400px] px-6 md:px-12">
+      <div className="container-padding relative">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}

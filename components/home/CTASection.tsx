@@ -14,11 +14,11 @@ import { motion } from 'framer-motion'
 
 export default function CTASection(): React.ReactElement {
   return (
-    <section className="relative overflow-hidden bg-white py-24 md:py-32">
+    <section className="section-spacing relative overflow-hidden bg-gradient-to-b from-white via-gray-50/30 to-white">
       {/* Subtle Grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000006_1px,transparent_1px),linear-gradient(to_bottom,#00000006_1px,transparent_1px)] bg-[size:80px_80px]" />
 
-      <div className="relative mx-auto w-full max-w-[1400px] px-6 md:px-12">
+      <div className="container-padding relative">
         {/* Main container */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -57,17 +57,17 @@ export default function CTASection(): React.ReactElement {
             </p>
 
             {/* CTA Buttons */}
-            <div className="mb-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <div className="mb-12 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
                 href="/contact"
-                className="group inline-flex items-center gap-2 border-2 border-header-accent bg-header-accent px-10 py-4 text-sm font-semibold uppercase tracking-wider text-white transition-all hover:bg-header-accent-dark hover:border-header-accent-dark"
+                className="btn-primary group"
               >
                 <span>Solicitar Información</span>
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
               </Link>
               <Link
                 href="/services"
-                className="group inline-flex items-center gap-2 border-2 border-gray-300 bg-white px-10 py-4 text-sm font-semibold uppercase tracking-wider text-gray-900 transition-all hover:border-gray-900 hover:bg-gray-50"
+                className="btn-secondary group"
               >
                 <span>Ver Servicios</span>
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

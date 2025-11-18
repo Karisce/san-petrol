@@ -90,11 +90,11 @@ const itemVariants = {
 
 export default function ServicesSection(): React.ReactElement {
   return (
-    <section className="relative bg-white py-24 md:py-32">
+    <section className="section-spacing relative bg-gradient-to-b from-white via-gray-50/20 to-white">
       {/* Subtle Grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000006_1px,transparent_1px),linear-gradient(to_bottom,#00000006_1px,transparent_1px)] bg-[size:80px_80px]" />
 
-      <div className="relative mx-auto w-full max-w-[1400px] px-6 md:px-12">
+      <div className="container-padding relative">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -194,10 +194,10 @@ export default function ServicesSection(): React.ReactElement {
         >
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 border-2 border-header-accent bg-header-accent px-10 py-4 text-sm font-semibold uppercase tracking-wider text-white transition-all hover:bg-header-accent-dark hover:border-header-accent-dark"
+            className="btn-primary group"
           >
             <span>Ver Todos los Servicios</span>
-            <ArrowRight size={16} />
+            <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
           </Link>
         </motion.div>
       </div>

@@ -42,11 +42,11 @@ const commitments: string[] = [
 
 export default function CertificationsSection(): React.ReactElement {
   return (
-    <section className="relative bg-gray-50 py-24 md:py-32">
+    <section className="section-spacing relative bg-gradient-to-br from-gray-50 via-white/50 to-gray-100/30">
       {/* Subtle Grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000006_1px,transparent_1px),linear-gradient(to_bottom,#00000006_1px,transparent_1px)] bg-[size:80px_80px]" />
 
-      <div className="relative mx-auto w-full max-w-[1400px] px-6 md:px-12">
+      <div className="container-padding relative">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
           {/* Left Column - Certifications */}
           <motion.div

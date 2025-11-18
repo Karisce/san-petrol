@@ -69,11 +69,11 @@ const itemVariants = {
 
 export default function StatsSection(): React.ReactElement {
   return (
-    <section className="relative bg-header-accent py-16 md:py-20">
+    <section className="relative bg-gradient-to-br from-header-accent via-header-accent to-header-accent-dark py-20 md:py-24">
       {/* Subtle Grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:80px_80px]" />
 
-      <div className="relative mx-auto w-full max-w-[1400px] px-6 md:px-12">
+      <div className="container-padding relative">
         <motion.div
           variants={containerVariants}
           initial="hidden"

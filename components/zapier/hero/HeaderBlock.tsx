@@ -37,14 +37,19 @@ const itemVariants = {
 
 export default function HeaderBlock(): React.ReactElement {
   return (
-    <section className="relative overflow-hidden bg-white">
+    <section className="relative overflow-hidden bg-gradient-to-br from-white via-gray-50/30 to-white">
+      {/* Noise Texture */}
+      <div className="absolute inset-0 opacity-[0.015]" style={{
+        backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`
+      }} />
+
       {/* Minimal Grid Background */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000008_1px,transparent_1px),linear-gradient(to_bottom,#00000008_1px,transparent_1px)] bg-[size:80px_80px]" />
-        <div className="absolute inset-0 bg-gradient-to-b from-white via-transparent to-white" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-transparent to-white/80" />
       </div>
 
-      {/* Subtle Accent Lines */}
+      {/* Subtle Accent Lines with Gradient */}
       <div className="absolute left-0 top-0 h-full w-px bg-gradient-to-b from-transparent via-header-accent/20 to-transparent" />
       <div className="absolute right-0 top-0 h-full w-px bg-gradient-to-b from-transparent via-header-accent/20 to-transparent" />
 
@@ -70,13 +75,11 @@ export default function HeaderBlock(): React.ReactElement {
             {/* Main Headline */}
             <motion.h1
               variants={itemVariants}
-              className="mb-6 text-5xl font-bold leading-[1.08] tracking-tight text-gray-900 md:text-6xl lg:text-7xl"
+              className="mb-6 text-6xl font-bold leading-[1.08] tracking-tight text-gray-900 md:text-7xl"
             >
-              Servicios Petroleros
+              Excelencia, Innovación
               <br />
-              <span className="text-header-accent">de Excelencia</span>
-              <br />
-              en México
+              <span className="text-header-accent">y Tecnología</span>
             </motion.h1>
 
             {/* Accent Line */}
@@ -89,10 +92,11 @@ export default function HeaderBlock(): React.ReactElement {
 
             <motion.p
               variants={itemVariants}
-              className="mb-10 max-w-xl text-lg leading-relaxed text-gray-600"
+              className="mb-12 max-w-xl text-lg leading-relaxed text-gray-600"
             >
-              Medición de hidrocarburos, tubería flexible e inducción mecánica con tecnología de
-              vanguardia para campos de PEMEX.
+              Líderes en servicios petroleros con tecnología avanzada, operaciones seguras y resultados
+              comprobados en los campos más importantes de México. Entrega de datos confiables desde
+              perforación hasta producción.
             </motion.p>
 
             {/* CTA Buttons */}
@@ -125,9 +129,9 @@ export default function HeaderBlock(): React.ReactElement {
               className="grid grid-cols-3 gap-8 border-t border-gray-200 pt-8"
             >
               {[
-                { value: '16', label: 'Servicios', unit: '' },
-                { value: '15,000', label: 'PSI Máximo', unit: '' },
-                { value: '3', label: 'Certificaciones ISO', unit: '' },
+                { value: '16', label: 'Servicios Especializados', unit: '' },
+                { value: '8,200', label: 'Metros Profundidad', unit: 'm' },
+                { value: '24/7', label: 'Disponibilidad', unit: '' },
               ].map((stat, idx) => (
                 <div key={idx} className="group">
                   <div className="mb-1 flex items-baseline gap-1">
@@ -144,82 +148,62 @@ export default function HeaderBlock(): React.ReactElement {
             </motion.div>
           </div>
 
-          {/* Right: Service Highlights */}
-          <motion.div variants={itemVariants} className="flex flex-col gap-4">
-            {/* Card 1 */}
-            <motion.div
-              whileHover={{ x: 4 }}
-              transition={{ duration: 0.2 }}
-              className="group relative border border-gray-200 bg-white p-6 transition-all hover:border-header-accent hover:shadow-lg"
-            >
-              <div className="absolute left-0 top-0 h-full w-1 bg-header-accent opacity-0 transition-opacity group-hover:opacity-100" />
-              <div className="flex items-start gap-4">
-                <div className="flex h-12 w-12 items-center justify-center border border-header-accent/20 bg-header-accent/5">
-                  <Activity size={24} className="text-header-accent" />
-                </div>
-                <div className="flex-1">
-                  <h3 className="mb-1 text-lg font-bold text-gray-900">Medición de Hidrocarburos</h3>
-                  <p className="mb-3 text-sm text-gray-600">
-                    Pruebas de presión y productividad con tecnología avanzada
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    {['Drawdown', 'Build Up', 'Multitasa'].map((tag) => (
-                      <span
-                        key={tag}
-                        className="border border-gray-200 bg-gray-50 px-2 py-1 text-xs font-medium text-gray-700"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </motion.div>
+          {/* Right: Hero Image */}
+          <motion.div
+            variants={itemVariants}
+            className="relative h-full min-h-[600px]"
+          >
+            {/* Image Container */}
+            <div className="group relative h-full overflow-hidden border-2 border-gray-200 bg-gradient-to-br from-gray-100 via-gray-50 to-gray-100 shadow-2xl shadow-gray-300/50 transition-all duration-500 hover:border-header-accent hover:shadow-3xl hover:shadow-header-accent/10">
+              {/* Top Accent Bar */}
+              <div className="absolute left-0 top-0 h-1 w-full bg-gradient-to-r from-header-accent via-header-accent-dark to-header-accent" />
 
-            {/* Card 2 */}
-            <motion.div
-              whileHover={{ x: 4 }}
-              transition={{ duration: 0.2 }}
-              className="group relative border border-gray-200 bg-white p-6 transition-all hover:border-header-accent hover:shadow-lg"
-            >
-              <div className="absolute left-0 top-0 h-full w-1 bg-header-accent opacity-0 transition-opacity group-hover:opacity-100" />
-              <div className="flex items-start gap-4">
-                <div className="flex h-12 w-12 items-center justify-center border border-header-accent/20 bg-header-accent/5">
-                  <Zap size={24} className="text-header-accent" />
-                </div>
-                <div className="flex-1">
-                  <h3 className="mb-1 text-lg font-bold text-gray-900">Tubería Flexible</h3>
-                  <p className="mb-3 text-sm text-gray-600">
-                    Coiled Tubing hasta 8,200m con equipos de última generación
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    {['Limpieza', 'Estimulación', 'Registros'].map((tag) => (
-                      <span
-                        key={tag}
-                        className="border border-gray-200 bg-gray-50 px-2 py-1 text-xs font-medium text-gray-700"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </motion.div>
+              {/* Image Placeholder with Overlay */}
+              <div className="relative h-full">
+                {/* Background Pattern */}
+                <div className="absolute inset-0 opacity-[0.03]" style={{
+                  backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' /%3E%3C/svg%3E")`
+                }} />
 
-            {/* Certification Badge */}
-            <div className="border border-header-accent/20 bg-header-accent/5 p-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <div className="mb-1 text-xs font-semibold uppercase tracking-wider text-header-accent">
-                    Cliente Principal
+                {/* Placeholder Content */}
+                <div className="absolute inset-0 flex flex-col items-center justify-center p-12 text-center">
+                  <Shield size={80} className="mb-6 text-header-accent/20" />
+                  <h3 className="mb-3 text-2xl font-bold text-gray-700">Operaciones en Campo</h3>
+                  <p className="mb-6 max-w-sm text-sm leading-relaxed text-gray-600">
+                    Imagen vertical de equipos SanPetrol en operación
+                  </p>
+                  <div className="space-y-2 text-xs text-gray-500">
+                    <div className="flex items-center gap-2">
+                      <div className="h-1 w-1 bg-header-accent" />
+                      <span>Coiled Tubing en acción</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <div className="h-1 w-1 bg-header-accent" />
+                      <span>Equipos certificados ISO</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <div className="h-1 w-1 bg-header-accent" />
+                      <span>Personal especializado PEMEX</span>
+                    </div>
                   </div>
-                  <div className="text-2xl font-bold text-gray-900">PEMEX</div>
                 </div>
-                <div className="text-right">
-                  <div className="mb-1 text-xs font-semibold uppercase tracking-wider text-gray-500">
-                    Campos Activos
+
+                {/* Bottom Badge Overlay */}
+                <div className="absolute bottom-0 left-0 right-0 border-t-2 border-header-accent/20 bg-gradient-to-t from-black/80 to-transparent p-8 backdrop-blur-sm">
+                  <div className="flex items-center justify-between text-white">
+                    <div>
+                      <div className="mb-1 text-xs font-semibold uppercase tracking-wider text-header-accent">
+                        Cliente Principal
+                      </div>
+                      <div className="text-2xl font-bold">PEMEX</div>
+                    </div>
+                    <div className="text-right">
+                      <div className="mb-1 text-xs font-semibold uppercase tracking-wider text-gray-300">
+                        Campos Activos
+                      </div>
+                      <div className="text-2xl font-bold text-header-accent">8+</div>
+                    </div>
                   </div>
-                  <div className="text-2xl font-bold text-header-accent">8+</div>
                 </div>
               </div>
             </div>

@@ -199,9 +199,9 @@ export default function Footer(): React.ReactElement {
             <div className="w-full md:w-auto">
               <Link
                 href="/contact"
-                className="group inline-flex w-full items-center justify-center gap-2 rounded-xl bg-header-accent px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-header-accent-dark md:w-auto"
+                className="btn-primary group w-full md:w-auto"
               >
-                Solicitar Información
+                <span>Solicitar Información</span>
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
               </Link>
             </div>

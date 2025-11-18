@@ -1,0 +1,123 @@
+'use client'
+
+import React from 'react'
+import { Users, CheckCircle, Award, TrendingUp } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
+import { motion } from 'framer-motion'
+
+/**
+ * StatsSection Component
+ *
+ * Enterprise-grade statistics section for SanPetrol
+ * Serious, minimal, straight lines
+ */
+
+interface Stat {
+  value: string
+  label: string
+  icon: LucideIcon
+  suffix?: string
+}
+
+const stats: Stat[] = [
+  {
+    value: '16',
+    suffix: '',
+    label: 'Servicios Especializados',
+    icon: TrendingUp,
+  },
+  {
+    value: '8',
+    suffix: '+',
+    label: 'Campos PEMEX',
+    icon: Users,
+  },
+  {
+    value: '3',
+    suffix: '',
+    label: 'Certificaciones ISO',
+    icon: Award,
+  },
+  {
+    value: '15,000',
+    suffix: '',
+    label: 'PSI Máximo',
+    icon: CheckCircle,
+  },
+]
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.1,
+    },
+  },
+}
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.5,
+    },
+  },
+}
+
+export default function StatsSection(): React.ReactElement {
+  return (
+    <section className="relative bg-header-accent py-16 md:py-20">
+      {/* Subtle Grid */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:80px_80px]" />
+
+      <div className="relative mx-auto w-full max-w-[1400px] px-6 md:px-12">
+        <motion.div
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="grid gap-6 md:grid-cols-2 lg:grid-cols-4"
+        >
+          {stats.map((stat, idx) => {
+            const Icon = stat.icon
+            return (
+              <motion.div
+                key={idx}
+                variants={itemVariants}
+                whileHover={{ y: -4 }}
+                transition={{ duration: 0.2 }}
+                className="group relative border border-white/10 bg-white/5 p-8 text-center backdrop-blur-sm transition-all hover:border-white/30 hover:bg-white/10"
+              >
+                {/* Top Accent Bar */}
+                <div className="absolute left-0 top-0 h-1 w-full bg-white/10 transition-colors group-hover:bg-white" />
+
+                {/* Icon */}
+                <div className="mb-4 flex justify-center">
+                  <div className="flex h-14 w-14 items-center justify-center border border-white/20 bg-white/10 text-white transition-all duration-300 group-hover:border-white/40 group-hover:bg-white/20">
+                    <Icon size={28} />
+                  </div>
+                </div>
+
+                {/* Value */}
+                <div className="mb-2 text-5xl font-bold text-white md:text-6xl">
+                  {stat.value}
+                  {stat.suffix && (
+                    <span className="text-4xl md:text-5xl">{stat.suffix}</span>
+                  )}
+                </div>
+
+                {/* Label */}
+                <div className="text-sm font-semibold uppercase tracking-wider text-white/80 md:text-base">
+                  {stat.label}
+                </div>
+              </motion.div>
+            )
+          })}
+        </motion.div>
+      </div>
+    </section>
+  )
+}

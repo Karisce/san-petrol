@@ -61,6 +61,7 @@ const services: Service[] = [
       'Aceite Caliente (hasta 120°C)',
       'Renta de Tubería y Accesorios',
       'Herramientas de Completación',
+      'Rehabilitación de Plantas',
       'Servicios Auxiliares',
     ],
   },

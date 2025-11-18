@@ -32,12 +32,12 @@ const certifications: Certification[] = [
 ]
 
 const commitments: string[] = [
-  'Cumplimiento estricto de normativas PEMEX y regulaciones mexicanas',
-  'Protección ambiental en todas las operaciones petroleras',
-  'Seguridad y salud ocupacional como prioridad absoluta',
-  'Mejora continua de procesos y sistemas de gestión',
-  'Tecnología de vanguardia y equipos certificados',
-  'Personal altamente capacitado y certificado',
+  'Altos estándares de calidad en todos nuestros servicios petroleros',
+  'Seguridad y salud ocupacional como prioridad en cada operación',
+  'Protección ambiental y cumplimiento de normativas vigentes',
+  'Entrega oportuna y confiable de servicios a nuestros clientes',
+  'Mejora continua mediante innovación tecnológica',
+  'Personal certificado y capacitado en estándares internacionales',
 ]
 
 export default function CertificationsSection(): React.ReactElement {

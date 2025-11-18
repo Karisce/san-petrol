@@ -77,9 +77,9 @@ export default function HeaderBlock(): React.ReactElement {
               variants={itemVariants}
               className="mb-6 text-6xl font-bold leading-[1.08] tracking-tight text-gray-900 md:text-7xl"
             >
-              Excelencia, Innovación
+              Servicios Petroleros
               <br />
-              <span className="text-header-accent">y Tecnología</span>
+              <span className="text-header-accent">de Excelencia</span>
             </motion.h1>
 
             {/* Accent Line */}

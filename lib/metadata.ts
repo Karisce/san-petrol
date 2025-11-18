@@ -27,12 +27,14 @@ export function generateMetadata({
   const fullTitle = `${title} | ${CONTACT_INFO.company.name}`
 
   const defaultKeywords = [
-    'OTC Petroleum',
-    'inspección industrial',
-    'certificación petrolera',
-    'seguridad industrial',
-    'ensayos no destructivos',
-    'capacitación industrial',
+    'SanPetrol XXI',
+    'servicios petroleros',
+    'medición de hidrocarburos',
+    'tubería flexible',
+    'coiled tubing',
+    'PEMEX',
+    'Villahermosa',
+    'Tabasco',
   ]
 
   return {
@@ -63,7 +65,7 @@ export function generateMetadata({
       title: fullTitle,
       description,
       images: [image],
-      creator: '@otcpetroleum',
+      creator: '@sanpetrol',
     },
     alternates: {
       canonical: url,
@@ -91,7 +93,7 @@ export function generateOrganizationSchema() {
     legalName: CONTACT_INFO.company.legalName,
     description: CONTACT_INFO.company.tagline,
     url: CONTACT_INFO.website,
-    logo: `${CONTACT_INFO.website}/images/otc-logo.png`,
+    logo: `${CONTACT_INFO.website}/images/sanpetrol-logo.png`,
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: CONTACT_INFO.phone.primary,

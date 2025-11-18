@@ -302,17 +302,11 @@ export default function Header() {
     >
       <div className="mx-auto flex w-full items-center justify-between gap-4 px-4 py-3 md:px-6 lg:px-10">
         {/* Logo */}
-        <Link href="/" className="flex shrink-0 items-center gap-2 md:gap-3" aria-label="OTC Oilfield">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-header-accent md:h-10 md:w-10">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="md:h-6 md:w-6">
-              <path d="M12 2L4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6l-8-4z" fill="white"/>
-              <path d="M9 12l2 2 4-4" stroke="#00A99D" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
+        <Link href="/" className="flex shrink-0 items-center gap-2 md:gap-3" aria-label="SanPetrol">
+          <div className="flex h-9 w-9 items-center justify-center bg-header-accent md:h-10 md:w-10">
+            <Shield size={24} className="text-white" />
           </div>
-          <div className="flex flex-col">
-            <span className="text-base font-bold leading-none text-header-accent md:text-lg">OTC</span>
-            <span className="text-[10px] font-medium leading-none text-header-text-secondary md:text-xs">Oilfield</span>
-          </div>
+          <span className="text-base font-bold leading-none text-header-accent md:text-xl">SanPetrol</span>
         </Link>
 
         {/* Desktop Main Navigation */}

@@ -120,6 +120,13 @@ export default function Footer(): React.ReactElement {
                 <Mail size={18} className="shrink-0" />
                 <span>contacto@sanpetrol.mx</span>
               </a>
+              <a
+                href="mailto:licitaciones@sanpetrol.mx"
+                className="flex items-center gap-3 text-sm text-gray-400 transition-colors hover:text-header-accent"
+              >
+                <Mail size={18} className="shrink-0" />
+                <span>licitaciones@sanpetrol.mx</span>
+              </a>
               <div className="flex items-start gap-3 text-sm text-gray-400">
                 <MapPin size={18} className="mt-0.5 shrink-0" />
                 <span>Torre Ankor - Tabasco 2000<br />Villahermosa, Tabasco</span>

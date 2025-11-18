@@ -5,7 +5,7 @@
 
 export const CONTACT_INFO = {
   company: {
-    name: 'SanPetrol',
+    name: 'SanPetrol XXI',
     legalName: 'SanPetrol XXI S.A. de C.V.',
     tagline: 'Servicios Petroleros de Excelencia',
   },

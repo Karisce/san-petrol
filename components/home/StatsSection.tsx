@@ -39,6 +39,12 @@ const stats: Stat[] = [
     icon: Award,
   },
   {
+    value: '8,200',
+    suffix: 'm',
+    label: 'Profundidad Coiled Tubing',
+    icon: TrendingUp,
+  },
+  {
     value: '15,000',
     suffix: '',
     label: 'PSI Máximo',
@@ -79,7 +85,7 @@ export default function StatsSection(): React.ReactElement {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid gap-6 md:grid-cols-2 lg:grid-cols-4"
+          className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5"
         >
           {stats.map((stat, idx) => {
             const Icon = stat.icon

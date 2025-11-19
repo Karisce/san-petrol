@@ -53,7 +53,7 @@ export default function HeaderBlock(): React.ReactElement {
   }, [])
 
   return (
-    <section className="relative h-screen min-h-[700px] overflow-hidden bg-gray-900">
+    <section className="relative h-screen min-h-[600px] overflow-hidden bg-gray-900 sm:min-h-[700px]">
       {/* Video Background */}
       <div className="absolute inset-0">
         <video
@@ -67,15 +67,15 @@ export default function HeaderBlock(): React.ReactElement {
           <source src="/videos/world-video.webm" type="video/webm" />
         </video>
 
-        {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70" />
+        {/* Dark Overlay - More opaque on mobile for readability */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/75 sm:from-black/60 sm:via-black/50 sm:to-black/70" />
 
         {/* Turquoise Accent */}
         <div className="absolute inset-0 bg-gradient-to-tr from-header-accent/10 via-transparent to-transparent" />
       </div>
 
       {/* Content */}
-      <div className="container-padding relative flex h-full items-center justify-center">
+      <div className="container-padding relative flex h-full items-center justify-center px-4 sm:px-6">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -85,7 +85,7 @@ export default function HeaderBlock(): React.ReactElement {
           {/* Main Headline */}
           <motion.h1
             variants={itemVariants}
-            className="mb-6 text-[2.7rem] font-bold leading-[1.1] tracking-tight text-white md:text-[3.375rem] lg:text-[4.05rem]"
+            className="mb-4 text-[2rem] font-bold leading-[1.15] tracking-tight text-white sm:mb-6 sm:text-[2.7rem] sm:leading-[1.1] md:text-[3.375rem] lg:text-[4.05rem]"
           >
             Excelencia, Innovación
             <br />
@@ -93,7 +93,7 @@ export default function HeaderBlock(): React.ReactElement {
           </motion.h1>
 
           {/* Rotating Phrase */}
-          <div className="mb-12 h-12 md:h-14">
+          <div className="mb-8 h-10 sm:mb-12 sm:h-12 md:h-14">
             <AnimatePresence mode="wait">
               <motion.p
                 key={currentPhrase}
@@ -101,7 +101,7 @@ export default function HeaderBlock(): React.ReactElement {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -20 }}
                 transition={{ duration: 0.5 }}
-                className="text-2xl font-light tracking-tight text-gray-100 md:text-3xl"
+                className="text-lg font-light leading-tight tracking-tight text-gray-100 sm:text-2xl md:text-3xl"
               >
                 {phrases[currentPhrase]}
               </motion.p>
@@ -112,10 +112,10 @@ export default function HeaderBlock(): React.ReactElement {
           <motion.div variants={itemVariants}>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-3 border-2 border-header-accent bg-header-accent px-10 py-4 text-sm font-bold uppercase tracking-wider text-white transition-all hover:scale-105 hover:border-header-accent-dark hover:bg-header-accent-dark"
+              className="inline-flex min-h-[52px] items-center gap-2 border-2 border-header-accent bg-header-accent px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-white transition-all hover:scale-105 hover:border-header-accent-dark hover:bg-header-accent-dark active:scale-100 sm:gap-3 sm:px-10 sm:py-4 sm:text-sm"
             >
               <span>Descubre más</span>
-              <ArrowRight size={18} />
+              <ArrowRight size={16} className="sm:h-[18px] sm:w-[18px]" />
             </Link>
           </motion.div>
         </motion.div>
@@ -126,7 +126,7 @@ export default function HeaderBlock(): React.ReactElement {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.2, duration: 1 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2"
+        className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 sm:block sm:bottom-10"
       >
         <motion.div
           animate={{ y: [0, 8, 0] }}

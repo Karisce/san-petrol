@@ -47,7 +47,7 @@ export default function CertificationsSection(): React.ReactElement {
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000006_1px,transparent_1px),linear-gradient(to_bottom,#00000006_1px,transparent_1px)] bg-[size:80px_80px]" />
 
       <div className="container-padding relative">
-        <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2 lg:gap-16">
           {/* Left Column - Certifications */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -56,19 +56,19 @@ export default function CertificationsSection(): React.ReactElement {
             transition={{ duration: 0.5 }}
           >
             <div className="spacing-sm">
-              <div className="spacing-micro inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
-                <Shield size={18} className="text-header-accent" />
-                <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
+              <div className="spacing-micro inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-3 py-1.5 sm:px-4 sm:py-2">
+                <Shield size={16} className="text-header-accent sm:h-[18px] sm:w-[18px]" />
+                <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-900 sm:text-xs">
                   Certificaciones ISO
                 </span>
               </div>
-              <h2 className="spacing-micro text-4xl font-bold text-gray-900 md:text-5xl">
+              <h2 className="spacing-micro text-3xl font-bold text-gray-900 sm:text-4xl md:text-5xl">
                 Calidad Certificada
               </h2>
-              <div className="h-0.5 w-24 bg-header-accent" />
+              <div className="h-0.5 w-20 bg-header-accent sm:w-24" />
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
               {certifications.map((cert, idx) => (
                 <motion.div
                   key={idx}
@@ -77,13 +77,13 @@ export default function CertificationsSection(): React.ReactElement {
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.1 }}
                   whileHover={{ y: -4 }}
-                  className="group relative rounded-lg border border-gray-200 bg-white p-6 transition-all duration-300 hover:border-header-accent hover:shadow-lg"
+                  className="group relative rounded-lg border border-gray-200 bg-white p-4 transition-all duration-300 hover:border-header-accent hover:shadow-lg sm:p-6"
                 >
                   <div className="absolute left-0 top-0 h-1 w-full rounded-tl-lg bg-gray-100 transition-colors group-hover:bg-header-accent" />
-                  <div className="mb-2 text-lg font-bold text-gray-900">
+                  <div className="mb-1.5 text-base font-bold text-gray-900 sm:mb-2 sm:text-lg">
                     {cert.name}
                   </div>
-                  <div className="text-sm text-gray-600">
+                  <div className="text-xs text-gray-600 sm:text-sm">
                     {cert.description}
                   </div>
                 </motion.div>
@@ -99,19 +99,19 @@ export default function CertificationsSection(): React.ReactElement {
             transition={{ duration: 0.5 }}
           >
             <div className="spacing-sm">
-              <div className="spacing-micro inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
-                <CheckCircle2 size={18} className="text-header-accent" />
-                <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
+              <div className="spacing-micro inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-3 py-1.5 sm:px-4 sm:py-2">
+                <CheckCircle2 size={16} className="text-header-accent sm:h-[18px] sm:w-[18px]" />
+                <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-900 sm:text-xs">
                   Nuestros Valores
                 </span>
               </div>
-              <h2 className="spacing-micro text-4xl font-bold text-gray-900 md:text-5xl">
+              <h2 className="spacing-micro text-3xl font-bold text-gray-900 sm:text-4xl md:text-5xl">
                 Compromiso Total
               </h2>
-              <div className="h-0.5 w-24 bg-header-accent" />
+              <div className="h-0.5 w-20 bg-header-accent sm:w-24" />
             </div>
 
-            <div className="space-y-4">
+            <div className="space-y-3 sm:space-y-4">
               {commitments.map((commitment, idx) => (
                 <motion.div
                   key={idx}
@@ -119,12 +119,12 @@ export default function CertificationsSection(): React.ReactElement {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.1 }}
-                  className="flex items-start gap-3"
+                  className="flex items-start gap-2.5 sm:gap-3"
                 >
-                  <div className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center border border-header-accent/30 bg-header-accent/10">
-                    <CheckCircle2 size={14} className="text-header-accent" />
+                  <div className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center border border-header-accent/30 bg-header-accent/10 sm:mt-1 sm:h-6 sm:w-6">
+                    <CheckCircle2 size={12} className="text-header-accent sm:h-3.5 sm:w-3.5" />
                   </div>
-                  <p className="flex-1 text-base leading-relaxed text-gray-700">
+                  <p className="flex-1 text-sm leading-relaxed text-gray-700 sm:text-base">
                     {commitment}
                   </p>
                 </motion.div>
@@ -137,9 +137,9 @@ export default function CertificationsSection(): React.ReactElement {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.6 }}
-              className="spacing-sm border-l-4 border-header-accent bg-white p-6 shadow-sm"
+              className="spacing-sm border-l-4 border-header-accent bg-white p-4 shadow-sm sm:p-6"
             >
-              <p className="text-sm italic leading-relaxed text-gray-700">
+              <p className="text-xs italic leading-relaxed text-gray-700 sm:text-sm">
                 "Garantizamos niveles óptimos de desempeño en servicios petroleros,
                 cumpliendo con los más altos estándares de calidad, seguridad y
                 responsabilidad ambiental para PEMEX y la industria energética mexicana."

@@ -25,25 +25,25 @@ export default function CTASection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="relative rounded-xl border border-gray-200 bg-gray-50 p-12 shadow-lg md:p-16"
+          className="relative rounded-xl border border-gray-200 bg-gray-50 p-6 shadow-lg sm:p-8 md:p-12 lg:p-16"
         >
           {/* Top Accent Bar */}
           <div className="absolute left-0 top-0 h-1 w-full rounded-tl-xl bg-header-accent" />
 
           <div className="relative mx-auto max-w-4xl text-center">
             {/* Badge */}
-            <div className="spacing-sm inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
+            <div className="spacing-sm inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-3 py-1.5 sm:px-4 sm:py-2">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping bg-header-accent opacity-75"></span>
                 <span className="relative inline-flex h-2 w-2 bg-header-accent"></span>
               </span>
-              <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-900 sm:text-xs">
                 Disponibles 24/7 • Respuesta Inmediata
               </span>
             </div>
 
             {/* Heading */}
-            <h2 className="spacing-sm text-4xl font-bold tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
+            <h2 className="spacing-sm text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
               ¿Listo para Optimizar sus{' '}
               <span className="text-header-accent">
                 Operaciones Petroleras?
@@ -51,77 +51,77 @@ export default function CTASection(): React.ReactElement {
             </h2>
 
             {/* Description */}
-            <p className="spacing-md text-lg leading-relaxed text-gray-600 md:text-xl">
+            <p className="spacing-md text-sm leading-relaxed text-gray-600 sm:text-base md:text-lg lg:text-xl">
               Únase a los principales campos de PEMEX que confían en SanPetrol para servicios
               petroleros de excelencia. Tecnología de vanguardia y personal certificado.
             </p>
 
             {/* CTA Buttons */}
-            <div className="spacing-md flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div className="spacing-md flex flex-col items-center justify-center gap-2.5 sm:flex-row sm:gap-3">
               <Link
                 href="/contact"
-                className="btn-primary group"
+                className="btn-primary group w-full min-h-[48px] sm:w-auto"
               >
                 <span>Solicitar Información</span>
-                <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+                <ArrowRight size={14} className="transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
               </Link>
               <Link
                 href="/services"
-                className="btn-secondary group"
+                className="btn-secondary group w-full min-h-[48px] sm:w-auto"
               >
                 <span>Ver Servicios</span>
-                <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+                <ArrowRight size={14} className="transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
               </Link>
             </div>
 
             {/* Contact Info Cards */}
-            <div className="grid gap-6 sm:grid-cols-2">
+            <div className="grid gap-4 sm:grid-cols-2 sm:gap-6">
               <a
                 href="tel:+529933534476"
-                className="group relative overflow-hidden rounded-lg border border-gray-200 bg-white p-6 transition-all hover:border-header-accent hover:shadow-lg"
+                className="group relative min-h-[80px] overflow-hidden rounded-lg border border-gray-200 bg-white p-4 transition-all hover:border-header-accent hover:shadow-lg sm:p-6"
               >
                 <div className="absolute left-0 top-0 h-full w-1 rounded-l-lg bg-gray-100 transition-colors group-hover:bg-header-accent" />
-                <div className="flex items-center gap-4">
-                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-md border border-header-accent/20 bg-header-accent/5 text-header-accent transition-all group-hover:bg-header-accent group-hover:text-white">
-                    <Phone size={24} />
+                <div className="flex items-center gap-3 sm:gap-4">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-header-accent/20 bg-header-accent/5 text-header-accent transition-all group-hover:bg-header-accent group-hover:text-white sm:h-14 sm:w-14">
+                    <Phone size={20} className="sm:h-6 sm:w-6" />
                   </div>
-                  <div className="text-left">
-                    <div className="text-xs font-semibold uppercase tracking-wider text-gray-500">Llámenos</div>
-                    <div className="text-lg font-bold text-gray-900">+52 993 353 4476</div>
+                  <div className="min-w-0 text-left">
+                    <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 sm:text-xs">Llámenos</div>
+                    <div className="text-base font-bold text-gray-900 sm:text-lg">+52 993 353 4476</div>
                   </div>
                 </div>
               </a>
 
               <a
                 href="mailto:contacto@sanpetrol.mx"
-                className="group relative overflow-hidden rounded-lg border border-gray-200 bg-white p-6 transition-all hover:border-header-accent hover:shadow-lg"
+                className="group relative min-h-[80px] overflow-hidden rounded-lg border border-gray-200 bg-white p-4 transition-all hover:border-header-accent hover:shadow-lg sm:p-6"
               >
                 <div className="absolute left-0 top-0 h-full w-1 rounded-l-lg bg-gray-100 transition-colors group-hover:bg-header-accent" />
-                <div className="flex items-center gap-4">
-                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-md border border-header-accent/20 bg-header-accent/5 text-header-accent transition-all group-hover:bg-header-accent group-hover:text-white">
-                    <Mail size={24} />
+                <div className="flex items-center gap-3 sm:gap-4">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-header-accent/20 bg-header-accent/5 text-header-accent transition-all group-hover:bg-header-accent group-hover:text-white sm:h-14 sm:w-14">
+                    <Mail size={20} className="sm:h-6 sm:w-6" />
                   </div>
-                  <div className="text-left">
-                    <div className="text-xs font-semibold uppercase tracking-wider text-gray-500">Escríbanos</div>
-                    <div className="text-sm font-bold text-gray-900">contacto@sanpetrol.mx</div>
+                  <div className="min-w-0 text-left">
+                    <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 sm:text-xs">Escríbanos</div>
+                    <div className="truncate text-xs font-bold text-gray-900 sm:text-sm">contacto@sanpetrol.mx</div>
                   </div>
                 </div>
               </a>
             </div>
 
             {/* Trust indicators */}
-            <div className="spacing-md flex flex-wrap items-center justify-center gap-6 border-t border-gray-200 pt-8 text-sm font-medium text-gray-600">
-              <div className="flex items-center gap-2">
-                <Shield size={16} className="text-header-accent" />
-                <span>3 Certificaciones ISO</span>
+            <div className="spacing-md flex flex-wrap items-center justify-center gap-4 border-t border-gray-200 pt-6 text-xs font-medium text-gray-600 sm:gap-6 sm:pt-8 sm:text-sm">
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <Shield size={14} className="shrink-0 text-header-accent sm:h-4 sm:w-4" />
+                <span className="whitespace-nowrap">3 Certificaciones ISO</span>
               </div>
-              <div className="flex items-center gap-2">
-                <div className="h-1 w-1 bg-header-accent" />
-                <span>16 Servicios Especializados</span>
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <div className="h-1 w-1 shrink-0 bg-header-accent" />
+                <span className="whitespace-nowrap">16 Servicios Especializados</span>
               </div>
-              <div className="flex items-center gap-2">
-                <div className="h-1 w-1 bg-header-accent" />
-                <span>8+ Campos PEMEX</span>
+              <div className="flex items-center gap-1.5 sm:gap-2">
+                <div className="h-1 w-1 shrink-0 bg-header-accent" />
+                <span className="whitespace-nowrap">8+ Campos PEMEX</span>
               </div>
             </div>
           </div>

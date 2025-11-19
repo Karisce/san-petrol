@@ -85,7 +85,7 @@ export default function StatsSection(): React.ReactElement {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5"
+          className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-5"
         >
           {stats.map((stat, idx) => {
             const Icon = stat.icon
@@ -95,28 +95,28 @@ export default function StatsSection(): React.ReactElement {
                 variants={itemVariants}
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.2 }}
-                className="group relative overflow-hidden rounded-lg border border-white/10 bg-white/5 p-6 text-center backdrop-blur-sm transition-all hover:border-white/30 hover:bg-white/10"
+                className="group relative overflow-hidden rounded-lg border border-white/10 bg-white/5 p-5 text-center backdrop-blur-sm transition-all hover:border-white/30 hover:bg-white/10 sm:p-6"
               >
                 {/* Top Accent Bar */}
                 <div className="absolute left-0 top-0 h-1 w-full rounded-tl-lg bg-white/10 transition-colors group-hover:bg-white" />
 
                 {/* Icon */}
-                <div className="mb-4 flex justify-center">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-md border border-white/20 bg-white/10 text-white transition-all duration-300 group-hover:border-white/40 group-hover:bg-white/20">
-                    <Icon size={28} />
+                <div className="mb-3 flex justify-center sm:mb-4">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-md border border-white/20 bg-white/10 text-white transition-all duration-300 group-hover:border-white/40 group-hover:bg-white/20 sm:h-14 sm:w-14">
+                    <Icon size={24} className="sm:h-7 sm:w-7" />
                   </div>
                 </div>
 
                 {/* Value */}
-                <div className="mb-2 text-4xl font-bold text-white md:text-5xl">
+                <div className="mb-1.5 text-3xl font-bold text-white sm:mb-2 sm:text-4xl md:text-5xl">
                   {stat.value}
                   {stat.suffix && (
-                    <span className="text-3xl md:text-4xl">{stat.suffix}</span>
+                    <span className="text-2xl sm:text-3xl md:text-4xl">{stat.suffix}</span>
                   )}
                 </div>
 
                 {/* Label */}
-                <div className="text-xs font-semibold uppercase tracking-wider text-white/80 md:text-sm">
+                <div className="text-[10px] font-semibold uppercase leading-tight tracking-wider text-white/80 sm:text-xs md:text-sm">
                   {stat.label}
                 </div>
               </motion.div>

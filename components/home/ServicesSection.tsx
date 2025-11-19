@@ -104,10 +104,10 @@ export default function ServicesSection(): React.ReactElement {
           transition={{ duration: 0.5 }}
           className="section-header text-center"
         >
-          <h2 className="spacing-micro text-4xl font-bold text-zinc-900 md:text-5xl">
+          <h2 className="spacing-micro text-3xl font-bold text-zinc-900 sm:text-4xl md:text-5xl">
             Servicios Especializados
           </h2>
-          <p className="mx-auto max-w-2xl text-lg text-zinc-600">
+          <p className="mx-auto max-w-2xl text-base text-zinc-600 sm:text-lg">
             Soluciones integrales para la industria petrolera
           </p>
         </motion.div>
@@ -118,7 +118,7 @@ export default function ServicesSection(): React.ReactElement {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="grid gap-6 md:grid-cols-3"
+          className="grid gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-3"
         >
           {services.map((service, idx) => {
             const Icon = service.icon
@@ -133,29 +133,29 @@ export default function ServicesSection(): React.ReactElement {
                 {/* Accent Bar */}
                 <div className="absolute left-0 top-0 h-0.5 w-full bg-zinc-200 transition-colors group-hover:bg-header-accent" />
 
-                <div className="p-6">
+                <div className="p-5 sm:p-6">
                   {/* Icon */}
-                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-md bg-header-accent/10">
-                    <Icon size={24} className="text-header-accent" />
+                  <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-md bg-header-accent/10 sm:mb-4 sm:h-12 sm:w-12">
+                    <Icon size={22} className="text-header-accent sm:h-6 sm:w-6" />
                   </div>
 
                   {/* Content */}
-                  <h3 className="mb-2 text-xl font-bold text-zinc-900">
+                  <h3 className="mb-2 text-lg font-bold text-zinc-900 sm:text-xl">
                     {service.title}
                   </h3>
-                  <p className="mb-4 text-sm leading-relaxed text-zinc-600">
+                  <p className="mb-3 text-sm leading-relaxed text-zinc-600 sm:mb-4">
                     {service.description}
                   </p>
 
                   {/* Features List - Simplified */}
-                  <ul className="mb-4 space-y-1.5">
+                  <ul className="mb-3 space-y-1.5 sm:mb-4">
                     {service.features.slice(0, 4).map((feature, featureIdx) => (
                       <li
                         key={featureIdx}
-                        className="flex items-start gap-2 text-xs text-zinc-600"
+                        className="flex items-start gap-2 text-xs text-zinc-600 sm:text-sm"
                       >
                         <div className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-zinc-400" />
-                        <span>{feature}</span>
+                        <span className="leading-snug">{feature}</span>
                       </li>
                     ))}
                   </ul>
@@ -163,12 +163,12 @@ export default function ServicesSection(): React.ReactElement {
                   {/* CTA Link */}
                   <Link
                     href={service.href}
-                    className="group/link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-header-accent transition-all hover:gap-2"
+                    className="group/link inline-flex min-h-[36px] items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-header-accent transition-all hover:gap-2 sm:text-sm"
                   >
                     <span>Ver más</span>
                     <ArrowRight
                       size={12}
-                      className="transition-transform group-hover/link:translate-x-1"
+                      className="transition-transform group-hover/link:translate-x-1 sm:h-3 sm:w-3"
                     />
                   </Link>
                 </div>
@@ -183,14 +183,14 @@ export default function ServicesSection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="spacing-md text-center"
+          className="mt-8 text-center sm:mt-12"
         >
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 rounded-sm border-2 border-header-accent bg-white px-8 py-3 text-sm font-semibold uppercase tracking-wider text-header-accent transition-all hover:bg-header-accent hover:text-white"
+            className="inline-flex min-h-[48px] items-center gap-2 rounded-sm border-2 border-header-accent bg-white px-6 py-3 text-xs font-semibold uppercase tracking-wider text-header-accent transition-all hover:bg-header-accent hover:text-white sm:px-8 sm:text-sm"
           >
             <span>Ver Todos los Servicios</span>
-            <ArrowRight size={16} />
+            <ArrowRight size={14} className="sm:h-4 sm:w-4" />
           </Link>
         </motion.div>
       </div>

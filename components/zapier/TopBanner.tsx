@@ -74,8 +74,8 @@ export default function TopBanner({
 
   return (
     <div
-      className={`relative flex w-full items-center justify-center px-4 py-3 sm:px-6 lg:px-8 ${getVariantStyles()}`}
-      style={{ minHeight: '52px' }}
+      className={`relative flex w-full items-center justify-center px-3 py-2.5 sm:px-6 sm:py-3 lg:px-8 ${getVariantStyles()}`}
+      style={{ minHeight: '48px' }}
       role="banner"
       aria-label="Promotional announcement"
     >
@@ -83,29 +83,29 @@ export default function TopBanner({
       <div className="absolute inset-0 bg-gradient-to-r from-white/5 via-transparent to-white/5" />
 
       {/* Content */}
-      <div className="relative flex flex-wrap items-center justify-center gap-3 pr-10 text-center sm:pr-12">
-        <div className="flex items-center gap-3">
-          <div className="flex h-7 w-7 items-center justify-center border border-header-accent/40 bg-header-accent/10">
+      <div className="relative flex flex-wrap items-center justify-center gap-2 pr-9 text-center sm:gap-3 sm:pr-12">
+        <div className="flex items-center gap-2 sm:gap-3">
+          <div className="hidden h-7 w-7 shrink-0 items-center justify-center border border-header-accent/40 bg-header-accent/10 xs:flex">
             {getIcon()}
           </div>
-          <span className="text-sm font-semibold uppercase tracking-wider text-white sm:text-sm">
+          <span className="text-xs font-semibold uppercase tracking-wide text-white sm:text-sm sm:tracking-wider">
             {message}
           </span>
         </div>
         <Link
           href={linkHref}
-          className="group flex items-center gap-2 text-sm font-semibold text-white transition-all hover:gap-3"
+          className="group flex min-h-[32px] items-center gap-1.5 text-xs font-semibold text-white transition-all hover:gap-2 sm:text-sm"
           aria-label={linkText}
         >
           <span>{linkText}</span>
-          <ArrowRight size={16} className="text-header-accent transition-transform group-hover:translate-x-1" />
+          <ArrowRight size={14} className="text-header-accent transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
         </Link>
       </div>
 
       {/* Close Button */}
       <button
         onClick={handleClose}
-        className="absolute right-4 top-1/2 -translate-y-1/2 p-1.5 text-gray-400 transition-all hover:bg-white/10 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 sm:right-6 lg:right-8"
+        className="absolute right-2 top-1/2 flex min-h-[32px] min-w-[32px] -translate-y-1/2 items-center justify-center p-1.5 text-gray-400 transition-all hover:bg-white/10 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 active:bg-white/20 sm:right-4 lg:right-6"
         style={{ zIndex: 9999 }}
         aria-label="Dismiss announcement"
         type="button"

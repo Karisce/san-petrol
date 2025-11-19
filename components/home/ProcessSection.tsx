@@ -82,10 +82,10 @@ export default function ProcessSection(): React.ReactElement {
           transition={{ duration: 0.5 }}
           className="section-header text-center"
         >
-          <h2 className="spacing-micro text-4xl font-bold text-zinc-900 md:text-5xl">
+          <h2 className="spacing-micro text-3xl font-bold text-zinc-900 sm:text-4xl md:text-5xl">
             Nuestro Proceso
           </h2>
-          <p className="mx-auto max-w-2xl text-lg text-zinc-600">
+          <p className="mx-auto max-w-2xl text-base text-zinc-600 sm:text-lg">
             Metodología probada para resultados óptimos
           </p>
         </motion.div>
@@ -96,7 +96,7 @@ export default function ProcessSection(): React.ReactElement {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="grid gap-6 md:grid-cols-2 lg:grid-cols-4"
+          className="grid gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-4"
         >
           {steps.map((step, idx) => {
             const Icon = step.icon
@@ -106,23 +106,23 @@ export default function ProcessSection(): React.ReactElement {
                 variants={itemVariants}
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.2 }}
-                className="group relative rounded-sm border border-zinc-200 bg-zinc-50 p-6 transition-all hover:border-zinc-300 hover:shadow-md"
+                className="group relative rounded-sm border border-zinc-200 bg-zinc-50 p-5 transition-all hover:border-zinc-300 hover:shadow-md sm:p-6"
               >
                 {/* Top Accent Bar */}
                 <div className="absolute left-0 top-0 h-0.5 w-full bg-zinc-200 transition-colors group-hover:bg-header-accent" />
 
                 {/* Number - Smaller */}
-                <div className="mb-4 text-4xl font-bold text-zinc-200">
+                <div className="mb-3 text-3xl font-bold text-zinc-200 sm:mb-4 sm:text-4xl">
                   {step.number}
                 </div>
 
                 {/* Icon */}
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-sm bg-zinc-200">
-                  <Icon size={24} className="text-zinc-700" />
+                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-sm bg-zinc-200 sm:mb-4 sm:h-12 sm:w-12">
+                  <Icon size={22} className="text-zinc-700 sm:h-6 sm:w-6" />
                 </div>
 
                 {/* Content */}
-                <h3 className="mb-2 text-xl font-bold text-zinc-900">
+                <h3 className="mb-2 text-lg font-bold text-zinc-900 sm:text-xl">
                   {step.title}
                 </h3>
                 <p className="text-sm leading-relaxed text-zinc-600">

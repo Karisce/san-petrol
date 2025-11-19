@@ -32,7 +32,7 @@ export default function CTASection(): React.ReactElement {
 
           <div className="relative mx-auto max-w-4xl text-center">
             {/* Badge */}
-            <div className="mb-6 inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
+            <div className="spacing-sm inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping bg-header-accent opacity-75"></span>
                 <span className="relative inline-flex h-2 w-2 bg-header-accent"></span>
@@ -43,7 +43,7 @@ export default function CTASection(): React.ReactElement {
             </div>
 
             {/* Heading */}
-            <h2 className="mb-6 text-4xl font-bold tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
+            <h2 className="spacing-sm text-4xl font-bold tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
               ¿Listo para Optimizar sus{' '}
               <span className="text-header-accent">
                 Operaciones Petroleras?
@@ -51,13 +51,13 @@ export default function CTASection(): React.ReactElement {
             </h2>
 
             {/* Description */}
-            <p className="mb-10 text-lg leading-relaxed text-gray-600 md:text-xl">
+            <p className="spacing-md text-lg leading-relaxed text-gray-600 md:text-xl">
               Únase a los principales campos de PEMEX que confían en SanPetrol para servicios
               petroleros de excelencia. Tecnología de vanguardia y personal certificado.
             </p>
 
             {/* CTA Buttons */}
-            <div className="mb-12 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div className="spacing-md flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
                 href="/contact"
                 className="btn-primary group"
@@ -110,7 +110,7 @@ export default function CTASection(): React.ReactElement {
             </div>
 
             {/* Trust indicators */}
-            <div className="mt-10 flex flex-wrap items-center justify-center gap-6 border-t border-gray-200 pt-8 text-sm font-medium text-gray-600">
+            <div className="spacing-md flex flex-wrap items-center justify-center gap-6 border-t border-gray-200 pt-8 text-sm font-medium text-gray-600">
               <div className="flex items-center gap-2">
                 <Shield size={16} className="text-header-accent" />
                 <span>3 Certificaciones ISO</span>

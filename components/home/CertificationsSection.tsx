@@ -55,14 +55,14 @@ export default function CertificationsSection(): React.ReactElement {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <div className="mb-8">
-              <div className="mb-4 inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
+            <div className="spacing-sm">
+              <div className="spacing-micro inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
                 <Shield size={18} className="text-header-accent" />
                 <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
                   Certificaciones ISO
                 </span>
               </div>
-              <h2 className="mb-4 text-4xl font-bold text-gray-900 md:text-5xl">
+              <h2 className="spacing-micro text-4xl font-bold text-gray-900 md:text-5xl">
                 Calidad Certificada
               </h2>
               <div className="h-0.5 w-24 bg-header-accent" />
@@ -98,14 +98,14 @@ export default function CertificationsSection(): React.ReactElement {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <div className="mb-8">
-              <div className="mb-4 inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
+            <div className="spacing-sm">
+              <div className="spacing-micro inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-4 py-2">
                 <CheckCircle2 size={18} className="text-header-accent" />
                 <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
                   Nuestros Valores
                 </span>
               </div>
-              <h2 className="mb-4 text-4xl font-bold text-gray-900 md:text-5xl">
+              <h2 className="spacing-micro text-4xl font-bold text-gray-900 md:text-5xl">
                 Compromiso Total
               </h2>
               <div className="h-0.5 w-24 bg-header-accent" />
@@ -137,7 +137,7 @@ export default function CertificationsSection(): React.ReactElement {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.6 }}
-              className="mt-8 border-l-4 border-header-accent bg-white p-6 shadow-sm"
+              className="spacing-sm border-l-4 border-header-accent bg-white p-6 shadow-sm"
             >
               <p className="text-sm italic leading-relaxed text-gray-700">
                 "Garantizamos niveles óptimos de desempeño en servicios petroleros,

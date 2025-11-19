@@ -85,7 +85,7 @@ export default function HeaderBlock(): React.ReactElement {
           {/* Main Headline */}
           <motion.h1
             variants={itemVariants}
-            className="mb-6 text-5xl font-bold leading-[1.1] tracking-tight text-white md:text-6xl lg:text-7xl"
+            className="mb-6 text-[2.7rem] font-bold leading-[1.1] tracking-tight text-white md:text-[3.375rem] lg:text-[4.05rem]"
           >
             Excelencia, Innovación
             <br />
@@ -112,7 +112,7 @@ export default function HeaderBlock(): React.ReactElement {
           <motion.div variants={itemVariants}>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-3 rounded-sm bg-header-accent px-10 py-4 text-base font-semibold text-white transition-all hover:scale-105 hover:bg-header-accent-dark"
+              className="inline-flex items-center gap-3 border-2 border-header-accent bg-header-accent px-10 py-4 text-sm font-bold uppercase tracking-wider text-white transition-all hover:scale-105 hover:border-header-accent-dark hover:bg-header-accent-dark"
             >
               <span>Descubre más</span>
               <ArrowRight size={18} />

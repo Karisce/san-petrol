@@ -115,7 +115,15 @@
 
   /* Spacing System - Consistent vertical and horizontal spacing */
   .section-spacing {
-    @apply py-20 md:py-28;
+    @apply py-24 md:py-32;
+  }
+
+  .section-spacing-sm {
+    @apply py-16 md:py-20;
+  }
+
+  .section-spacing-lg {
+    @apply py-32 md:py-40;
   }
 
   .container-padding {
@@ -123,7 +131,7 @@
   }
 
   .section-header {
-    @apply mb-16;
+    @apply mb-12 md:mb-16;
   }
 
   .spacing-micro {
@@ -131,15 +139,15 @@
   }
 
   .spacing-sm {
-    @apply mb-6;
+    @apply mb-6 md:mb-8;
   }
 
   .spacing-md {
-    @apply mb-12;
+    @apply mb-10 md:mb-12;
   }
 
   .spacing-lg {
-    @apply mb-16;
+    @apply mb-14 md:mb-16;
   }
 
   /* Button System - Sharp and decisive for action */

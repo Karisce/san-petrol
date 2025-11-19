@@ -1,6 +1,6 @@
 'use client'
 
-import { Clock, Shield, X } from 'lucide-react'
+import { Clock, Shield, X, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 
@@ -53,11 +53,11 @@ export default function TopBanner({
   const getVariantStyles = () => {
     switch (variant) {
       case 'emergency':
-        return 'bg-red-900 border-b border-red-700'
+        return 'bg-red-900/95 border-b border-red-700/50 backdrop-blur-lg'
       case 'announcement':
-        return 'bg-zinc-900 border-b border-zinc-700'
+        return 'bg-gradient-to-r from-[#2C3E50]/95 via-[#34495E]/95 to-[#2C3E50]/95 border-b border-white/10 backdrop-blur-lg'
       default:
-        return 'bg-zinc-900 border-b border-header-accent/30'
+        return 'bg-gradient-to-r from-[#2C3E50]/95 via-[#34495E]/95 to-[#2C3E50]/95 border-b border-header-accent/30 backdrop-blur-lg'
     }
   }
 
@@ -79,6 +79,8 @@ export default function TopBanner({
       role="banner"
       aria-label="Promotional announcement"
     >
+      {/* Glassmorphism overlay */}
+      <div className="absolute inset-0 bg-gradient-to-r from-white/5 via-transparent to-white/5" />
 
       {/* Content */}
       <div className="relative flex flex-wrap items-center justify-center gap-3 pr-10 text-center sm:pr-12">
@@ -92,9 +94,11 @@ export default function TopBanner({
         </div>
         <Link
           href={linkHref}
-          className="inline-flex items-center border-2 border-header-accent bg-header-accent px-5 py-1.5 text-xs font-bold uppercase tracking-wider text-white transition-all hover:border-header-accent-dark hover:bg-header-accent-dark"
+          className="group flex items-center gap-2 text-sm font-semibold text-white transition-all hover:gap-3"
+          aria-label={linkText}
         >
-          {linkText}
+          <span>{linkText}</span>
+          <ArrowRight size={16} className="text-header-accent transition-transform group-hover:translate-x-1" />
         </Link>
       </div>
 

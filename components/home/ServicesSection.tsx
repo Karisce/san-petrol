@@ -102,9 +102,9 @@ export default function ServicesSection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mb-12 text-center"
+          className="section-header text-center"
         >
-          <h2 className="mb-3 text-4xl font-bold text-zinc-900 md:text-5xl">
+          <h2 className="spacing-micro text-4xl font-bold text-zinc-900 md:text-5xl">
             Servicios Especializados
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-zinc-600">
@@ -140,7 +140,7 @@ export default function ServicesSection(): React.ReactElement {
                   </div>
 
                   {/* Content */}
-                  <h3 className="mb-2 text-lg font-bold text-zinc-900">
+                  <h3 className="mb-2 text-xl font-bold text-zinc-900">
                     {service.title}
                   </h3>
                   <p className="mb-4 text-sm leading-relaxed text-zinc-600">
@@ -183,7 +183,7 @@ export default function ServicesSection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="mt-12 text-center"
+          className="spacing-md text-center"
         >
           <Link
             href="/services"

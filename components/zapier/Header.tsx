@@ -285,7 +285,7 @@ export default function Header() {
                       handleDropdownClick(link.label, link.hasDropdown)
                       calculateDropdownPosition(e.currentTarget)
                     }}
-                    className={`group relative px-4 py-2 text-[15px] font-semibold transition-all ${
+                    className={`group relative px-4 py-2 text-base font-semibold transition-all ${
                       isCurrentRoute || isActive
                         ? 'text-header-accent'
                         : 'text-zinc-800 hover:text-zinc-900'
@@ -383,7 +383,7 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`relative px-4 py-2 text-[15px] font-semibold transition-all ${
+                className={`relative px-4 py-2 text-base font-semibold transition-all ${
                   isCurrentRoute
                     ? 'text-header-accent'
                     : 'text-zinc-800 hover:text-zinc-900'

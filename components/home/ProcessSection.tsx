@@ -80,9 +80,9 @@ export default function ProcessSection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mb-12 text-center"
+          className="section-header text-center"
         >
-          <h2 className="mb-3 text-4xl font-bold text-zinc-900 md:text-5xl">
+          <h2 className="spacing-micro text-4xl font-bold text-zinc-900 md:text-5xl">
             Nuestro Proceso
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-zinc-600">
@@ -122,7 +122,7 @@ export default function ProcessSection(): React.ReactElement {
                 </div>
 
                 {/* Content */}
-                <h3 className="mb-2 text-lg font-bold text-zinc-900">
+                <h3 className="mb-2 text-xl font-bold text-zinc-900">
                   {step.title}
                 </h3>
                 <p className="text-sm leading-relaxed text-zinc-600">

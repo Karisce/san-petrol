@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, Cog, Droplet, Gauge } from 'lucide-react'
+import { ArrowRight, Camera, Cog, Droplet, Gauge } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import Link from 'next/link'
 import React from 'react'
@@ -133,12 +133,12 @@ export default function ServicesSection(): React.ReactElement {
                 {/* Accent Bar */}
                 <div className="absolute left-0 top-0 h-0.5 w-full bg-zinc-200 transition-colors group-hover:bg-header-accent" />
 
-                <div className="p-5 sm:p-6">
-                  {/* Icon */}
-                  <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-md bg-header-accent/10 sm:mb-4 sm:h-12 sm:w-12">
-                    <Icon size={22} className="text-header-accent sm:h-6 sm:w-6" />
-                  </div>
+                {/* Image Placeholder */}
+                <div className="flex h-48 items-center justify-center bg-zinc-100">
+                  <Camera size={48} className="text-zinc-300" />
+                </div>
 
+                <div className="p-5 sm:p-6">
                   {/* Content */}
                   <h3 className="mb-2 text-lg font-bold text-zinc-900 sm:text-xl">
                     {service.title}

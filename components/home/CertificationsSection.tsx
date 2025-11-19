@@ -32,12 +32,12 @@ const certifications: Certification[] = [
 ]
 
 const commitments: string[] = [
-  'Altos estándares de calidad en todos nuestros servicios petroleros',
-  'Seguridad y salud ocupacional como prioridad en cada operación',
-  'Protección ambiental y cumplimiento de normativas vigentes',
-  'Entrega oportuna y confiable de servicios a nuestros clientes',
-  'Mejora continua mediante innovación tecnológica',
-  'Personal certificado y capacitado en estándares internacionales',
+  'Cumplimiento de los más altos estándares de calidad en todos nuestros servicios petroleros',
+  'Seguridad industrial y salud ocupacional como prioridad en cada operación',
+  'Protección del medio ambiente mediante prácticas responsables y sustentables',
+  'Entrega confiable y oportuna con documentación técnica y certificados de calidad',
+  'Innovación continua incorporando tecnología de vanguardia en medición y diagnóstico',
+  'Equipo humano altamente capacitado y certificado en estándares internacionales',
 ]
 
 export default function CertificationsSection(): React.ReactElement {
@@ -59,11 +59,11 @@ export default function CertificationsSection(): React.ReactElement {
               <div className="spacing-micro inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-3 py-1.5 sm:px-4 sm:py-2">
                 <Shield size={16} className="text-header-accent sm:h-[18px] sm:w-[18px]" />
                 <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-900 sm:text-xs">
-                  Certificaciones ISO
+                  Sistemas Certificados ISO
                 </span>
               </div>
               <h2 className="spacing-micro text-3xl font-bold text-gray-900 sm:text-4xl md:text-5xl">
-                Calidad Certificada
+                Calidad Garantizada
               </h2>
               <div className="h-0.5 w-20 bg-header-accent sm:w-24" />
             </div>
@@ -102,11 +102,11 @@ export default function CertificationsSection(): React.ReactElement {
               <div className="spacing-micro inline-flex items-center gap-2 border-l-2 border-header-accent bg-white px-3 py-1.5 sm:px-4 sm:py-2">
                 <CheckCircle2 size={16} className="text-header-accent sm:h-[18px] sm:w-[18px]" />
                 <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-900 sm:text-xs">
-                  Nuestros Valores
+                  Compromiso Corporativo
                 </span>
               </div>
               <h2 className="spacing-micro text-3xl font-bold text-gray-900 sm:text-4xl md:text-5xl">
-                Compromiso Total
+                Excelencia Operacional
               </h2>
               <div className="h-0.5 w-20 bg-header-accent sm:w-24" />
             </div>
@@ -140,9 +140,10 @@ export default function CertificationsSection(): React.ReactElement {
               className="spacing-sm border-l-4 border-header-accent bg-white p-4 shadow-sm sm:p-6"
             >
               <p className="text-xs italic leading-relaxed text-gray-700 sm:text-sm">
-                "Garantizamos niveles óptimos de desempeño en servicios petroleros,
-                cumpliendo con los más altos estándares de calidad, seguridad y
-                responsabilidad ambiental para PEMEX y la industria energética mexicana."
+                "Nos comprometemos a brindar servicios de excelencia que cumplan con los más altos
+                estándares de calidad, seguridad y responsabilidad ambiental. Nuestra misión es ser
+                el socio confiable de la industria petrolera mexicana, ofreciendo soluciones integrales
+                con tecnología de vanguardia y personal altamente calificado."
               </p>
             </motion.div>
           </motion.div>

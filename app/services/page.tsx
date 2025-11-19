@@ -1,5 +1,5 @@
-import { Box, Building2, Droplet, FileCheck, Gauge, Grid3x3, HardHat, Leaf, Shield, Target, Thermometer, Truck, Wrench, Zap } from 'lucide-react'
 import React from 'react'
+import Image from 'next/image'
 import { CardGrid, FeatureCard, PageHero } from '@/components/common'
 import { generateMetadata as genMeta } from '@/lib/metadata'
 
@@ -24,112 +24,112 @@ const services = [
     title: 'Medición de Hidrocarburos',
     description: 'Pruebas de presión, productividad y separación trifásica con tecnología avanzada',
     href: '/services/hydrocarbon-measurement',
-    icon: Gauge,
+    iconSrc: '/iconos/medicion-de-hidrocarburos.png',
     features: ['Drawdown & Build Up', 'Pruebas multitasa', 'Separación trifásica'],
   },
   {
     title: 'Tubería Flexible (Coiled Tubing)',
     description: 'Operaciones hasta 8,200m con software Cerberus/Orion para limpieza y estimulación',
     href: '/services/coiled-tubing',
-    icon: Wrench,
+    iconSrc: '/iconos/tuberia-flexible.png',
     features: ['Limpieza y calibración', 'Estimulación química', 'Registros PLT/RST'],
   },
   {
     title: 'Inducción Mecánica',
     description: 'Acondicionamiento y limpieza mecánica con unidades de última generación',
     href: '/services/mechanical-induction',
-    icon: HardHat,
+    iconSrc: '/iconos/induccion-mecanica.png',
     features: ['Limpieza mecánica', 'Retiro de obstrucciones', 'Operaciones especiales'],
   },
   {
     title: 'Línea de Acero (Wireline)',
     description: 'Registros y pruebas con equipos International Maxxforce - NOV',
     href: '/services/wireline',
-    icon: Shield,
+    iconSrc: '/iconos/linea-de-acero.png',
     features: ['RPFC/RPFF', 'PLT memoria', 'Operaciones mecánicas'],
   },
   {
     title: 'Bombeos Diversos',
     description: 'Equipos hasta 15,000 psi para pruebas FIT, LOT y estimulaciones',
     href: '/services/pumping-services',
-    icon: FileCheck,
+    iconSrc: '/iconos/bombeos-diversos.png',
     features: ['Bombas Triplex/Quintuplex', 'Hasta 15,000 psi', 'Early Production'],
   },
   {
     title: 'Estimulación a Pozos',
     description: 'Productos químicos especializados: ácidos, solventes y dispersantes',
     href: '/services/well-stimulation',
-    icon: Droplet,
+    iconSrc: '/iconos/inyeccion-de-quimicos.png',
     features: ['Ácidos pH 1-14', 'Fluidos espumados', 'Alta miscibilidad'],
   },
   {
     title: 'Inyección de Químicos',
     description: 'Control de corrosión, incrustaciones e hidratos para pozos petroleros',
     href: '/services/chemical-injection',
-    icon: Target,
+    iconSrc: '/iconos/inyeccion-de-quimicos.png',
     features: ['Antiespumante', 'Inhibidores H₂S', 'Control de corrosión'],
   },
   {
     title: 'Flush By',
     description: 'Reacondicionamiento de pozos con operaciones hasta 3,000 psi',
     href: '/services/flush-by',
-    icon: Wrench,
+    iconSrc: '/iconos/bombeos-diversos.png',
     features: ['Circulación de fluidos', 'Winches 70,000 lbs', 'Bombas Bowie'],
   },
   {
     title: 'Unidades Mezcladoras',
     description: 'Bulk (20 ton) y Batch Mixer (100 bbl) para cementación y estimulación',
     href: '/services/mixing-units',
-    icon: Building2,
+    iconSrc: '/iconos/bombeos-diversos.png',
     features: ['Bulk de cemento', 'Batch Mixer 100 bbl', 'Hasta 5,000 psi'],
   },
   {
     title: 'SCADA - Tiempo Real',
     description: 'Adquisición de datos precisa con PLC Honeywell AGA3 y HMI Ifix',
     href: '/services/scada',
-    icon: Zap,
+    iconSrc: '/iconos/adquisicion-de-datos.png',
     features: ['Hart 4-20', 'Modbus RS485', 'Compatible Endress+Hauser'],
   },
   {
     title: 'Transporte de Fluidos',
     description: 'Unidades de 20-30 m³ para agua, aceite y químicos',
     href: '/services/fluid-transport',
-    icon: Truck,
+    iconSrc: '/iconos/transporte-de-fluidos.png',
     features: ['Capacidad 20-30 m³', 'Compresor 5-30 HP', 'Multi-fluidos'],
   },
   {
     title: 'Aceite Caliente',
     description: 'Calentamiento de fluidos hasta 120°C para limpieza de parafinas',
     href: '/services/hot-oil',
-    icon: Thermometer,
+    iconSrc: '/iconos/transporte-de-fluidos.png',
     features: ['Hasta 120°C', 'Tanques 10-12 m³', 'Bombas centrífugas'],
   },
   {
     title: 'Renta de Tubería',
     description: 'Tubería y accesorios de 2" a 6" con presiones hasta 15,000 psi',
     href: '/services/pipe-rental',
-    icon: Box,
+    iconSrc: '/iconos/renta-de-tuberia-y-accesorios.png',
     features: ['Figuras 1502/206/602', 'Diámetros 2"-6"', 'Hasta 15,000 psi'],
   },
   {
     title: 'Herramientas de Completación',
     description: 'Empacadores, camisas deslizables y mandriles para terminación',
     href: '/services/completion-tools',
-    icon: Wrench,
+    iconSrc: '/iconos/herramientas-de-terminacion-de-pozos.png',
     features: ['Empacadores PCS5/PCS8', 'Camisas deslizables', 'Mandriles excéntricos'],
   },
   {
     title: 'Rehabilitación de Plantas',
     description: 'Inspección, equilibrio químico y mantenimiento de plantas de tratamiento',
     href: '/services/plant-rehabilitation',
-    icon: Leaf,
+    iconSrc: '/iconos/rehabilitacion-de-plantas-de-tratamiento.png',
     features: ['Equilibrio químico', 'Cumplimiento normativo', 'Eficiencia energética'],
   },
   {
     title: 'Servicios Auxiliares',
     description: 'Frac tanks, plantas eléctricas, torres de iluminación y más',
     href: '/services/auxiliary-services',
-    icon: Grid3x3,
+    iconSrc: '/iconos/transporte-de-fluidos.png',
     features: ['Frac tanks', 'Plantas eléctricas', 'Torres de iluminación'],
   },
 ]
@@ -157,7 +157,7 @@ export default function ServicesPage() {
             {services.map((service, idx) => (
               <FeatureCard
                 key={idx}
-                icon={service.icon}
+                iconSrc={service.iconSrc}
                 title={service.title}
                 description={service.description}
                 href={service.href}

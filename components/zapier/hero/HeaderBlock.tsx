@@ -12,11 +12,11 @@ import React, { useEffect, useState } from 'react'
  */
 
 const phrases = [
-  'Medición de Hidrocarburos',
-  'Tubería Flexible',
-  'Estimulación de Pozos',
-  'Línea de Acero',
-  'Bombeos Alta Presión',
+  'Medición de Pozos Petroleros',
+  'Tubería Flexible y Slickline',
+  'Estimulación y Diagnóstico',
+  'Inducción Mecánica',
+  'Rehabilitación de Plantas',
 ]
 
 const containerVariants = {
@@ -87,9 +87,9 @@ export default function HeaderBlock(): React.ReactElement {
             variants={itemVariants}
             className="mb-4 text-[2rem] font-bold leading-[1.15] tracking-tight text-white sm:mb-6 sm:text-[2.7rem] sm:leading-[1.1] md:text-[3.375rem] lg:text-[4.05rem]"
           >
-            Excelencia, Innovación
+            Soluciones Integrales para
             <br />
-            y Tecnología
+            la Industria Petrolera
           </motion.h1>
 
           {/* Rotating Phrase */}
@@ -114,7 +114,7 @@ export default function HeaderBlock(): React.ReactElement {
               href="/contact"
               className="inline-flex min-h-[52px] items-center gap-2 border-2 border-header-accent bg-header-accent px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-white transition-all hover:scale-105 hover:border-header-accent-dark hover:bg-header-accent-dark active:scale-100 sm:gap-3 sm:px-10 sm:py-4 sm:text-sm"
             >
-              <span>Descubre más</span>
+              <span>Solicitar Información</span>
               <ArrowRight size={16} className="sm:h-[18px] sm:w-[18px]" />
             </Link>
           </motion.div>

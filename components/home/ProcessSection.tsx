@@ -22,26 +22,26 @@ interface ProcessStep {
 const steps: ProcessStep[] = [
   {
     number: '01',
-    title: 'Consultoría',
-    description: 'Análisis de necesidades operacionales y requerimientos técnicos para sus campos petroleros.',
+    title: 'Evaluación y Diagnóstico',
+    description: 'Análisis integral de requerimientos operacionales adaptados a las necesidades específicas de su operación petrolera.',
     icon: Gauge,
   },
   {
     number: '02',
-    title: 'Planificación',
-    description: 'Diseño de solución técnica con equipos especializados y personal certificado.',
+    title: 'Diseño de Solución',
+    description: 'Planificación técnica personalizada con selección de equipos certificados, personal calificado y procedimientos operativos seguros.',
     icon: Wrench,
   },
   {
     number: '03',
-    title: 'Ejecución',
-    description: 'Implementación de servicios con tecnología de vanguardia y protocolos de seguridad ISO.',
+    title: 'Ejecución Certificada',
+    description: 'Implementación con tecnología de vanguardia, cumplimiento de normativas de seguridad industrial y protocolos ISO.',
     icon: Activity,
   },
   {
     number: '04',
-    title: 'Validación',
-    description: 'Entrega de reportes técnicos, documentación y garantía de resultados óptimos.',
+    title: 'Entrega de Resultados',
+    description: 'Documentación técnica completa, reportes operacionales detallados y garantía de calidad en todos nuestros servicios.',
     icon: CheckCircle2,
   },
 ]
@@ -83,10 +83,10 @@ export default function ProcessSection(): React.ReactElement {
           className="section-header text-center"
         >
           <h2 className="spacing-micro text-3xl font-bold text-zinc-900 sm:text-4xl md:text-5xl">
-            Nuestro Proceso
+            Nuestra Metodología
           </h2>
           <p className="mx-auto max-w-2xl text-base text-zinc-600 sm:text-lg">
-            Metodología probada para resultados óptimos
+            Proceso estandarizado bajo normas ISO para garantizar eficiencia, seguridad y resultados óptimos
           </p>
         </motion.div>
 

@@ -21,33 +21,33 @@ interface Stat {
 
 const stats: Stat[] = [
   {
-    value: '16',
-    suffix: '',
-    label: 'Servicios Especializados',
+    value: '25',
+    suffix: '+',
+    label: 'Años de Experiencia',
     icon: TrendingUp,
   },
   {
-    value: '8',
-    suffix: '+',
-    label: 'Campos PEMEX',
+    value: '16',
+    suffix: '',
+    label: 'Servicios Especializados',
     icon: Users,
   },
   {
     value: '3',
     suffix: '',
-    label: 'Certificaciones ISO',
+    label: 'Certificaciones ISO Vigentes',
     icon: Award,
   },
   {
     value: '8,200',
     suffix: 'm',
-    label: 'Profundidad Coiled Tubing',
+    label: 'Profundidad Máxima CT',
     icon: TrendingUp,
   },
   {
     value: '15,000',
     suffix: '',
-    label: 'PSI Máximo',
+    label: 'PSI Capacidad de Bombeo',
     icon: CheckCircle,
   },
 ]

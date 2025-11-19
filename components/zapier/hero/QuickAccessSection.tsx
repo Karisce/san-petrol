@@ -4,14 +4,13 @@ import {
   ArrowRight,
   CheckCircle2,
   Clock,
-  Droplet,
   Gauge,
-  Radio,
   Shield,
   Users,
   Zap
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import React, { useState } from 'react'
 
@@ -26,7 +25,7 @@ interface ServiceDetail {
   id: string
   title: string
   description: string
-  icon: LucideIcon
+  iconSrc: string
   features: string[]
   quickActions: {
     label: string
@@ -44,19 +43,19 @@ const services: ServiceDetail[] = [
   {
     id: 'medicion',
     title: 'Medición de Hidrocarburos',
-    description: 'Sistemas de medición fiscal y operacional con tecnología de vanguardia para campos petroleros',
-    icon: Gauge,
+    description: 'Incorporamos la última tecnología en medición y diagnóstico de pozos petroleros con equipos de precisión certificados',
+    iconSrc: '/iconos/medicion-de-hidrocarburos.png',
     features: [
       'Medición multifásica de alta precisión',
       'Sistemas de medición fiscal certificados',
-      'Calibración y mantenimiento en sitio',
-      'Integración con sistemas SCADA',
-      'Certificación de equipos PEMEX'
+      'Calibración y verificación en sitio',
+      'Integración con sistemas SCADA en tiempo real',
+      'Cumplimiento de normativas nacionales e internacionales'
     ],
     stats: [
-      { icon: Shield, value: '99.9%', label: 'Precisión' },
-      { icon: Clock, value: '24/7', label: 'Monitoreo' },
-      { icon: Users, value: '25+', label: 'Años experiencia' }
+      { icon: Shield, value: '99.9%', label: 'Precisión Certificada' },
+      { icon: Clock, value: '24/7', label: 'Soporte Técnico' },
+      { icon: Users, value: '25+', label: 'Años de Experiencia' }
     ],
     quickActions: [
       { label: 'Solicitar Servicio', href: '/get-quote?service=medicion', primary: true },
@@ -66,14 +65,14 @@ const services: ServiceDetail[] = [
   {
     id: 'tuberia',
     title: 'Tubería Flexible',
-    description: 'Operaciones de coiled tubing para mantenimiento, estimulación y optimización de pozos petroleros',
-    icon: Radio,
+    description: 'Unidades de tubería flexible de última generación para intervención, estimulación y mantenimiento de pozos con capacidad de 8,200 metros',
+    iconSrc: '/iconos/tuberia-flexible.png',
     features: [
-      'Limpieza mecánica de pozos',
+      'Limpieza mecánica y desplazamiento de fluidos',
       'Estimulación ácida y fracturamiento',
-      'Cementaciones de precisión',
+      'Cementaciones forzadas',
       'Operaciones de pesca y molienda',
-      'Registros de producción en tiempo real'
+      'Registro y adquisición de datos en tiempo real'
     ],
     stats: [
       { icon: Gauge, value: '20,000', label: 'PSI máx.' },
@@ -88,19 +87,19 @@ const services: ServiceDetail[] = [
   {
     id: 'wireline',
     title: 'Línea de Acero',
-    description: 'Servicios especializados de wireline para evaluación, diagnóstico y mantenimiento de pozos',
-    icon: Droplet,
+    description: 'Servicios de slickline con equipos certificados para diagnóstico, evaluación y mantenimiento de pozos petroleros',
+    iconSrc: '/iconos/linea-de-acero.png',
     features: [
       'Registros eléctricos de formación',
       'Cañoneo de pozos de alta precisión',
-      'Toma de presiones de fondo',
+      'Toma de presiones de fondo de pozo',
       'Muestreo de fluidos en condiciones de yacimiento',
-      'Instalación de válvulas y tapones'
+      'Instalación de válvulas y herramientas de fondo'
     ],
     stats: [
-      { icon: Gauge, value: '15,000', label: 'Pies máx.' },
-      { icon: Users, value: '30+', label: 'Operadores' },
-      { icon: Shield, value: 'PEMEX', label: 'Aprobado' }
+      { icon: Gauge, value: '15,000', label: 'Pies Profundidad' },
+      { icon: Users, value: '30+', label: 'Operadores Cert.' },
+      { icon: Shield, value: 'ISO', label: 'Certificado' }
     ],
     quickActions: [
       { label: 'Solicitar Servicio', href: '/get-quote?service=wireline', primary: true },
@@ -112,7 +111,6 @@ const services: ServiceDetail[] = [
 export default function QuickAccessSection(): React.ReactElement {
   const [selectedService, setSelectedService] = useState<string>(services[0]!.id)
   const activeService = services.find(s => s.id === selectedService) || services[0]!
-  const ServiceIcon = activeService.icon
 
   return (
     <section className="relative bg-gray-50 py-16 md:py-24">
@@ -125,22 +123,21 @@ export default function QuickAccessSection(): React.ReactElement {
           <div className="mb-4 inline-flex items-center gap-2 border-l-2 border-header-accent bg-gray-50 px-4 py-2">
             <Zap size={14} className="text-header-accent" />
             <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
-              Acceso Rápido a Servicios
+              Servicios Certificados
             </span>
           </div>
           <h2 className="mb-4 text-4xl font-bold text-gray-900 md:text-5xl">
-            Servicios Petroleros Especializados
+            Soluciones Técnicas Especializadas
           </h2>
           <div className="mx-auto mb-4 h-0.5 w-24 bg-header-accent" />
           <p className="mx-auto max-w-2xl text-lg text-gray-600">
-            Soluciones integrales para la industria del petróleo y gas con tecnología de vanguardia
+            Tecnología de vanguardia y personal certificado para operaciones petroleras de producción y mantenimiento
           </p>
         </div>
 
         {/* Service Selector Tabs */}
         <div className="mb-8 grid gap-6 sm:grid-cols-3">
           {services.map((service) => {
-            const Icon = service.icon
             const isActive = selectedService === service.id
 
             return (
@@ -156,13 +153,24 @@ export default function QuickAccessSection(): React.ReactElement {
                 `}
               >
                 <div className={`
-                  flex h-12 w-12 shrink-0 items-center justify-center rounded-md border-2 transition-all
+                  flex h-16 w-16 shrink-0 items-center justify-center rounded-md border-2 transition-all
                   ${isActive
                     ? 'border-white/30 bg-white/10'
                     : 'border-gray-300 bg-gray-100 group-hover:border-header-accent group-hover:bg-header-accent/10'
                   }
                 `}>
-                  <Icon size={24} className={isActive ? 'text-white' : 'text-header-accent'} />
+                  <Image
+                    src={service.iconSrc}
+                    alt={service.title}
+                    width={40}
+                    height={40}
+                    className="object-contain transition-all"
+                    style={isActive ? {
+                      filter: 'brightness(0) invert(1) drop-shadow(0 0 0.3px rgba(255,255,255,0.8))'
+                    } : {
+                      filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(110%) drop-shadow(0 0 0.3px rgba(0,188,212,0.6))'
+                    }}
+                  />
                 </div>
                 <div className="flex-1">
                   <div className={`text-sm font-bold uppercase tracking-wide ${isActive ? 'text-white' : 'text-gray-900'}`}>
@@ -184,8 +192,15 @@ export default function QuickAccessSection(): React.ReactElement {
             <div className="relative z-10 bg-white p-8 md:p-10">
               {/* Header */}
               <div className="mb-6 flex items-start gap-4">
-                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-md border-2 border-header-accent bg-white">
-                  <ServiceIcon size={32} className="text-header-accent" />
+                <div className="flex h-24 w-24 shrink-0 items-center justify-center rounded-md border-2 border-header-accent bg-white">
+                  <Image
+                    src={activeService.iconSrc}
+                    alt={activeService.title}
+                    width={60}
+                    height={60}
+                    className="object-contain"
+                    style={{ filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(110%) drop-shadow(0 0 0.3px rgba(0,188,212,0.6))' }}
+                  />
                 </div>
                 <div className="flex-1">
                   <h3 className="mb-3 text-xl font-bold text-gray-900">
@@ -243,13 +258,27 @@ export default function QuickAccessSection(): React.ReactElement {
 
                 {/* Service Icon Watermark */}
                 <div className="absolute inset-0 flex items-center justify-center opacity-10">
-                  <ServiceIcon size={200} className="text-header-accent" />
+                  <Image
+                    src={activeService.iconSrc}
+                    alt={activeService.title}
+                    width={300}
+                    height={300}
+                    className="object-contain"
+                    style={{ filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(105%)' }}
+                  />
                 </div>
 
                 {/* Image Placeholder Text */}
                 <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
-                  <div className="mb-4 flex h-20 w-20 items-center justify-center rounded-lg border-2 border-dashed border-gray-400 bg-white/80">
-                    <ServiceIcon size={40} className="text-header-accent" />
+                  <div className="mb-4 flex h-28 w-28 items-center justify-center rounded-lg border-2 border-dashed border-gray-400 bg-white/80">
+                    <Image
+                      src={activeService.iconSrc}
+                      alt={activeService.title}
+                      width={68}
+                      height={68}
+                      className="object-contain"
+                      style={{ filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(110%) drop-shadow(0 0 0.3px rgba(0,188,212,0.6))' }}
+                    />
                   </div>
                   <p className="text-sm font-semibold text-gray-600">
                     Imagen del Servicio
@@ -288,9 +317,9 @@ export default function QuickAccessSection(): React.ReactElement {
         {/* Bottom CTA */}
         <div className="mt-8 text-center">
           <p className="text-sm text-gray-600">
-            ¿Necesitas un servicio específico?{' '}
+            ¿Requiere soluciones personalizadas para su campo petrolero?{' '}
             <Link href="/contact" className="font-bold text-header-accent hover:underline">
-              Contáctanos para soluciones personalizadas
+              Contáctenos para asesoría técnica y soluciones a medida
             </Link>
           </p>
         </div>

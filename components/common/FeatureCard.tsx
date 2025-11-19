@@ -1,12 +1,18 @@
 import { ArrowRight, type LucideIcon } from 'lucide-react'
 import Link from 'next/link'
+import Image from 'next/image'
 import React, { ReactNode } from 'react'
 
 export interface FeatureCardProps {
   /**
-   * Icon component
+   * Icon component (Lucide icon)
    */
-  icon: LucideIcon
+  icon?: LucideIcon
+
+  /**
+   * Icon image source (alternative to icon)
+   */
+  iconSrc?: string
 
   /**
    * Card title
@@ -64,6 +70,7 @@ export interface FeatureCardProps {
  */
 export default function FeatureCard({
   icon: Icon,
+  iconSrc,
   title,
   description,
   href,
@@ -96,7 +103,18 @@ export default function FeatureCard({
         <div
           className={`mb-6 flex ${iconSizeClasses[size]} items-center justify-center rounded-xl bg-header-accent/10 transition-all group-hover:bg-header-accent/15`}
         >
-          <Icon className={`${iconContentSizeClasses[size]} text-header-accent`} />
+          {iconSrc ? (
+            <Image
+              src={iconSrc}
+              alt={title}
+              width={size === 'large' ? 56 : 44}
+              height={size === 'large' ? 56 : 44}
+              className="object-contain"
+              style={{ filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(110%) drop-shadow(0 0 0.3px rgba(0,188,212,0.6))' }}
+            />
+          ) : Icon ? (
+            <Icon className={`${iconContentSizeClasses[size]} text-header-accent`} />
+          ) : null}
         </div>
 
         {/* Title */}

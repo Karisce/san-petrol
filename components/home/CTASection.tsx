@@ -38,22 +38,22 @@ export default function CTASection(): React.ReactElement {
                 <span className="relative inline-flex h-2 w-2 bg-header-accent"></span>
               </span>
               <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-900 sm:text-xs">
-                Disponibles 24/7 • Respuesta Inmediata
+                Soporte Técnico 24/7 • Respuesta Garantizada
               </span>
             </div>
 
             {/* Heading */}
             <h2 className="spacing-sm text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
-              ¿Listo para Optimizar sus{' '}
+              Líder Confiable en{' '}
               <span className="text-header-accent">
-                Operaciones Petroleras?
+                Servicios Petroleros
               </span>
             </h2>
 
             {/* Description */}
             <p className="spacing-md text-sm leading-relaxed text-gray-600 sm:text-base md:text-lg lg:text-xl">
-              Únase a los principales campos de PEMEX que confían en SanPetrol para servicios
-              petroleros de excelencia. Tecnología de vanguardia y personal certificado.
+              Más de 25 años brindando soluciones especializadas a la industria petrolera.
+              Tecnología de vanguardia, personal certificado ISO y compromiso con la excelencia operacional.
             </p>
 
             {/* CTA Buttons */}
@@ -62,14 +62,14 @@ export default function CTASection(): React.ReactElement {
                 href="/contact"
                 className="btn-primary group w-full min-h-[48px] sm:w-auto"
               >
-                <span>Solicitar Información</span>
+                <span>Solicitar Cotización</span>
                 <ArrowRight size={14} className="transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
               </Link>
               <Link
                 href="/services"
                 className="btn-secondary group w-full min-h-[48px] sm:w-auto"
               >
-                <span>Ver Servicios</span>
+                <span>Portafolio de Servicios</span>
                 <ArrowRight size={14} className="transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
               </Link>
             </div>
@@ -86,7 +86,7 @@ export default function CTASection(): React.ReactElement {
                     <Phone size={20} className="sm:h-6 sm:w-6" />
                   </div>
                   <div className="min-w-0 text-left">
-                    <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 sm:text-xs">Llámenos</div>
+                    <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 sm:text-xs">Contacto Directo</div>
                     <div className="text-base font-bold text-gray-900 sm:text-lg">+52 993 353 4476</div>
                   </div>
                 </div>
@@ -102,7 +102,7 @@ export default function CTASection(): React.ReactElement {
                     <Mail size={20} className="sm:h-6 sm:w-6" />
                   </div>
                   <div className="min-w-0 text-left">
-                    <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 sm:text-xs">Escríbanos</div>
+                    <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 sm:text-xs">Correo Corporativo</div>
                     <div className="truncate text-xs font-bold text-gray-900 sm:text-sm">contacto@sanpetrol.mx</div>
                   </div>
                 </div>
@@ -113,7 +113,7 @@ export default function CTASection(): React.ReactElement {
             <div className="spacing-md flex flex-wrap items-center justify-center gap-4 border-t border-gray-200 pt-6 text-xs font-medium text-gray-600 sm:gap-6 sm:pt-8 sm:text-sm">
               <div className="flex items-center gap-1.5 sm:gap-2">
                 <Shield size={14} className="shrink-0 text-header-accent sm:h-4 sm:w-4" />
-                <span className="whitespace-nowrap">3 Certificaciones ISO</span>
+                <span className="whitespace-nowrap">Certificaciones ISO Vigentes</span>
               </div>
               <div className="flex items-center gap-1.5 sm:gap-2">
                 <div className="h-1 w-1 shrink-0 bg-header-accent" />
@@ -121,7 +121,7 @@ export default function CTASection(): React.ReactElement {
               </div>
               <div className="flex items-center gap-1.5 sm:gap-2">
                 <div className="h-1 w-1 shrink-0 bg-header-accent" />
-                <span className="whitespace-nowrap">8+ Campos PEMEX</span>
+                <span className="whitespace-nowrap">25+ Años de Experiencia</span>
               </div>
             </div>
           </div>

@@ -8,8 +8,8 @@ import StatsSection from "components/home/StatsSection"
 import HeroSection from "components/zapier/HeroSection"
 
 export const metadata: Metadata = {
-  title: "SanPetrol - Servicios Petroleros de Excelencia en México",
-  description: "Líderes en servicios petroleros: medición de hidrocarburos, tubería flexible, inducción mecánica, bombeos y más. Tecnología de vanguardia para campos de PEMEX.",
+  title: "SanPetrol - Soluciones Integrales para la Industria Petrolera",
+  description: "Líder en servicios petroleros especializados con +25 años de experiencia. Medición de hidrocarburos, tubería flexible, wireline, bombeo y estimulación. Tecnología de vanguardia y certificaciones ISO vigentes.",
 }
 
 export default function HomePage() {

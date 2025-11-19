@@ -1,63 +1,42 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Building2, Sparkles } from 'lucide-react'
+import { Sparkles } from 'lucide-react'
+import Image from 'next/image'
 import React from 'react'
 
 /**
  * TrustedByCarousel Component
  *
- * Premium carousel displaying PEMEX fields that trust SanPetrol
+ * Premium carousel displaying clients that trust SanPetrol
  * with smooth animations and modern design
  */
 
 interface Client {
   name: string
-  displayName: string
-  type: string
+  logo: string
 }
 
-const pemexClients: Client[] = [
-  {
-    name: 'samaria-luna',
-    displayName: 'Samaria-Luna',
-    type: 'Campo',
-  },
-  {
-    name: 'bellota-jujo',
-    displayName: 'Bellota-Jujo',
-    type: 'Campo',
-  },
-  {
-    name: 'macuspana',
-    displayName: 'Macuspana-Muspac',
-    type: 'Campo',
-  },
-  {
-    name: 'activo-veracruz',
-    displayName: 'Activo Veracruz',
-    type: 'Activo',
-  },
-  {
-    name: '5-presidentes',
-    displayName: '5 Presidentes',
-    type: 'Campo',
-  },
-  {
-    name: 'gespd',
-    displayName: 'GESPD',
-    type: 'Gerencia',
-  },
-  {
-    name: 'poza-rica',
-    displayName: 'Poza Rica - Altamira',
-    type: 'Región',
-  },
-  {
-    name: 'aets',
-    displayName: 'AETS',
-    type: 'Activo',
-  },
+const clients: Client[] = [
+  { name: 'Cadenas Mora', logo: '/logos/cadenas mora.png' },
+  { name: 'Chemis', logo: '/logos/chemis.png' },
+  { name: 'COSL', logo: '/logos/cosl.png' },
+  { name: 'Diavaz', logo: '/logos/diavaz.png' },
+  { name: 'Drill', logo: '/logos/drill.png' },
+  { name: 'GSM', logo: '/logos/gsm.png' },
+  { name: 'Halliburton', logo: '/logos/halliburton.png' },
+  { name: 'Harbour', logo: '/logos/harbour.png' },
+  { name: 'Hokchi', logo: '/logos/hokchi.png' },
+  { name: 'IPS', logo: '/logos/ips.png' },
+  { name: 'Mexus', logo: '/logos/mexus.png' },
+  { name: 'NS Energy', logo: '/logos/ns.png' },
+  { name: 'PEMEX', logo: '/logos/pemex.png' },
+  { name: 'Perseus', logo: '/logos/perseus.png' },
+  { name: 'Petrofac', logo: '/logos/petrofac.png' },
+  { name: 'SLB', logo: '/logos/slb.png' },
+  { name: 'Vesta', logo: '/logos/vesta.png' },
+  { name: 'Vista', logo: '/logos/vista.png' },
+  { name: 'Weatherford', logo: '/logos/watherford.png' },
 ]
 
 export default function TrustedByCarousel(): React.ReactElement {
@@ -92,13 +71,13 @@ export default function TrustedByCarousel(): React.ReactElement {
           <div className="mb-4 inline-flex items-center gap-2 border-l-2 border-header-accent bg-gray-50 px-4 py-2">
             <Sparkles size={14} className="text-header-accent" />
             <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
-              Nuestros Clientes
+              Confianza y Trayectoria
             </span>
           </div>
           <h2 className="mb-2 text-4xl font-bold text-gray-900 md:text-5xl">
-            Campos de{' '}
+            Nuestros{' '}
             <span className="text-header-accent">
-              PEMEX
+              Clientes
             </span>
           </h2>
           <div className="mx-auto h-0.5 w-24 bg-header-accent" />
@@ -126,7 +105,7 @@ export default function TrustedByCarousel(): React.ReactElement {
               }}
               className="flex shrink-0 gap-6 md:gap-8"
             >
-              {[...pemexClients, ...pemexClients, ...pemexClients].map((client, idx) => (
+              {[...clients, ...clients, ...clients].map((client, idx) => (
                 <motion.div
                   key={`${client.name}-${idx}`}
                   initial={{ opacity: 0, scale: 0.9 }}
@@ -139,22 +118,15 @@ export default function TrustedByCarousel(): React.ReactElement {
                   {/* Top Accent Bar */}
                   <div className="absolute left-0 top-0 h-1 w-full rounded-tl-lg bg-gray-100 transition-colors group-hover:bg-header-accent" />
 
-                  {/* Icon */}
-                  <div className="absolute left-6 top-1/2 -translate-y-1/2 opacity-30 transition-opacity group-hover:opacity-50">
-                    <Building2 size={28} className="text-header-accent" />
-                  </div>
-
-                  {/* Content */}
-                  <div className="relative pl-8 text-center">
-                    <div className="mb-1 text-base font-bold text-gray-900 transition-colors group-hover:text-header-accent md:text-lg">
-                      {client.displayName}
-                    </div>
-                    <div className="flex items-center justify-center gap-1.5 text-xs text-gray-600">
-                      <div className="h-1 w-1 bg-header-accent" />
-                      <span>{client.type}</span>
-                      <div className="h-1 w-1 bg-header-accent" />
-                      <span className="font-semibold text-header-accent">PEMEX</span>
-                    </div>
+                  {/* Client Logo */}
+                  <div className="relative flex items-center justify-center">
+                    <Image
+                      src={client.logo}
+                      alt={client.name}
+                      width={85}
+                      height={38}
+                      className="object-contain grayscale opacity-60 transition-all duration-300 group-hover:grayscale-0 group-hover:opacity-100"
+                    />
                   </div>
                 </motion.div>
               ))}
@@ -171,9 +143,9 @@ export default function TrustedByCarousel(): React.ReactElement {
           className="mt-12 flex flex-col items-center justify-center gap-8 md:flex-row md:gap-12"
         >
           {[
-            { value: '8+', label: 'Campos Activos' },
-            { value: '100%', label: 'Satisfacción' },
-            { value: '24/7', label: 'Disponibilidad' },
+            { value: '19+', label: 'Clientes Satisfechos' },
+            { value: '100%', label: 'Cumplimiento Normativo' },
+            { value: '24/7', label: 'Disponibilidad Operacional' },
           ].map((stat, idx) => (
             <motion.div
               key={idx}

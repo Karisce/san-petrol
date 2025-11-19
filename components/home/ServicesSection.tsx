@@ -1,8 +1,8 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, Camera, Cog, Droplet, Gauge } from 'lucide-react'
-import type { LucideIcon } from 'lucide-react'
+import { ArrowRight, Camera } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
 
@@ -15,7 +15,7 @@ import React from 'react'
 interface Service {
   title: string
   description: string
-  icon: LucideIcon
+  iconSrc: string
   href: string
   features: string[]
   number: string
@@ -25,44 +25,44 @@ const services: Service[] = [
   {
     number: '01',
     title: 'Servicios de Pozo',
-    description: 'Operaciones especializadas con tecnología de vanguardia para pozos petroleros',
-    icon: Gauge,
+    description: 'Medición, diagnóstico e intervención de pozos con tecnología de vanguardia y equipos certificados bajo estándares internacionales',
+    iconSrc: '/iconos/medicion-de-hidrocarburos.png',
     href: '/services',
     features: [
-      'Medición de Hidrocarburos',
-      'Tubería Flexible (Coiled Tubing)',
-      'Línea de Acero (Wireline)',
-      'Inducción Mecánica',
-      'SCADA - Tiempo Real',
+      'Medición de Pozos con Equipos de Precisión',
+      'Tubería Flexible (Coiled Tubing) hasta 8,200 m',
+      'Línea de Acero (Slickline) Certificada',
+      'Inducción Mecánica y Swabbing Especializado',
+      'Adquisición de Datos en Tiempo Real (SCADA)',
     ],
   },
   {
     number: '02',
     title: 'Bombeo y Estimulación',
-    description: 'Servicios de alta presión para optimización y productividad de pozos',
-    icon: Droplet,
+    description: 'Soluciones de alta presión para incrementar la producción mediante estimulación química, ácida y servicios de inyección especializados',
+    iconSrc: '/iconos/bombeos-diversos.png',
     href: '/services',
     features: [
-      'Bombeos hasta 15,000 psi',
-      'Estimulación Química y Ácida',
-      'Inyección de Químicos',
-      'Flush By (Reacondicionamiento)',
-      'Unidades Mezcladoras',
+      'Bombeos de Alta Presión hasta 15,000 psi',
+      'Estimulación Química y Ácida de Pozos',
+      'Inyección de Químicos Controlada',
+      'Servicios de Flush By',
+      'Unidades de Mezclado Especializadas',
     ],
   },
   {
     number: '03',
-    title: 'Equipos Especializados',
-    description: 'Renta de equipos y servicios auxiliares para operaciones petroleras',
-    icon: Cog,
+    title: 'Equipos y Servicios Auxiliares',
+    description: 'Portafolio completo de equipos especializados y servicios complementarios desde medición hasta rehabilitación de plantas petroleras',
+    iconSrc: '/iconos/transporte-de-fluidos.png',
     href: '/services',
     features: [
-      'Transporte de Fluidos',
+      'Transporte Especializado de Fluidos',
       'Aceite Caliente (hasta 120°C)',
       'Renta de Tubería y Accesorios',
       'Herramientas de Completación',
-      'Rehabilitación de Plantas',
-      'Servicios Auxiliares',
+      'Rehabilitación de Plantas Petroleras',
+      'Servicios Auxiliares Integrales',
     ],
   },
 ]
@@ -105,10 +105,10 @@ export default function ServicesSection(): React.ReactElement {
           className="section-header text-center"
         >
           <h2 className="spacing-micro text-3xl font-bold text-zinc-900 sm:text-4xl md:text-5xl">
-            Servicios Especializados
+            Servicios Petroleros Especializados
           </h2>
           <p className="mx-auto max-w-2xl text-base text-zinc-600 sm:text-lg">
-            Soluciones integrales para la industria petrolera
+            Soluciones integrales con tecnología de vanguardia y personal altamente calificado para la industria del petróleo y gas
           </p>
         </motion.div>
 
@@ -132,9 +132,16 @@ export default function ServicesSection(): React.ReactElement {
                 {/* Accent Bar */}
                 <div className="absolute left-0 top-0 h-0.5 w-full bg-zinc-200 transition-colors group-hover:bg-header-accent" />
 
-                {/* Image Placeholder */}
+                {/* Service Icon */}
                 <div className="flex h-48 items-center justify-center bg-zinc-100">
-                  <Camera size={48} className="text-zinc-300" />
+                  <Image
+                    src={service.iconSrc}
+                    alt={service.title}
+                    width={160}
+                    height={160}
+                    className="object-contain transition-all"
+                    style={{ filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(110%) drop-shadow(0 0 0.3px rgba(0,188,212,0.6))' }}
+                  />
                 </div>
 
                 <div className="p-5 sm:p-6">
@@ -164,7 +171,7 @@ export default function ServicesSection(): React.ReactElement {
                     href={service.href}
                     className="group/link inline-flex min-h-[36px] items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-header-accent transition-all hover:gap-2 sm:text-sm"
                   >
-                    <span>Ver más</span>
+                    <span>Conocer más</span>
                     <ArrowRight
                       size={12}
                       className="transition-transform group-hover/link:translate-x-1 sm:h-3 sm:w-3"
@@ -188,7 +195,7 @@ export default function ServicesSection(): React.ReactElement {
             href="/services"
             className="inline-flex min-h-[48px] items-center gap-2 rounded-sm border-2 border-header-accent bg-white px-6 py-3 text-xs font-semibold uppercase tracking-wider text-header-accent transition-all hover:bg-header-accent hover:text-white sm:px-8 sm:text-sm"
           >
-            <span>Ver Todos los Servicios</span>
+            <span>Explorar Portafolio Completo</span>
             <ArrowRight size={14} className="sm:h-4 sm:w-4" />
           </Link>
         </motion.div>

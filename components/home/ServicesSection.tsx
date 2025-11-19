@@ -121,7 +121,6 @@ export default function ServicesSection(): React.ReactElement {
           className="grid gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-3"
         >
           {services.map((service, idx) => {
-            const Icon = service.icon
             return (
               <motion.div
                 key={idx}

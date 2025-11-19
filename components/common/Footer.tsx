@@ -2,11 +2,6 @@
 
 import {
   ArrowRight,
-  Clock,
-  Linkedin,
-  Mail,
-  MapPin,
-  Phone,
   Shield
 } from 'lucide-react'
 import Link from 'next/link'

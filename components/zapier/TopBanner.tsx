@@ -1,6 +1,6 @@
 'use client'
 
-import { Clock, Shield, X, ArrowRight } from 'lucide-react'
+import { ArrowRight, Clock, Shield, X } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 

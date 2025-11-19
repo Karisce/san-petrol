@@ -2,14 +2,14 @@
 
 import {
   ArrowRight,
+  CheckCircle2,
+  Clock,
   Droplet,
   Gauge,
   Radio,
-  Zap,
-  CheckCircle2,
-  Clock,
   Shield,
-  Users
+  Users,
+  Zap
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import Link from 'next/link'

@@ -39,6 +39,13 @@ interface ServiceDetail {
   }[]
 }
 
+// Mapa de imágenes por servicio
+const serviceImages: Record<string, string> = {
+  medicion: '/images/wt-1.png',
+  tuberia: '/images/tf-1.png',
+  wireline: '/images/ula-1.png'
+}
+
 const services: ServiceDetail[] = [
   {
     id: 'medicion',
@@ -268,27 +275,15 @@ export default function QuickAccessSection(): React.ReactElement {
                   />
                 </div>
 
-                {/* Image Placeholder Text */}
-                <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
-                  <div className="mb-4 flex h-28 w-28 items-center justify-center rounded-lg border-2 border-dashed border-gray-400 bg-white/80">
-                    <Image
-                      src={activeService.iconSrc}
-                      alt={activeService.title}
-                      width={68}
-                      height={68}
-                      className="object-contain"
-                      style={{ filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(110%) drop-shadow(0 0 0.3px rgba(0,188,212,0.6))' }}
-                    />
-                  </div>
-                  <p className="text-sm font-semibold text-gray-600">
-                    Imagen del Servicio
-                  </p>
-                  <p className="mt-1 text-xs text-gray-500">
-                    Recomendado: 800x600px
-                  </p>
-                  <p className="mt-2 max-w-xs text-xs text-gray-500">
-                    Foto de equipo en campo, operaciones, o personal técnico
-                  </p>
+                {/* Service Image */}
+                <div className="absolute inset-0">
+                  <Image
+                    src={serviceImages[activeService.id] || '/images/wt-1.png'}
+                    alt={activeService.title}
+                    width={800}
+                    height={600}
+                    className="h-full w-full object-cover"
+                  />
                 </div>
 
                 {/* Gradient Overlay */}

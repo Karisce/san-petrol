@@ -15,7 +15,8 @@ import React from 'react'
 interface Service {
   title: string
   description: string
-  iconSrc: string
+  iconSrc?: string
+  imageSrc?: string
   href: string
   features: string[]
   number: string
@@ -26,7 +27,7 @@ const services: Service[] = [
     number: '01',
     title: 'Servicios de Pozo',
     description: 'Medición, diagnóstico e intervención de pozos con tecnología de vanguardia y equipos certificados bajo estándares internacionales',
-    iconSrc: '/iconos/medicion-de-hidrocarburos.png',
+    imageSrc: '/images/wt-1.png',
     href: '/services',
     features: [
       'Medición de Pozos con Equipos de Precisión',
@@ -40,7 +41,7 @@ const services: Service[] = [
     number: '02',
     title: 'Bombeo y Estimulación',
     description: 'Soluciones de alta presión para incrementar la producción mediante estimulación química, ácida y servicios de inyección especializados',
-    iconSrc: '/iconos/bombeos-diversos.png',
+    imageSrc: '/images/bombeo.jpg',
     href: '/services',
     features: [
       'Bombeos de Alta Presión hasta 15,000 psi',
@@ -54,7 +55,7 @@ const services: Service[] = [
     number: '03',
     title: 'Equipos y Servicios Auxiliares',
     description: 'Portafolio completo de equipos especializados y servicios complementarios desde medición hasta rehabilitación de plantas petroleras',
-    iconSrc: '/iconos/transporte-de-fluidos.png',
+    imageSrc: '/images/wt-2.png',
     href: '/services',
     features: [
       'Transporte Especializado de Fluidos',
@@ -132,16 +133,26 @@ export default function ServicesSection(): React.ReactElement {
                 {/* Accent Bar */}
                 <div className="absolute left-0 top-0 h-0.5 w-full bg-zinc-200 transition-colors group-hover:bg-header-accent" />
 
-                {/* Service Icon */}
-                <div className="flex h-48 items-center justify-center bg-zinc-100">
-                  <Image
-                    src={service.iconSrc}
-                    alt={service.title}
-                    width={160}
-                    height={160}
-                    className="object-contain transition-all"
-                    style={{ filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(110%) drop-shadow(0 0 0.3px rgba(0,188,212,0.6))' }}
-                  />
+                {/* Service Image or Icon */}
+                <div className="flex h-48 items-center justify-center bg-zinc-100 overflow-hidden">
+                  {service.imageSrc ? (
+                    <Image
+                      src={service.imageSrc}
+                      alt={service.title}
+                      width={800}
+                      height={600}
+                      className="h-full w-full object-cover transition-all"
+                    />
+                  ) : (
+                    <Image
+                      src={service.iconSrc!}
+                      alt={service.title}
+                      width={160}
+                      height={160}
+                      className="object-contain transition-all"
+                      style={{ filter: 'invert(60%) sepia(85%) saturate(3500%) hue-rotate(160deg) brightness(95%) contrast(110%) drop-shadow(0 0 0.3px rgba(0,188,212,0.6))' }}
+                    />
+                  )}
                 </div>
 
                 <div className="p-5 sm:p-6">

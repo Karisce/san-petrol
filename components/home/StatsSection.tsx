@@ -75,7 +75,7 @@ const itemVariants = {
 
 export default function StatsSection(): React.ReactElement {
   return (
-    <section className="relative bg-gradient-to-br from-header-accent via-header-accent to-header-accent-dark py-20 md:py-24">
+    <section className="section-spacing relative bg-gradient-to-br from-header-accent via-header-accent to-header-accent-dark">
       {/* Subtle Grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:80px_80px]" />
 
@@ -95,28 +95,28 @@ export default function StatsSection(): React.ReactElement {
                 variants={itemVariants}
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.2 }}
-                className="group relative border border-white/10 bg-white/5 p-8 text-center backdrop-blur-sm transition-all hover:border-white/30 hover:bg-white/10"
+                className="group relative overflow-hidden rounded-lg border border-white/10 bg-white/5 p-6 text-center backdrop-blur-sm transition-all hover:border-white/30 hover:bg-white/10"
               >
                 {/* Top Accent Bar */}
-                <div className="absolute left-0 top-0 h-1 w-full bg-white/10 transition-colors group-hover:bg-white" />
+                <div className="absolute left-0 top-0 h-1 w-full rounded-tl-lg bg-white/10 transition-colors group-hover:bg-white" />
 
                 {/* Icon */}
                 <div className="mb-4 flex justify-center">
-                  <div className="flex h-14 w-14 items-center justify-center border border-white/20 bg-white/10 text-white transition-all duration-300 group-hover:border-white/40 group-hover:bg-white/20">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-md border border-white/20 bg-white/10 text-white transition-all duration-300 group-hover:border-white/40 group-hover:bg-white/20">
                     <Icon size={28} />
                   </div>
                 </div>
 
                 {/* Value */}
-                <div className="mb-2 text-5xl font-bold text-white md:text-6xl">
+                <div className="mb-2 text-4xl font-bold text-white md:text-5xl">
                   {stat.value}
                   {stat.suffix && (
-                    <span className="text-4xl md:text-5xl">{stat.suffix}</span>
+                    <span className="text-3xl md:text-4xl">{stat.suffix}</span>
                   )}
                 </div>
 
                 {/* Label */}
-                <div className="text-sm font-semibold uppercase tracking-wider text-white/80 md:text-base">
+                <div className="text-xs font-semibold uppercase tracking-wider text-white/80 md:text-sm">
                   {stat.label}
                 </div>
               </motion.div>

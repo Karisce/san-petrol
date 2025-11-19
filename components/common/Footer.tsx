@@ -1,9 +1,6 @@
 'use client'
 
 import {
-  Facebook as _Facebook,
-  Instagram as _Instagram,
-  Youtube as _Youtube,
   ArrowRight,
   Clock,
   Linkedin,
@@ -78,101 +75,92 @@ const certifications = [
   'ISO 45001:2018'
 ]
 
-const socialLinks = [
-  { icon: Linkedin, href: 'https://www.linkedin.com/company/sanpetrol-xxi/', label: 'LinkedIn' }
-]
 
 export default function Footer(): React.ReactElement {
-  const currentYear = new Date().getFullYear()
-
   return (
-    <footer className="bg-gray-900 text-gray-300">
+    <footer className="relative overflow-hidden bg-zinc-900 text-gray-100">
+      {/* Top Border */}
+      <div className="h-px bg-zinc-800" />
+
       {/* Main Footer Content */}
-      <div className="mx-auto w-full max-w-7xl px-6 py-12 md:px-8 md:py-16">
+      <div className="relative mx-auto w-full max-w-6xl px-6 py-12 md:px-8 md:py-16">
         <div className="grid gap-12 lg:grid-cols-[1.5fr_repeat(4,1fr)]">
           {/* Company Info Column */}
           <div>
-            <Link href="/" className="mb-6 inline-flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center bg-header-accent">
-                <Shield size={24} className="text-white" />
-              </div>
-              <span className="text-xl font-bold text-white">SanPetrol</span>
+            <Link href="/" className="mb-6 inline-block">
+              <img src="/images/sp-logo.png" alt="SanPetrol XXI" className="h-12 w-auto" />
             </Link>
 
-            <p className="mb-6 text-sm leading-relaxed text-gray-400">
+            <p className="mb-6 text-sm leading-relaxed text-gray-200">
               Empresa líder en servicios petroleros en México. Medición de hidrocarburos, tubería flexible,
               inducción mecánica y más. Tecnología de vanguardia y personal certificado para campos de PEMEX.
             </p>
 
             {/* Contact Info */}
-            <div className="space-y-3">
+            <div className="space-y-2.5 border-l-2 border-header-accent/30 pl-4">
               <a
                 href="tel:+529933534476"
-                className="flex items-center gap-3 text-sm text-gray-400 transition-colors hover:text-header-accent"
+                className="group flex items-center gap-3 text-sm text-gray-100 transition-colors hover:text-header-accent"
               >
-                <Phone size={18} className="shrink-0" />
-                <span>+52 993 353 4476</span>
+                <div className="flex h-8 w-8 items-center justify-center rounded-sm border border-gray-700 bg-gray-950 transition-all group-hover:border-header-accent group-hover:bg-header-accent">
+                  <Phone size={14} className="transition-colors group-hover:text-white" />
+                </div>
+                <span className="font-medium">+52 993 353 4476</span>
               </a>
               <a
                 href="mailto:contacto@sanpetrol.mx"
-                className="flex items-center gap-3 text-sm text-gray-400 transition-colors hover:text-header-accent"
+                className="group flex items-center gap-3 text-sm text-gray-100 transition-colors hover:text-header-accent"
               >
-                <Mail size={18} className="shrink-0" />
-                <span>contacto@sanpetrol.mx</span>
+                <div className="flex h-8 w-8 items-center justify-center rounded-sm border border-gray-700 bg-gray-950 transition-all group-hover:border-header-accent group-hover:bg-header-accent">
+                  <Mail size={14} className="transition-colors group-hover:text-white" />
+                </div>
+                <span className="font-medium">contacto@sanpetrol.mx</span>
               </a>
               <a
-                href="mailto:licitaciones@sanpetrol.mx"
-                className="flex items-center gap-3 text-sm text-gray-400 transition-colors hover:text-header-accent"
+                href="https://www.linkedin.com/company/sanpetrol-xxi/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center gap-3 text-sm text-gray-100 transition-colors hover:text-header-accent"
               >
-                <Mail size={18} className="shrink-0" />
-                <span>licitaciones@sanpetrol.mx</span>
+                <div className="flex h-8 w-8 items-center justify-center rounded-sm border border-gray-700 bg-gray-950 transition-all group-hover:border-header-accent group-hover:bg-header-accent">
+                  <Linkedin size={14} className="transition-colors group-hover:text-white" />
+                </div>
+                <span className="font-medium">LinkedIn</span>
               </a>
-              <div className="flex items-start gap-3 text-sm text-gray-400">
-                <MapPin size={18} className="mt-0.5 shrink-0" />
-                <span>Torre Ankor - Tabasco 2000<br />Villahermosa, Tabasco</span>
+              <div className="flex items-start gap-3 text-sm text-gray-100">
+                <div className="mt-0.5 flex h-8 w-8 items-center justify-center rounded-sm border border-gray-700 bg-gray-950">
+                  <MapPin size={14} />
+                </div>
+                <span className="mt-1 font-medium">Torre Ankor - Tabasco 2000<br />Villahermosa, Tabasco</span>
               </div>
-              <div className="flex items-center gap-3 text-sm text-gray-400">
-                <Clock size={18} className="shrink-0" />
-                <span>Lun - Vie: 8:00 AM - 6:00 PM</span>
+              <div className="flex items-center gap-3 text-sm text-gray-100">
+                <div className="flex h-8 w-8 items-center justify-center rounded-sm border border-gray-700 bg-gray-950">
+                  <Clock size={14} />
+                </div>
+                <span className="font-medium">Lun - Vie: 8:00 AM - 6:00 PM</span>
               </div>
-            </div>
-
-            {/* Social Links */}
-            <div className="mt-6 flex gap-3">
-              {socialLinks.map((social) => {
-                const Icon = social.icon
-                return (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex h-10 w-10 items-center justify-center bg-gray-800 text-gray-400 transition-all hover:bg-header-accent hover:text-white"
-                    aria-label={social.label}
-                  >
-                    <Icon size={18} />
-                  </a>
-                )
-              })}
             </div>
           </div>
 
           {/* Navigation Columns */}
           {footerSections.map((section) => (
             <div key={section.title}>
-              <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">
-                {section.title}
-              </h3>
-              <ul className="space-y-3">
+              <div className="mb-4 flex items-center gap-2">
+                <div className="h-px flex-1 bg-gray-700" />
+                <h3 className="text-xs font-bold uppercase tracking-wider text-white">
+                  {section.title}
+                </h3>
+              </div>
+              <ul className="space-y-2">
                 {section.links.map((link) => (
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="group inline-flex items-center text-sm text-gray-400 transition-colors hover:text-header-accent"
+                      className="group inline-flex items-center border-l-2 border-transparent pl-3 text-sm text-gray-200 transition-all hover:border-header-accent hover:text-header-accent"
                     >
-                      <span>{link.label}</span>
+                      <span className="font-medium">{link.label}</span>
                       <ArrowRight
-                        size={14}
+                        size={12}
                         className="ml-1 opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100"
                       />
                     </Link>
@@ -184,17 +172,20 @@ export default function Footer(): React.ReactElement {
         </div>
 
         {/* Certifications Badge Section */}
-        <div className="mt-12 border-t border-gray-800 pt-8">
-          <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
-            <div>
-              <h4 className="mb-3 text-sm font-semibold text-white">
-                Certificaciones y Acreditaciones
-              </h4>
+        <div className="mt-12 border-t-2 border-gray-700 pt-8">
+          <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
+            <div className="flex-1">
+              <div className="mb-4 flex items-center gap-3">
+                <Shield size={18} className="text-header-accent" />
+                <h4 className="text-sm font-bold uppercase tracking-wider text-white">
+                  Certificaciones ISO
+                </h4>
+              </div>
               <div className="flex flex-wrap gap-3">
                 {certifications.map((cert) => (
                   <span
                     key={cert}
-                    className="border border-gray-700 bg-gray-800 px-3 py-1.5 text-xs font-medium text-gray-300"
+                    className="rounded-sm border-2 border-gray-700 bg-gray-950 px-4 py-2 text-xs font-bold uppercase tracking-wider text-gray-100 transition-all hover:border-header-accent hover:text-header-accent"
                   >
                     {cert}
                   </span>
@@ -203,38 +194,13 @@ export default function Footer(): React.ReactElement {
             </div>
 
             {/* CTA Button */}
-            <div className="w-full md:w-auto">
+            <div className="w-full lg:w-auto">
               <Link
                 href="/contact"
-                className="btn-primary group w-full md:w-auto"
+                className="group inline-flex w-full items-center justify-center gap-2 border-2 border-header-accent bg-header-accent px-8 py-3.5 text-sm font-semibold uppercase tracking-wider text-white transition-all hover:border-header-accent-dark hover:bg-header-accent-dark lg:w-auto"
               >
                 <span>Solicitar Información</span>
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Bottom Bar */}
-      <div className="border-t border-gray-800 bg-gray-950">
-        <div className="mx-auto w-full max-w-7xl px-6 py-6 md:px-8">
-          <div className="flex flex-col items-center justify-between gap-4 text-sm text-gray-500 md:flex-row">
-            <div className="text-center md:text-left">
-              © {currentYear} SanPetrol XXI. Todos los derechos reservados.
-            </div>
-            <div className="flex flex-wrap justify-center gap-6">
-              <Link href="/privacy" className="transition-colors hover:text-header-accent">
-                Privacidad
-              </Link>
-              <Link href="/terms" className="transition-colors hover:text-header-accent">
-                Términos
-              </Link>
-              <Link href="/cookies" className="transition-colors hover:text-header-accent">
-                Cookies
-              </Link>
-              <Link href="/legal" className="transition-colors hover:text-header-accent">
-                Avisos Legales
               </Link>
             </div>
           </div>

@@ -25,10 +25,10 @@ export default function CTASection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="relative border border-gray-200 bg-gray-50 p-12 shadow-lg md:p-16"
+          className="relative rounded-xl border border-gray-200 bg-gray-50 p-12 shadow-lg md:p-16"
         >
           {/* Top Accent Bar */}
-          <div className="absolute left-0 top-0 h-1 w-full bg-header-accent" />
+          <div className="absolute left-0 top-0 h-1 w-full rounded-tl-xl bg-header-accent" />
 
           <div className="relative mx-auto max-w-4xl text-center">
             {/* Badge */}
@@ -78,11 +78,11 @@ export default function CTASection(): React.ReactElement {
             <div className="grid gap-6 sm:grid-cols-2">
               <a
                 href="tel:+529933534476"
-                className="group relative overflow-hidden border border-gray-200 bg-white p-6 transition-all hover:border-header-accent hover:shadow-lg"
+                className="group relative overflow-hidden rounded-lg border border-gray-200 bg-white p-6 transition-all hover:border-header-accent hover:shadow-lg"
               >
-                <div className="absolute left-0 top-0 h-full w-1 bg-gray-100 transition-colors group-hover:bg-header-accent" />
+                <div className="absolute left-0 top-0 h-full w-1 rounded-l-lg bg-gray-100 transition-colors group-hover:bg-header-accent" />
                 <div className="flex items-center gap-4">
-                  <div className="flex h-14 w-14 shrink-0 items-center justify-center border border-header-accent/20 bg-header-accent/5 text-header-accent transition-all group-hover:bg-header-accent group-hover:text-white">
+                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-md border border-header-accent/20 bg-header-accent/5 text-header-accent transition-all group-hover:bg-header-accent group-hover:text-white">
                     <Phone size={24} />
                   </div>
                   <div className="text-left">
@@ -94,11 +94,11 @@ export default function CTASection(): React.ReactElement {
 
               <a
                 href="mailto:contacto@sanpetrol.mx"
-                className="group relative overflow-hidden border border-gray-200 bg-white p-6 transition-all hover:border-header-accent hover:shadow-lg"
+                className="group relative overflow-hidden rounded-lg border border-gray-200 bg-white p-6 transition-all hover:border-header-accent hover:shadow-lg"
               >
-                <div className="absolute left-0 top-0 h-full w-1 bg-gray-100 transition-colors group-hover:bg-header-accent" />
+                <div className="absolute left-0 top-0 h-full w-1 rounded-l-lg bg-gray-100 transition-colors group-hover:bg-header-accent" />
                 <div className="flex items-center gap-4">
-                  <div className="flex h-14 w-14 shrink-0 items-center justify-center border border-header-accent/20 bg-header-accent/5 text-header-accent transition-all group-hover:bg-header-accent group-hover:text-white">
+                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-md border border-header-accent/20 bg-header-accent/5 text-header-accent transition-all group-hover:bg-header-accent group-hover:text-white">
                     <Mail size={24} />
                   </div>
                   <div className="text-left">

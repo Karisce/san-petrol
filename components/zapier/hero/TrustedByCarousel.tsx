@@ -95,12 +95,12 @@ export default function TrustedByCarousel(): React.ReactElement {
               Nuestros Clientes
             </span>
           </div>
-          <h3 className="mb-2 text-2xl font-bold text-gray-900 md:text-3xl">
+          <h2 className="mb-2 text-4xl font-bold text-gray-900 md:text-5xl">
             Campos de{' '}
             <span className="text-header-accent">
               PEMEX
             </span>
-          </h3>
+          </h2>
           <div className="mx-auto h-0.5 w-24 bg-header-accent" />
         </motion.div>
 
@@ -134,10 +134,10 @@ export default function TrustedByCarousel(): React.ReactElement {
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.05 }}
                   whileHover={{ y: -4 }}
-                  className="group relative flex h-28 w-64 shrink-0 items-center justify-center overflow-hidden border border-gray-200 bg-white px-8 transition-all duration-300 hover:border-header-accent hover:shadow-xl md:h-32 md:w-72"
+                  className="group relative flex h-28 w-64 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-gray-200 bg-white px-8 transition-all duration-300 hover:border-header-accent hover:shadow-xl md:h-32 md:w-72"
                 >
                   {/* Top Accent Bar */}
-                  <div className="absolute left-0 top-0 h-1 w-full bg-gray-100 transition-colors group-hover:bg-header-accent" />
+                  <div className="absolute left-0 top-0 h-1 w-full rounded-tl-lg bg-gray-100 transition-colors group-hover:bg-header-accent" />
 
                   {/* Icon */}
                   <div className="absolute left-6 top-1/2 -translate-y-1/2 opacity-30 transition-opacity group-hover:opacity-50">

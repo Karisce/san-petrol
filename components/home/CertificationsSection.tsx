@@ -77,9 +77,9 @@ export default function CertificationsSection(): React.ReactElement {
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.1 }}
                   whileHover={{ y: -4 }}
-                  className="group relative border border-gray-200 bg-white p-6 transition-all duration-300 hover:border-header-accent hover:shadow-lg"
+                  className="group relative rounded-lg border border-gray-200 bg-white p-6 transition-all duration-300 hover:border-header-accent hover:shadow-lg"
                 >
-                  <div className="absolute left-0 top-0 h-1 w-full bg-gray-100 transition-colors group-hover:bg-header-accent" />
+                  <div className="absolute left-0 top-0 h-1 w-full rounded-tl-lg bg-gray-100 transition-colors group-hover:bg-header-accent" />
                   <div className="mb-2 text-lg font-bold text-gray-900">
                     {cert.name}
                   </div>

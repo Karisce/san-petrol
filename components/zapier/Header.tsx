@@ -1,23 +1,27 @@
 'use client'
 
 import {
-  Code as _Code,
-  FileText as _FileText,
-  Grid3x3 as _Grid3x3,
+  Activity,
   ArrowRight,
+  Award,
   BookOpen,
   Building2,
   ChevronDown,
-  Database,
-  GraduationCap,
-  Headphones,
+  Cog,
+  Droplet,
+  Flame,
+  Gauge,
+  Leaf,
+  MapPin,
   Menu,
+  Monitor,
+  Package,
   Shield,
   Sparkles,
+  Target,
   TrendingUp,
-  Users,
-  Wand2,
-  Workflow,
+  Truck,
+  Wrench,
   X,
   Zap,
 } from 'lucide-react'
@@ -61,160 +65,121 @@ interface MegaMenuSection {
 }
 
 const mainNavLinks: NavLink[] = [
-  { label: 'Services', href: '/services', hasDropdown: true },
-  { label: 'Solutions', href: '/solutions', hasDropdown: true },
-  { label: 'About', href: '/about', hasDropdown: true },
-  { label: 'Projects', href: '/projects', hasDropdown: false },
-  { label: 'Careers', href: '/careers', hasDropdown: false },
+  { label: 'Servicios', href: '/services', hasDropdown: true },
+  { label: 'Nosotros', href: '/about', hasDropdown: true },
+  { label: 'Carreras', href: '/careers', hasDropdown: false },
+  { label: 'Blog', href: '/blog', hasDropdown: false },
+  { label: 'Contacto', href: '/contact', hasDropdown: false },
 ]
 
-const secondaryNavLinks: NavLink[] = [
-  { label: 'Certifications', href: '/certifications', icon: Shield },
-  { label: 'Contact Us', href: '/contact' },
-]
+const secondaryNavLinks: NavLink[] = []
 
 // Mega Menu Content Definitions
 const megaMenuContent: Record<string, MegaMenuSection[]> = {
-  Services: [
+  Servicios: [
     {
-      title: 'Inspección',
+      title: 'Servicios Principales',
       items: [
         {
-          title: 'Ensayos No Destructivos',
-          description: 'Ultrasonido, líquidos penetrantes y partículas magnéticas',
-          href: '/services/ndt-testing',
-          icon: Shield,
+          title: 'Medición de Hidrocarburos',
+          description: 'Medición fiscal y operacional certificada',
+          href: '/services/hydrocarbon-measurement',
+          icon: Gauge,
         },
         {
-          title: 'Inspección Visual',
-          description: 'Evaluación detallada de equipos y estructuras',
-          href: '/services/visual-inspection',
-          icon: Sparkles,
+          title: 'Tubería Flexible',
+          description: 'Coiled Tubing hasta 8,200m profundidad',
+          href: '/services/coiled-tubing',
+          icon: Activity,
         },
         {
-          title: 'Radiografía Industrial',
-          description: 'Interpretación de imágenes radiográficas',
-          href: '/services/radiography',
-          icon: Database,
-        },
-      ],
-    },
-    {
-      title: 'Certificación',
-      items: [
-        {
-          title: 'Equipos de Izaje',
-          description: 'Grúas, aparejos y accesorios certificados',
-          href: '/services/lifting-equipment',
-          icon: TrendingUp,
-        },
-        {
-          title: 'Maquinaria Pesada',
-          description: 'Certificación de montacargas y plataformas',
-          href: '/services/heavy-machinery',
-          icon: Building2,
-        },
-        {
-          title: 'Certificación de Personal',
-          description: 'Operadores y técnicos certificados',
-          href: '/services/personnel-certification',
-          icon: Users,
-        },
-      ],
-    },
-  ],
-  Solutions: [
-    {
-      title: 'Por Industria',
-      items: [
-        {
-          title: 'Sector Petrolero',
-          description: 'Soluciones especializadas para oil & gas',
-          href: '/solutions/oil-gas',
+          title: 'Línea de Acero',
+          description: 'Wireline para registros y cañoneo',
+          href: '/services/wireline',
           icon: Zap,
         },
         {
-          title: 'Construcción',
-          description: 'Servicios para la industria de la construcción',
-          href: '/solutions/construction',
-          icon: Building2,
-        },
-        {
-          title: 'Sector Industrial',
-          description: 'Inspecciones y certificaciones industriales',
-          href: '/solutions/industrial',
-          icon: Workflow,
+          title: 'Bombeos Alta Presión',
+          description: 'Hasta 15,000 PSI para estimulación',
+          href: '/services/high-pressure-pumping',
+          icon: Droplet,
         },
       ],
     },
     {
-      title: 'Capacitación',
+      title: 'Servicios Especializados',
       items: [
         {
-          title: 'Seguridad Industrial',
-          description: 'Cursos de seguridad básica y avanzada',
-          href: '/solutions/safety-training',
-          icon: Shield,
+          title: 'Estimulación de Pozos',
+          description: 'Tratamientos ácidos y químicos',
+          href: '/services/well-stimulation',
+          icon: Sparkles,
         },
         {
-          title: 'Operación de Equipos',
-          description: 'Capacitación para operadores certificados',
-          href: '/solutions/equipment-training',
-          icon: GraduationCap,
+          title: 'SCADA - Tiempo Real',
+          description: 'Monitoreo y control automatizado',
+          href: '/services/scada',
+          icon: Monitor,
         },
         {
-          title: 'Primeros Auxilios',
-          description: 'RCP y manejo de emergencias',
-          href: '/solutions/first-aid',
-          icon: Headphones,
+          title: 'Herramientas Completación',
+          description: 'Empacadores y accesorios especializados',
+          href: '/services/completion-tools',
+          icon: Wrench,
+        },
+        {
+          title: 'Ver Todos los Servicios',
+          description: '16 servicios especializados disponibles',
+          href: '/services',
+          icon: TrendingUp,
         },
       ],
     },
   ],
-  About: [
+  Nosotros: [
     {
-      title: 'Empresa',
+      title: 'Nuestra Empresa',
       items: [
         {
-          title: 'Misión y Visión',
-          description: 'Nuestro propósito y objetivos',
-          href: '/about/mission-vision',
-          icon: BookOpen,
-        },
-        {
-          title: 'Política de Calidad',
-          description: 'Compromiso con la excelencia',
-          href: '/about/quality-policy',
-          icon: Shield,
-        },
-        {
-          title: 'Ubicaciones',
-          description: 'Oficinas y centros de servicio',
-          href: '/about/locations',
+          title: 'Quiénes Somos',
+          description: 'Líder en servicios petroleros México',
+          href: '/about',
           icon: Building2,
+        },
+        {
+          title: 'Misión y Visión',
+          description: 'Compromiso con la excelencia',
+          href: '/about/mission-vision',
+          icon: Target,
+        },
+        {
+          title: 'Historia',
+          description: 'Nuestra trayectoria',
+          href: '/about/history',
+          icon: BookOpen,
         },
       ],
     },
     {
-      title: 'Compromiso',
+      title: 'Calidad y Seguridad',
       items: [
         {
-          title: 'Seguridad y Salud',
-          description: 'Cero incidentes, cultura de prevención',
+          title: 'Certificaciones',
+          description: 'ISO 9001, 14001, 45001',
+          href: '/certifications',
+          icon: Award,
+        },
+        {
+          title: 'Seguridad',
+          description: 'HSE en cada operación',
           href: '/about/safety-health',
           icon: Shield,
         },
         {
-          title: 'Medio Ambiente',
-          description: 'Protección ambiental y sostenibilidad',
-          href: '/about/environment',
-          icon: Sparkles,
-        },
-        {
-          title: 'Mejora Continua',
-          description: 'Perfeccionamiento constante de servicios',
-          href: '/about/continuous-improvement',
-          icon: TrendingUp,
+          title: 'Ubicación',
+          description: 'Villahermosa, Tabasco',
+          href: '/about/locations',
+          icon: MapPin,
         },
       ],
     },
@@ -296,16 +261,13 @@ export default function Header() {
 
   return (
     <header
-      className="sticky top-0 z-50 w-full border-b border-header-border bg-header-bg"
+      className="sticky top-0 z-50 w-full border-b border-zinc-200 bg-white backdrop-blur-sm"
       data-testid="header"
     >
-      <div className="mx-auto flex w-full items-center justify-between gap-4 px-4 py-3 md:px-6 lg:px-10">
+      <div className="mx-auto flex w-full items-center justify-between gap-8 px-6 py-3 md:px-8 lg:px-12">
         {/* Logo */}
-        <Link href="/" className="flex shrink-0 items-center gap-2 md:gap-3" aria-label="SanPetrol">
-          <div className="flex h-9 w-9 items-center justify-center bg-header-accent md:h-10 md:w-10">
-            <Shield size={24} className="text-white" />
-          </div>
-          <span className="text-base font-bold leading-none text-header-accent md:text-xl">SanPetrol</span>
+        <Link href="/" className="flex shrink-0 items-center gap-2.5" aria-label="SanPetrol">
+          <img src="/images/sp-logo.png" alt="SanPetrol" className="h-10 w-auto" />
         </Link>
 
         {/* Desktop Main Navigation */}
@@ -323,66 +285,83 @@ export default function Header() {
                       handleDropdownClick(link.label, link.hasDropdown)
                       calculateDropdownPosition(e.currentTarget)
                     }}
-                    className={`group relative rounded px-3 py-2 text-sm font-medium transition-colors hover:bg-header-hover ${
+                    className={`group relative px-4 py-2 text-[15px] font-semibold transition-all ${
                       isCurrentRoute || isActive
-                        ? 'bg-header-hover text-header-accent'
-                        : 'text-header-text'
+                        ? 'text-header-accent'
+                        : 'text-zinc-800 hover:text-zinc-900'
                     }`}
                   >
-                    <span className="flex items-center gap-1">
+                    <span className="flex items-center gap-1.5">
                       {link.label}
                       <ChevronDown
                         size={16}
-                        className={`transition-transform duration-300 ${isActive ? 'rotate-180' : ''}`}
+                        className={`transition-transform duration-200 ${isActive ? 'rotate-180' : ''}`}
                       />
                     </span>
 
                     {/* Animated accent bar */}
-                    {isActive && (
-                      <span className="absolute bottom-0 left-0 right-0 h-0.5 animate-[slideRight_0.2s_ease-out] bg-header-accent" />
+                    {(isActive || isCurrentRoute) && (
+                      <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-header-accent" />
                     )}
                   </button>
 
                   {/* Mega Menu Dropdown */}
                   {isActive && megaMenuContent[link.label] && (
                     <div
-                      className={`absolute ${dropdownPosition === 'left' ? 'left-0' : 'right-0'} top-full z-50 mt-2 w-[720px] animate-[fadeIn_0.2s_ease-out]`}
+                      className={`absolute ${dropdownPosition === 'left' ? 'left-0' : 'right-0'} top-full z-50 mt-1 w-[680px] animate-[fadeIn_0.15s_ease-out]`}
                       style={{
                         maxWidth: 'calc(100vw - 2rem)',
                       }}
                       onMouseLeave={() => setActiveDropdown(null)}
                     >
-                      <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-2xl">
-                        <div className="grid grid-cols-2 gap-8">
+                      <div className="rounded-md border border-gray-200 bg-white shadow-xl">
+                        <div className="grid grid-cols-2 gap-8 p-6">
                           {(megaMenuContent[link.label] ?? []).map((section, sectionIdx) => (
                             <div key={sectionIdx}>
-                              <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-gray-500">
+                              <h3 className="mb-4 px-3 text-[11px] font-bold uppercase tracking-widest text-gray-500">
                                 {section.title}
                               </h3>
                               <div className="space-y-1">
                                 {section.items.map((item, itemIdx) => {
                                   const Icon = item.icon
+                                  const isViewAll = item.title === 'Ver Todos los Servicios'
                                   return (
                                     <Link
                                       key={itemIdx}
                                       href={item.href}
                                       onClick={() => setActiveDropdown(null)}
-                                      className="group flex items-start gap-3 rounded-lg p-3 transition-all duration-200 hover:bg-gradient-to-r hover:from-teal-50 hover:to-transparent"
+                                      className={`group flex items-start gap-3 rounded-md px-3 py-2.5 transition-all duration-150 ${
+                                        isViewAll
+                                          ? 'border-2 border-header-accent/20 bg-header-accent/5 hover:border-header-accent hover:bg-header-accent/10'
+                                          : 'hover:bg-gray-50'
+                                      }`}
                                     >
-                                      <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-teal-100 to-teal-50 text-header-accent transition-all duration-200 group-hover:scale-110 group-hover:from-header-accent group-hover:to-header-accent-dark group-hover:text-white group-hover:shadow-lg">
-                                        <Icon size={20} />
+                                      <div className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-md transition-all duration-150 ${
+                                        isViewAll
+                                          ? 'bg-header-accent text-white'
+                                          : 'bg-gray-100 text-gray-600 group-hover:bg-header-accent group-hover:text-white'
+                                      }`}>
+                                        <Icon size={16} />
                                       </div>
                                       <div className="flex-1 min-w-0">
                                         <div className="mb-0.5 flex items-center gap-2">
-                                          <span className="font-semibold text-gray-900 transition-colors group-hover:text-header-accent">
+                                          <span className={`text-[15px] font-semibold transition-colors ${
+                                            isViewAll
+                                              ? 'text-header-accent'
+                                              : 'text-gray-900 group-hover:text-header-accent'
+                                          }`}>
                                             {item.title}
                                           </span>
                                           <ArrowRight
                                             size={14}
-                                            className="shrink-0 translate-x-0 opacity-0 transition-all duration-200 group-hover:translate-x-1 group-hover:opacity-100"
+                                            className={`shrink-0 transition-all duration-150 ${
+                                              isViewAll
+                                                ? 'translate-x-0 text-header-accent opacity-100 group-hover:translate-x-1'
+                                                : 'translate-x-0 text-gray-400 opacity-0 group-hover:translate-x-1 group-hover:opacity-100'
+                                            }`}
                                           />
                                         </div>
-                                        <p className="text-sm text-gray-600 leading-relaxed">
+                                        <p className="text-[13px] leading-relaxed text-gray-600">
                                           {item.description}
                                         </p>
                                       </div>
@@ -404,83 +383,54 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded px-3 py-2 text-sm font-medium transition-colors hover:bg-header-hover ${
-                  isCurrentRoute ? 'bg-header-hover text-header-accent' : 'text-header-text'
+                className={`relative px-4 py-2 text-[15px] font-semibold transition-all ${
+                  isCurrentRoute
+                    ? 'text-header-accent'
+                    : 'text-zinc-800 hover:text-zinc-900'
                 }`}
               >
                 {link.label}
+                {isCurrentRoute && (
+                  <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-header-accent" />
+                )}
               </Link>
             )
           })}
         </nav>
 
-        {/* Spacer para empujar la navegación secundaria a la derecha */}
+        {/* Spacer */}
         <div className="hidden flex-1 lg:block" />
 
-        {/* Desktop Secondary Nav + Auth */}
-        <div className="hidden items-center gap-6 lg:flex">
-          {/* Secondary Nav */}
-          <nav className="flex items-center gap-4" aria-label="Secondary navigation">
-            {secondaryNavLinks.map((link) => {
-              const Icon = link.icon
-              const isCurrentRoute = isActiveRoute(link.href)
-              return (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={`flex items-center gap-1.5 rounded px-3 py-2 text-sm font-medium transition-colors hover:bg-header-hover ${
-                    isCurrentRoute ? 'bg-header-hover text-header-accent' : 'text-header-text'
-                  }`}
-                >
-                  {Icon && <Icon size={18} />}
-                  {link.label}
-                </Link>
-              )
-            })}
-          </nav>
-
-          {/* Desktop Auth Buttons */}
-          <div className="hidden items-center gap-3 lg:flex">
-            <Link
-              href="/platform/login"
-              className="rounded px-3 py-2 text-sm font-medium text-header-text transition-colors hover:bg-header-hover"
-            >
-              Iniciar Sesión
-            </Link>
-            <Link
-              href="/platform/signup"
-              className="rounded-full bg-gradient-to-r from-header-accent to-cyan-600 px-4 py-1.5 text-sm font-semibold text-white transition-all hover:shadow-lg"
-            >
-              Crear Cuenta
-            </Link>
-            <Link
-              href="/get-quote"
-              className="group relative overflow-hidden rounded-full border-2 border-header-accent bg-transparent px-4 py-1.5 text-sm font-semibold text-header-accent transition-all hover:bg-header-accent hover:text-white hover:shadow-lg hover:shadow-header-accent/30"
-            >
-              <span className="relative z-10 flex items-center gap-1.5">
-                <Wand2 size={14} className="animate-pulse" />
-                Cotización IA
-              </span>
-              {/* Shimmer effect */}
-              <span className="absolute inset-0 -z-0 bg-gradient-to-r from-transparent via-white/20 to-transparent animate-[shimmer_2s_infinite]" />
-            </Link>
-          </div>
+        {/* Desktop CTA Buttons */}
+        <div className="hidden items-center gap-3 lg:flex">
+          <Link
+            href="/services"
+            className="border-2 border-zinc-300 bg-white px-6 py-2.5 text-sm font-bold uppercase tracking-wider text-zinc-800 transition-all hover:border-zinc-900 hover:bg-zinc-50"
+          >
+            Ver Servicios
+          </Link>
+          <Link
+            href="/contact"
+            className="border-2 border-header-accent bg-header-accent px-6 py-2.5 text-sm font-bold uppercase tracking-wider text-white transition-all hover:border-header-accent-dark hover:bg-header-accent-dark"
+          >
+            Cotizar
+          </Link>
         </div>
 
         {/* Mobile Actions */}
         <div className="flex items-center gap-2 lg:hidden">
-          {/* Mobile Sign Up Button */}
+          {/* Mobile CTA Button */}
           <Link
-            href="/platform/signup"
-            className="rounded-full bg-gradient-to-r from-header-accent to-cyan-600 px-3 py-1.5 text-xs font-semibold text-white transition-all hover:shadow-lg md:px-4 md:py-2 md:text-sm"
+            href="/contact"
+            className="border-2 border-header-accent bg-header-accent px-4 py-2 text-sm font-bold uppercase tracking-wider text-white transition-all hover:border-header-accent-dark hover:bg-header-accent-dark"
           >
-            Sign Up
+            Cotizar
           </Link>
 
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="flex items-center justify-center rounded-md p-2 text-header-text transition-colors hover:bg-header-highlight"
+            className="flex items-center justify-center p-2 text-zinc-800 transition-colors hover:bg-zinc-100"
             aria-label="Toggle menu"
             aria-expanded={mobileMenuOpen}
           >
@@ -491,8 +441,8 @@ export default function Header() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div ref={mobileMenuRef} className="max-h-[calc(100vh-64px)] overflow-y-auto border-t border-header-border bg-header-bg lg:hidden">
-          <nav className="px-4 py-4" aria-label="Mobile navigation">
+        <div ref={mobileMenuRef} className="max-h-[calc(100vh-64px)] overflow-y-auto border-t border-zinc-200 bg-white lg:hidden">
+          <nav className="px-6 py-6" aria-label="Mobile navigation">
             {/* Main Nav Links with Mega Menus */}
             <ul className="space-y-1">
               {mainNavLinks.map((link) => {
@@ -506,7 +456,7 @@ export default function Header() {
                       <div>
                         <button
                           onClick={() => setMobileDropdown(isExpanded ? null : link.label)}
-                          className={`flex w-full items-center justify-between rounded px-3 py-2.5 text-left text-base font-medium transition-colors hover:bg-header-highlight ${
+                          className={`flex w-full items-center justify-between px-3 py-2.5 text-left text-base font-semibold uppercase tracking-wider transition-colors hover:bg-header-highlight ${
                             isCurrentRoute ? 'bg-header-highlight text-header-accent' : 'text-header-text'
                           }`}
                         >
@@ -519,30 +469,30 @@ export default function Header() {
 
                         {/* Accordion Content */}
                         {isExpanded && (
-                          <div className="mt-2 space-y-4 rounded-lg bg-gray-50 p-4">
+                          <div className="mt-2 space-y-4 border-l-2 border-header-accent bg-gray-50 p-4">
                             {menuContent.map((section, sectionIdx) => (
                               <div key={sectionIdx}>
                                 <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-header-text-secondary">
                                   {section.title}
                                 </div>
-                                <ul className="space-y-1">
+                                <ul className="space-y-0">
                                   {section.items.map((item, itemIdx) => {
                                     const Icon = item.icon
                                     return (
                                       <li key={itemIdx}>
                                         <Link
                                           href={item.href}
-                                          className="flex items-start gap-3 rounded-md p-3 transition-colors hover:bg-white"
+                                          className="flex items-start gap-3 border-l-2 border-transparent p-3 transition-colors hover:border-header-accent hover:bg-white"
                                           onClick={() => {
                                             setMobileMenuOpen(false)
                                             setMobileDropdown(null)
                                           }}
                                         >
-                                          <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-teal-100 to-teal-50">
+                                          <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-header-accent/20 bg-header-accent/5">
                                             <Icon size={16} className="text-header-accent" />
                                           </div>
                                           <div className="min-w-0 flex-1">
-                                            <div className="text-sm font-semibold text-header-text">
+                                            <div className="text-sm font-bold text-header-text">
                                               {item.title}
                                             </div>
                                             <div className="mt-0.5 text-xs text-header-text-secondary">
@@ -562,7 +512,7 @@ export default function Header() {
                     ) : (
                       <Link
                         href={link.href}
-                        className={`block rounded px-3 py-2.5 text-base font-medium transition-colors hover:bg-header-highlight ${
+                        className={`block px-3 py-2.5 text-base font-semibold uppercase tracking-wider transition-colors hover:bg-header-highlight ${
                           isCurrentRoute ? 'bg-header-highlight text-header-accent' : 'text-header-text'
                         }`}
                         onClick={() => setMobileMenuOpen(false)}
@@ -576,7 +526,7 @@ export default function Header() {
             </ul>
 
             {/* Secondary Nav Links */}
-            <ul className="mt-4 space-y-1 border-t border-header-border pt-4">
+            <ul className="mt-4 space-y-1 border-t border-gray-200 pt-4">
               {secondaryNavLinks.map((link) => {
                 const isCurrentRoute = isActiveRoute(link.href)
                 const Icon = link.icon
@@ -584,7 +534,7 @@ export default function Header() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className={`flex items-center gap-2 rounded px-3 py-2.5 text-base font-medium transition-colors hover:bg-header-highlight ${
+                      className={`flex items-center gap-2 px-3 py-2.5 text-base font-semibold uppercase tracking-wider transition-colors hover:bg-header-highlight ${
                         isCurrentRoute ? 'bg-header-highlight text-header-accent' : 'text-header-text'
                       }`}
                       onClick={() => setMobileMenuOpen(false)}
@@ -597,33 +547,21 @@ export default function Header() {
               })}
             </ul>
 
-            {/* Mobile Auth Buttons */}
-            <div className="mt-4 space-y-2.5 border-t border-header-border pt-4">
+            {/* Mobile CTA Buttons */}
+            <div className="mt-4 space-y-2.5 border-t border-zinc-200 pt-4">
               <Link
-                href="/platform/login"
-                className="block rounded border border-header-border px-4 py-3 text-center text-base font-medium text-header-text transition-colors hover:bg-header-highlight active:scale-95"
+                href="/contact"
+                className="block border-2 border-header-accent bg-header-accent px-4 py-3 text-center text-sm font-bold uppercase tracking-wider text-white transition-all hover:border-header-accent-dark hover:bg-header-accent-dark"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Iniciar Sesión
+                Cotizar
               </Link>
               <Link
-                href="/platform/signup"
-                className="block rounded bg-gradient-to-r from-header-accent to-cyan-600 px-4 py-3 text-center text-base font-semibold text-white shadow-md transition-all hover:shadow-lg active:scale-95"
+                href="/services"
+                className="block border-2 border-zinc-300 bg-white px-4 py-3 text-center text-sm font-bold uppercase tracking-wider text-zinc-800 transition-all hover:border-zinc-900 hover:bg-zinc-50"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Crear Cuenta
-              </Link>
-              <Link
-                href="/get-quote"
-                className="group relative block overflow-hidden rounded border-2 border-header-accent bg-transparent px-4 py-3 text-center text-base font-semibold text-header-accent transition-all hover:bg-header-accent hover:text-white active:scale-95"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                <span className="relative z-10 flex items-center justify-center gap-2">
-                  <Wand2 size={18} className="animate-pulse" />
-                  Cotización IA
-                </span>
-                {/* Shimmer effect */}
-                <span className="absolute inset-0 -z-0 bg-gradient-to-r from-transparent via-white/20 to-transparent animate-[shimmer_2s_infinite]" />
+                Ver Servicios
               </Link>
             </div>
           </nav>

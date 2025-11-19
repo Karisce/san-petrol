@@ -69,9 +69,9 @@ const itemVariants = {
 
 export default function ProcessSection(): React.ReactElement {
   return (
-    <section className="section-spacing relative bg-gradient-to-b from-gray-50/30 via-white to-gray-50/30">
-      {/* Subtle Grid */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000006_1px,transparent_1px),linear-gradient(to_bottom,#00000006_1px,transparent_1px)] bg-[size:80px_80px]" />
+    <section className="section-spacing relative bg-white">
+      {/* Minimal texture */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000002_1px,transparent_1px),linear-gradient(to_bottom,#00000002_1px,transparent_1px)] bg-[size:100px_100px]" />
 
       <div className="container-padding relative">
         {/* Section Header */}
@@ -80,17 +80,14 @@ export default function ProcessSection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mb-16"
+          className="mb-12 text-center"
         >
-          <div className="mb-4 inline-flex items-center gap-2 border-l-2 border-header-accent bg-gray-50 px-4 py-2">
-            <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
-              Nuestro Proceso
-            </span>
-          </div>
-          <h2 className="mb-4 text-4xl font-bold text-gray-900 md:text-5xl">
-            Metodología de Trabajo
+          <h2 className="mb-3 text-4xl font-bold text-zinc-900 md:text-5xl">
+            Nuestro Proceso
           </h2>
-          <div className="h-0.5 w-24 bg-header-accent" />
+          <p className="mx-auto max-w-2xl text-lg text-zinc-600">
+            Metodología probada para resultados óptimos
+          </p>
         </motion.div>
 
         {/* Process Steps */}
@@ -109,26 +106,26 @@ export default function ProcessSection(): React.ReactElement {
                 variants={itemVariants}
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.2 }}
-                className="group relative border border-gray-200 bg-white p-8 transition-all hover:border-header-accent hover:shadow-xl"
+                className="group relative rounded-sm border border-zinc-200 bg-zinc-50 p-6 transition-all hover:border-zinc-300 hover:shadow-md"
               >
                 {/* Top Accent Bar */}
-                <div className="absolute left-0 top-0 h-1 w-full bg-gray-100 transition-colors group-hover:bg-header-accent" />
+                <div className="absolute left-0 top-0 h-0.5 w-full bg-zinc-200 transition-colors group-hover:bg-header-accent" />
 
-                {/* Number */}
-                <div className="mb-6 text-6xl font-bold text-gray-100 transition-colors group-hover:text-header-accent/10">
+                {/* Number - Smaller */}
+                <div className="mb-4 text-4xl font-bold text-zinc-200">
                   {step.number}
                 </div>
 
                 {/* Icon */}
-                <div className="mb-6 flex h-14 w-14 items-center justify-center border border-header-accent/20 bg-header-accent/5">
-                  <Icon size={28} className="text-header-accent" />
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-sm bg-zinc-200">
+                  <Icon size={24} className="text-zinc-700" />
                 </div>
 
                 {/* Content */}
-                <h3 className="mb-3 text-xl font-bold text-gray-900">
+                <h3 className="mb-2 text-lg font-bold text-zinc-900">
                   {step.title}
                 </h3>
-                <p className="text-sm leading-relaxed text-gray-600">
+                <p className="text-sm leading-relaxed text-zinc-600">
                   {step.description}
                 </p>
               </motion.div>

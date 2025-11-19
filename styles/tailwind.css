@@ -16,6 +16,12 @@
   --color-header-highlight: #F0FDFC;
   --color-header-hover: #F5F5F5;
 
+  /* Dark mode colors (for footer and dark elements) */
+  --color-dark-bg: #18181B;
+  --color-dark-surface: #27272A;
+  --color-dark-border: #3F3F46;
+  --color-dark-text: #D4D4D8;
+
   /* Fonts - Configure default font family */
   --font-family-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
@@ -105,7 +111,9 @@
     }
   }
 
-  /* SanPetrol Design System - Consistent spacing */
+  /* ===== SANPETROL DESIGN SYSTEM ===== */
+
+  /* Spacing System - Consistent vertical and horizontal spacing */
   .section-spacing {
     @apply py-20 md:py-28;
   }
@@ -114,25 +122,92 @@
     @apply mx-auto w-full max-w-[1400px] px-6 md:px-12;
   }
 
-  /* SanPetrol Design System - Buttons: Square and uniform */
+  .section-header {
+    @apply mb-16;
+  }
+
+  .spacing-micro {
+    @apply mb-4;
+  }
+
+  .spacing-sm {
+    @apply mb-6;
+  }
+
+  .spacing-md {
+    @apply mb-12;
+  }
+
+  .spacing-lg {
+    @apply mb-16;
+  }
+
+  /* Button System - Sharp and decisive for action */
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 border-2 border-header-accent bg-header-accent px-8 py-3.5 text-sm font-semibold uppercase tracking-wider text-white transition-all duration-200 hover:bg-header-accent-dark hover:border-header-accent-dark;
+    @apply inline-flex items-center justify-center gap-2 rounded-none border-2 border-header-accent bg-header-accent px-8 py-3.5 text-sm font-semibold uppercase tracking-wider text-white transition-all duration-200 hover:bg-header-accent-dark hover:border-header-accent-dark;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 border-2 border-gray-300 bg-white px-8 py-3.5 text-sm font-semibold uppercase tracking-wider text-gray-900 transition-all duration-200 hover:border-gray-900 hover:bg-gray-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-none border-2 border-gray-300 bg-white px-8 py-3.5 text-sm font-semibold uppercase tracking-wider text-gray-900 transition-all duration-200 hover:border-gray-900 hover:bg-gray-50;
   }
 
   .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 border border-gray-200 bg-white px-6 py-2.5 text-sm font-medium text-gray-700 transition-all duration-200 hover:border-header-accent hover:text-header-accent;
+    @apply inline-flex items-center justify-center gap-2 rounded-none border border-gray-200 bg-white px-6 py-2.5 text-sm font-medium text-gray-700 transition-all duration-200 hover:border-header-accent hover:text-header-accent;
   }
 
-  /* Card styles - Square and uniform */
+  /* Card System - Softly rounded for readability */
   .card-base {
-    @apply border border-gray-200 bg-white shadow-sm transition-all duration-200;
+    @apply rounded-lg border border-gray-200 bg-white shadow-sm transition-all duration-200;
   }
 
   .card-hover {
     @apply hover:border-header-accent hover:shadow-lg;
+  }
+
+  .card-padding {
+    @apply p-8;
+  }
+
+  .card-padding-sm {
+    @apply p-6;
+  }
+
+  /* Shape System - Mixed approach for visual balance */
+  .container-hero {
+    @apply rounded-xl border-2 shadow-2xl transition-all;
+  }
+
+  .icon-container {
+    @apply rounded-md border transition-all;
+  }
+
+  .icon-container-sm {
+    @apply rounded-sm border transition-all;
+  }
+
+  /* Badge System - Contextual rounding */
+  .badge-institutional {
+    @apply rounded-sm border-2 px-4 py-2 text-xs font-semibold uppercase tracking-wider;
+  }
+
+  .badge-status {
+    @apply rounded-md px-3 py-1.5 text-xs font-semibold;
+  }
+
+  /* Typography System - Semantic text utilities */
+  .text-heading {
+    @apply text-gray-900 font-bold;
+  }
+
+  .text-body {
+    @apply text-gray-600;
+  }
+
+  .text-muted {
+    @apply text-gray-500;
+  }
+
+  .text-subtle {
+    @apply text-gray-400;
   }
 }

@@ -2,15 +2,14 @@
 
 import {
   ArrowRight,
-  Calendar,
+  Droplet,
+  Gauge,
+  Radio,
+  Zap,
   CheckCircle2,
-  ClipboardCheck,
   Clock,
-  FileText,
-  GraduationCap,
   Shield,
-  Users,
-  Zap
+  Users
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import Link from 'next/link'
@@ -19,8 +18,8 @@ import React, { useState } from 'react'
 /**
  * QuickAccessSection Component
  *
- * Interactive service selector with detailed information and quick actions
- * Allows users to explore services, compare options, and take immediate action
+ * Sección de acceso rápido a servicios petroleros de SanPetrol
+ * Diseño industrial profesional para servicios especializados
  */
 
 interface ServiceDetail {
@@ -28,10 +27,6 @@ interface ServiceDetail {
   title: string
   description: string
   icon: LucideIcon
-  color: string
-  gradient: string
-  duration: string
-  certValidity: string
   features: string[]
   quickActions: {
     label: string
@@ -47,84 +42,69 @@ interface ServiceDetail {
 
 const services: ServiceDetail[] = [
   {
-    id: 'inspeccion',
-    title: 'Inspección Industrial',
-    description: 'Ensayos no destructivos certificados para equipos críticos',
-    icon: ClipboardCheck,
-    color: 'text-blue-600',
-    gradient: 'from-blue-50 to-cyan-50',
-    duration: '1-3 días',
-    certValidity: '1 año',
+    id: 'medicion',
+    title: 'Medición de Hidrocarburos',
+    description: 'Sistemas de medición fiscal y operacional con tecnología de vanguardia para campos petroleros',
+    icon: Gauge,
     features: [
-      'Ultrasonido de espesores',
-      'Líquidos penetrantes',
-      'Partículas magnéticas',
-      'Inspección visual avanzada',
-      'Radiografía industrial',
-      'Corrientes inducidas'
+      'Medición multifásica de alta precisión',
+      'Sistemas de medición fiscal certificados',
+      'Calibración y mantenimiento en sitio',
+      'Integración con sistemas SCADA',
+      'Certificación de equipos PEMEX'
     ],
     stats: [
-      { icon: Clock, value: '24-48h', label: 'Respuesta' },
-      { icon: FileText, value: '100%', label: 'Reportes digitales' },
-      { icon: Users, value: '50+', label: 'Técnicos cert.' }
+      { icon: Shield, value: '99.9%', label: 'Precisión' },
+      { icon: Clock, value: '24/7', label: 'Monitoreo' },
+      { icon: Users, value: '25+', label: 'Años experiencia' }
     ],
     quickActions: [
-      { label: 'Solicitar Inspección', href: '/get-quote?service=inspeccion', primary: true },
-      { label: 'Ver Métodos', href: '/services/inspection' }
+      { label: 'Solicitar Servicio', href: '/get-quote?service=medicion', primary: true },
+      { label: 'Conocer Más', href: '/services/hydrocarbon-measurement' }
     ]
   },
   {
-    id: 'certificacion',
-    title: 'Certificación de Equipos',
-    description: 'Validación profesional de equipos de izaje y maquinaria',
-    icon: Shield,
-    color: 'text-header-accent',
-    gradient: 'from-teal-50 to-cyan-50',
-    duration: '1-2 días',
-    certValidity: '6-12 meses',
+    id: 'tuberia',
+    title: 'Tubería Flexible',
+    description: 'Operaciones de coiled tubing para mantenimiento, estimulación y optimización de pozos petroleros',
+    icon: Radio,
     features: [
-      'Grúas móviles y torre',
-      'Montacargas industriales',
-      'Plataformas elevadoras',
-      'Aparejos y eslingas',
-      'Brazos articulados',
-      'Equipos de levante'
+      'Limpieza mecánica de pozos',
+      'Estimulación ácida y fracturamiento',
+      'Cementaciones de precisión',
+      'Operaciones de pesca y molienda',
+      'Registros de producción en tiempo real'
     ],
     stats: [
-      { icon: CheckCircle2, value: '99.8%', label: 'Aprobación' },
-      { icon: Calendar, value: '24/7', label: 'Disponibilidad' },
-      { icon: Zap, value: '2h', label: 'Servicio express' }
+      { icon: Gauge, value: '20,000', label: 'PSI máx.' },
+      { icon: Clock, value: '48h', label: 'Respuesta' },
+      { icon: Shield, value: 'ISO', label: 'Certificado' }
     ],
     quickActions: [
-      { label: 'Agendar Certificación', href: '/get-quote?service=certificacion', primary: true },
-      { label: 'Equipos Soportados', href: '/services/certification' }
+      { label: 'Solicitar Servicio', href: '/get-quote?service=tuberia', primary: true },
+      { label: 'Conocer Más', href: '/services/coiled-tubing' }
     ]
   },
   {
-    id: 'capacitacion',
-    title: 'Capacitación Certificada',
-    description: 'Cursos especializados con validez oficial nacional',
-    icon: GraduationCap,
-    color: 'text-purple-600',
-    gradient: 'from-purple-50 to-pink-50',
-    duration: '1-5 días',
-    certValidity: '2 años',
+    id: 'wireline',
+    title: 'Línea de Acero',
+    description: 'Servicios especializados de wireline para evaluación, diagnóstico y mantenimiento de pozos',
+    icon: Droplet,
     features: [
-      'Seguridad industrial',
-      'RigPass certificado',
-      'Trabajos en alturas',
-      'Espacios confinados',
-      'Primeros auxilios',
-      'Operación de equipos'
+      'Registros eléctricos de formación',
+      'Cañoneo de pozos de alta precisión',
+      'Toma de presiones de fondo',
+      'Muestreo de fluidos en condiciones de yacimiento',
+      'Instalación de válvulas y tapones'
     ],
     stats: [
-      { icon: Users, value: '5,000+', label: 'Egresados' },
-      { icon: Calendar, value: 'Online', label: 'Disponible' },
-      { icon: FileText, value: 'STPS', label: 'Validez oficial' }
+      { icon: Gauge, value: '15,000', label: 'Pies máx.' },
+      { icon: Users, value: '30+', label: 'Operadores' },
+      { icon: Shield, value: 'PEMEX', label: 'Aprobado' }
     ],
     quickActions: [
-      { label: 'Ver Calendario', href: '/services/training', primary: true },
-      { label: 'Catálogo Completo', href: '/services/training#catalog' }
+      { label: 'Solicitar Servicio', href: '/get-quote?service=wireline', primary: true },
+      { label: 'Conocer Más', href: '/services/wireline' }
     ]
   }
 ]
@@ -135,27 +115,30 @@ export default function QuickAccessSection(): React.ReactElement {
   const ServiceIcon = activeService.icon
 
   return (
-    <section className="relative bg-white py-16 md:py-24">
-      {/* Background decoration */}
-      <div className="absolute inset-0 bg-gradient-to-b from-gray-50/50 to-white" />
+    <section className="relative bg-gray-50 py-16 md:py-24">
+      {/* Top border accent */}
+      <div className="absolute left-0 top-0 h-px w-full bg-gradient-to-r from-transparent via-header-accent/50 to-transparent" />
 
-      <div className="relative mx-auto w-full max-w-7xl px-6 md:px-8">
+      <div className="container-padding relative">
         {/* Section Header */}
-        <div className="mb-12 text-center">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-header-accent/20 bg-header-accent/5 px-4 py-1.5 text-sm font-medium text-header-accent">
-            <Zap size={14} />
-            <span>Acceso Rápido a Servicios</span>
+        <div className="mb-16 text-center">
+          <div className="mb-4 inline-flex items-center gap-2 border-l-2 border-header-accent bg-gray-50 px-4 py-2">
+            <Zap size={14} className="text-header-accent" />
+            <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
+              Acceso Rápido a Servicios
+            </span>
           </div>
-          <h2 className="mb-4 text-3xl font-bold tracking-tight text-gray-900 md:text-4xl">
-            ¿Qué servicio necesitas?
+          <h2 className="mb-4 text-4xl font-bold text-gray-900 md:text-5xl">
+            Servicios Petroleros Especializados
           </h2>
+          <div className="mx-auto mb-4 h-0.5 w-24 bg-header-accent" />
           <p className="mx-auto max-w-2xl text-lg text-gray-600">
-            Selecciona el servicio que necesitas y obtén información detallada al instante
+            Soluciones integrales para la industria del petróleo y gas con tecnología de vanguardia
           </p>
         </div>
 
         {/* Service Selector Tabs */}
-        <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
+        <div className="mb-8 grid gap-6 sm:grid-cols-3">
           {services.map((service) => {
             const Icon = service.icon
             const isActive = selectedService === service.id
@@ -165,28 +148,25 @@ export default function QuickAccessSection(): React.ReactElement {
                 key={service.id}
                 onClick={() => setSelectedService(service.id)}
                 className={`
-                  group flex items-center gap-3 rounded-xl border-2 px-6 py-4 text-left transition-all
+                  group relative flex items-center gap-4 border-2 p-5 text-left transition-all
                   ${isActive
-                    ? 'border-header-accent bg-header-accent text-white shadow-lg shadow-header-accent/25'
-                    : 'border-gray-200 bg-white text-gray-700 hover:border-gray-300 hover:bg-gray-50'
+                    ? 'border-header-accent bg-header-accent text-white shadow-lg'
+                    : 'border-gray-200 bg-white text-gray-700 hover:border-header-accent hover:bg-gray-50 hover:shadow-md'
                   }
                 `}
               >
                 <div className={`
-                  flex h-10 w-10 shrink-0 items-center justify-center rounded-lg transition-all
+                  flex h-12 w-12 shrink-0 items-center justify-center rounded-md border-2 transition-all
                   ${isActive
-                    ? 'bg-white/20'
-                    : 'bg-gray-100 group-hover:bg-gray-200'
+                    ? 'border-white/30 bg-white/10'
+                    : 'border-gray-300 bg-gray-100 group-hover:border-header-accent group-hover:bg-header-accent/10'
                   }
                 `}>
-                  <Icon size={20} className={isActive ? 'text-white' : 'text-gray-600'} />
+                  <Icon size={24} className={isActive ? 'text-white' : 'text-header-accent'} />
                 </div>
                 <div className="flex-1">
-                  <div className={`text-sm font-semibold ${isActive ? 'text-white' : 'text-gray-900'}`}>
+                  <div className={`text-sm font-bold uppercase tracking-wide ${isActive ? 'text-white' : 'text-gray-900'}`}>
                     {service.title}
-                  </div>
-                  <div className={`hidden text-xs sm:block ${isActive ? 'text-white/80' : 'text-gray-500'}`}>
-                    {service.duration} • Cert. válida {service.certValidity}
                   </div>
                 </div>
               </button>
@@ -195,51 +175,39 @@ export default function QuickAccessSection(): React.ReactElement {
         </div>
 
         {/* Active Service Details */}
-        <div className={`overflow-hidden rounded-2xl border border-gray-200 bg-gradient-to-br ${activeService.gradient} shadow-xl transition-all duration-300`}>
-          <div className="grid gap-0 md:grid-cols-[1fr_auto]">
+        <div className="relative overflow-hidden rounded-xl border border-gray-200 bg-white shadow-lg transition-all duration-300">
+          {/* Top Accent Bar */}
+          <div className="absolute left-0 top-0 z-10 h-1 w-full rounded-tl-xl bg-header-accent" />
+
+          <div className="grid gap-0 lg:grid-cols-2">
             {/* Left: Service Information */}
-            <div className="p-8 md:p-10">
+            <div className="relative z-10 bg-white p-8 md:p-10">
               {/* Header */}
               <div className="mb-6 flex items-start gap-4">
-                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white shadow-lg">
-                  <ServiceIcon size={32} className={activeService.color} />
+                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-md border-2 border-header-accent bg-white">
+                  <ServiceIcon size={32} className="text-header-accent" />
                 </div>
                 <div className="flex-1">
-                  <h3 className="mb-2 text-2xl font-bold text-gray-900 md:text-3xl">
+                  <h3 className="mb-3 text-xl font-bold text-gray-900">
                     {activeService.title}
                   </h3>
-                  <p className="text-base text-gray-600 md:text-lg">
+                  <p className="text-sm leading-relaxed text-gray-600">
                     {activeService.description}
                   </p>
                 </div>
               </div>
 
-              {/* Stats Row */}
-              <div className="mb-8 grid grid-cols-3 gap-4">
-                {activeService.stats.map((stat, idx) => {
-                  const StatIcon = stat.icon
-                  return (
-                    <div key={idx} className="rounded-xl bg-white/60 p-4 backdrop-blur-sm">
-                      <div className="mb-1 flex items-center gap-2">
-                        <StatIcon size={16} className={activeService.color} />
-                        <div className="text-xs font-medium text-gray-600">{stat.label}</div>
-                      </div>
-                      <div className="text-xl font-bold text-gray-900">{stat.value}</div>
-                    </div>
-                  )
-                })}
-              </div>
-
-              {/* Features Grid */}
+              {/* Features List */}
               <div className="mb-8">
-                <h4 className="mb-4 text-sm font-semibold uppercase tracking-wide text-gray-700">
-                  Servicios Incluidos
+                <h4 className="mb-4 flex items-center gap-2 text-sm font-bold uppercase tracking-wide text-gray-700">
+                  <CheckCircle2 size={16} className="text-header-accent" />
+                  <span>Servicios Incluidos</span>
                 </h4>
-                <div className="grid gap-3 sm:grid-cols-2">
+                <div className="space-y-2.5">
                   {activeService.features.map((feature, idx) => (
                     <div key={idx} className="flex items-start gap-2">
-                      <CheckCircle2 size={18} className={`mt-0.5 shrink-0 ${activeService.color}`} />
-                      <span className="text-sm text-gray-700">{feature}</span>
+                      <div className="mt-1 h-1.5 w-1.5 shrink-0 bg-header-accent" />
+                      <span className="text-sm leading-relaxed text-gray-700">{feature}</span>
                     </div>
                   ))}
                 </div>
@@ -252,10 +220,10 @@ export default function QuickAccessSection(): React.ReactElement {
                     key={idx}
                     href={action.href}
                     className={`
-                      group inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold transition-all
+                      group inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold uppercase tracking-wider transition-all
                       ${action.primary
-                        ? 'bg-header-accent text-white shadow-lg shadow-header-accent/25 hover:bg-header-accent-dark'
-                        : 'border-2 border-gray-300 bg-white text-gray-700 hover:border-gray-400 hover:bg-gray-50'
+                        ? 'border-2 border-header-accent bg-header-accent text-white shadow-lg hover:border-header-accent-dark hover:bg-header-accent-dark'
+                        : 'border-2 border-gray-400 bg-white text-gray-700 hover:border-header-accent hover:bg-gray-50'
                       }
                     `}
                   >
@@ -266,24 +234,52 @@ export default function QuickAccessSection(): React.ReactElement {
               </div>
             </div>
 
-            {/* Right: Visual Element */}
-            <div className="hidden items-center justify-center border-l border-gray-200 bg-white/30 p-8 md:flex md:w-64">
-              <div className="text-center">
-                <div className="mb-4 flex justify-center">
-                  <div className="flex h-24 w-24 items-center justify-center rounded-full bg-white shadow-lg">
-                    <ServiceIcon size={48} className={activeService.color} />
+            {/* Right: Service Image */}
+            <div className="relative h-full min-h-[400px] overflow-hidden bg-gradient-to-br from-gray-100 via-gray-50 to-gray-100 lg:min-h-[500px]">
+              {/* Image Placeholder - REPLACE WITH ACTUAL IMAGES */}
+              <div className="absolute inset-0">
+                {/* Grid Pattern Background */}
+                <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000006_1px,transparent_1px),linear-gradient(to_bottom,#00000006_1px,transparent_1px)] bg-[size:40px_40px]" />
+
+                {/* Service Icon Watermark */}
+                <div className="absolute inset-0 flex items-center justify-center opacity-10">
+                  <ServiceIcon size={200} className="text-header-accent" />
+                </div>
+
+                {/* Image Placeholder Text */}
+                <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
+                  <div className="mb-4 flex h-20 w-20 items-center justify-center rounded-lg border-2 border-dashed border-gray-400 bg-white/80">
+                    <ServiceIcon size={40} className="text-header-accent" />
                   </div>
+                  <p className="text-sm font-semibold text-gray-600">
+                    Imagen del Servicio
+                  </p>
+                  <p className="mt-1 text-xs text-gray-500">
+                    Recomendado: 800x600px
+                  </p>
+                  <p className="mt-2 max-w-xs text-xs text-gray-500">
+                    Foto de equipo en campo, operaciones, o personal técnico
+                  </p>
                 </div>
-                <div className="mb-2 text-4xl font-bold text-gray-900">
-                  {activeService.duration}
-                </div>
-                <div className="mb-4 text-sm text-gray-600">
-                  Duración típica
-                </div>
-                <div className="rounded-lg bg-white/80 p-3">
-                  <div className="text-xs font-medium text-gray-600">Certificado válido</div>
-                  <div className="text-lg font-bold text-gray-900">{activeService.certValidity}</div>
-                </div>
+
+                {/* Gradient Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-r from-white/20 via-transparent to-transparent" />
+              </div>
+
+              {/* Stats Overlay - Positioned over image */}
+              <div className="absolute bottom-6 right-6 flex flex-col gap-3">
+                {activeService.stats.map((stat, idx) => {
+                  const StatIcon = stat.icon
+                  return (
+                    <div key={idx} className="flex items-center gap-3 rounded-lg border border-white/40 bg-white/90 px-4 py-2.5 backdrop-blur-sm">
+                      <StatIcon size={20} className="text-header-accent" />
+                      <div>
+                        <div className="text-lg font-bold text-gray-900">{stat.value}</div>
+                        <div className="text-xs text-gray-600">{stat.label}</div>
+                      </div>
+                    </div>
+                  )
+                })}
               </div>
             </div>
           </div>
@@ -292,9 +288,9 @@ export default function QuickAccessSection(): React.ReactElement {
         {/* Bottom CTA */}
         <div className="mt-8 text-center">
           <p className="text-sm text-gray-600">
-            ¿No encuentras lo que buscas?{' '}
-            <Link href="/contact" className="font-semibold text-header-accent hover:underline">
-              Contáctanos para servicios personalizados
+            ¿Necesitas un servicio específico?{' '}
+            <Link href="/contact" className="font-bold text-header-accent hover:underline">
+              Contáctanos para soluciones personalizadas
             </Link>
           </p>
         </div>

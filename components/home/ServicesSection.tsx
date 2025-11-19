@@ -91,9 +91,9 @@ const itemVariants = {
 
 export default function ServicesSection(): React.ReactElement {
   return (
-    <section className="section-spacing relative bg-gradient-to-b from-white via-gray-50/20 to-white">
-      {/* Subtle Grid */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000006_1px,transparent_1px),linear-gradient(to_bottom,#00000006_1px,transparent_1px)] bg-[size:80px_80px]" />
+    <section className="section-spacing relative bg-zinc-50">
+      {/* Minimal texture */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000003_1px,transparent_1px),linear-gradient(to_bottom,#00000003_1px,transparent_1px)] bg-[size:80px_80px]" />
 
       <div className="container-padding relative">
         {/* Section Header */}
@@ -102,17 +102,14 @@ export default function ServicesSection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mb-16"
+          className="mb-12 text-center"
         >
-          <div className="mb-4 inline-flex items-center gap-2 border-l-2 border-header-accent bg-gray-50 px-4 py-2">
-            <span className="text-xs font-semibold uppercase tracking-wider text-gray-900">
-              Nuestros Servicios
-            </span>
-          </div>
-          <h2 className="mb-4 text-4xl font-bold text-gray-900 md:text-5xl">
-            16 Servicios Especializados
+          <h2 className="mb-3 text-4xl font-bold text-zinc-900 md:text-5xl">
+            Servicios Especializados
           </h2>
-          <div className="h-0.5 w-24 bg-header-accent" />
+          <p className="mx-auto max-w-2xl text-lg text-zinc-600">
+            Soluciones integrales para la industria petrolera
+          </p>
         </motion.div>
 
         {/* Services Grid */}
@@ -131,38 +128,33 @@ export default function ServicesSection(): React.ReactElement {
                 variants={itemVariants}
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.2 }}
-                className="group relative border border-gray-200 bg-white transition-all hover:border-header-accent hover:shadow-xl"
+                className="group relative rounded-sm border border-zinc-200 bg-white transition-all hover:border-zinc-300 hover:shadow-lg"
               >
                 {/* Accent Bar */}
-                <div className="absolute left-0 top-0 h-1 w-full bg-gray-100 transition-colors group-hover:bg-header-accent" />
+                <div className="absolute left-0 top-0 h-0.5 w-full bg-zinc-200 transition-colors group-hover:bg-header-accent" />
 
-                <div className="p-8">
-                  {/* Number & Icon */}
-                  <div className="mb-6 flex items-center justify-between">
-                    <span className="text-6xl font-bold text-gray-100 transition-colors group-hover:text-header-accent/10">
-                      {service.number}
-                    </span>
-                    <div className="flex h-14 w-14 items-center justify-center border border-header-accent/20 bg-header-accent/5">
-                      <Icon size={28} className="text-header-accent" />
-                    </div>
+                <div className="p-6">
+                  {/* Icon */}
+                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-md bg-header-accent/10">
+                    <Icon size={24} className="text-header-accent" />
                   </div>
 
                   {/* Content */}
-                  <h3 className="mb-3 text-xl font-bold text-gray-900">
+                  <h3 className="mb-2 text-lg font-bold text-zinc-900">
                     {service.title}
                   </h3>
-                  <p className="mb-6 text-sm leading-relaxed text-gray-600">
+                  <p className="mb-4 text-sm leading-relaxed text-zinc-600">
                     {service.description}
                   </p>
 
-                  {/* Features List */}
-                  <ul className="mb-6 space-y-2 border-t border-gray-100 pt-6">
-                    {service.features.map((feature, featureIdx) => (
+                  {/* Features List - Simplified */}
+                  <ul className="mb-4 space-y-1.5">
+                    {service.features.slice(0, 4).map((feature, featureIdx) => (
                       <li
                         key={featureIdx}
-                        className="flex items-start gap-3 text-sm text-gray-700"
+                        className="flex items-start gap-2 text-xs text-zinc-600"
                       >
-                        <div className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-header-accent" />
+                        <div className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-zinc-400" />
                         <span>{feature}</span>
                       </li>
                     ))}
@@ -171,11 +163,11 @@ export default function ServicesSection(): React.ReactElement {
                   {/* CTA Link */}
                   <Link
                     href={service.href}
-                    className="group/link inline-flex items-center gap-2 border-b-2 border-transparent text-sm font-semibold uppercase tracking-wider text-header-accent transition-all hover:border-header-accent"
+                    className="group/link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-header-accent transition-all hover:gap-2"
                   >
-                    <span>Ver Detalles</span>
+                    <span>Ver más</span>
                     <ArrowRight
-                      size={14}
+                      size={12}
                       className="transition-transform group-hover/link:translate-x-1"
                     />
                   </Link>
@@ -191,14 +183,14 @@ export default function ServicesSection(): React.ReactElement {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="mt-16 border-t border-gray-200 pt-12 text-center"
+          className="mt-12 text-center"
         >
           <Link
             href="/services"
-            className="btn-primary group"
+            className="inline-flex items-center gap-2 rounded-sm border-2 border-header-accent bg-white px-8 py-3 text-sm font-semibold uppercase tracking-wider text-header-accent transition-all hover:bg-header-accent hover:text-white"
           >
             <span>Ver Todos los Servicios</span>
-            <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+            <ArrowRight size={16} />
           </Link>
         </motion.div>
       </div>

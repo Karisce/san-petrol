@@ -1,11 +1,11 @@
 import { Metadata } from "next"
+import DottyWidgetWrapper from "components/embeddable/DottyWidgetWrapper"
 import CertificationsSection from "components/home/CertificationsSection"
 import CTASection from "components/home/CTASection"
 import ProcessSection from "components/home/ProcessSection"
 import ServicesSection from "components/home/ServicesSection"
 import StatsSection from "components/home/StatsSection"
 import HeroSection from "components/zapier/HeroSection"
-import DottyWidgetWrapper from "components/embeddable/DottyWidgetWrapper"
 
 export const metadata: Metadata = {
   title: "SanPetrol - Servicios Petroleros de Excelencia en México",

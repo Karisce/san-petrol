@@ -27,7 +27,7 @@
  */
 
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowRight, Bot, CheckCircle2, Phone, Search, Send, Video, Mail, X } from 'lucide-react'
+import { ArrowRight, Bot, CheckCircle2, Mail, Phone, Search, Send, Video, X } from 'lucide-react'
 import React, { useEffect, useRef, useState } from 'react'
 
 // ============================================================================
@@ -263,7 +263,7 @@ export default function DottyWidget({ config = {} }: { config?: DottyConfig }) {
     setIsTyping(true)
 
     setTimeout(() => {
-      let response = getIntelligentResponse(input)
+      const response = getIntelligentResponse(input)
 
       const botMessage: Message = {
         id: (Date.now() + 1).toString(),
@@ -452,7 +452,7 @@ export default function DottyWidget({ config = {} }: { config?: DottyConfig }) {
   // ============================================================================
 
   const getDefaultResponse = (): { text: string; options?: Array<{ label: string; value: string }> } => {
-    const responses = [
+    const responses: Array<{ text: string; options: Array<{ label: string; value: string }> }> = [
       {
         text: 'Entiendo lo que necesitas. 💭\n\nDejaría que el equipo te ayude directamente, ellos tienen todas las respuestas.\n\n¿Cómo prefieres conectar?',
         options: [
@@ -470,7 +470,8 @@ export default function DottyWidget({ config = {} }: { config?: DottyConfig }) {
         ]
       }
     ]
-    return responses[Math.floor(Math.random() * responses.length)]
+    const randomIndex = Math.floor(Math.random() * responses.length)
+    return responses[randomIndex]!
   }
 
   const getIconForOption = (value: string) => {

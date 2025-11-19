@@ -18,8 +18,6 @@ Soy Dotty, su asistente virtual especializado en servicios petroleros.
 
 Ofrecemos soluciones integrales con tecnología de vanguardia y personal certificado para operaciones en campos de PEMEX.
 
-Powered by Superdot
-
 ¿Cómo puedo asistirle?`,
 
         quickQuestions: [
@@ -33,15 +31,15 @@ Powered by Superdot
 
         customResponses: {
           'well-services': {
-            text: `**Servicios de Pozo - Tecnología de Vanguardia**
+            text: `SERVICIOS DE POZO - TECNOLOGÍA DE VANGUARDIA
 
 Operaciones especializadas con los más altos estándares de la industria:
 
-• **Medición de Hidrocarburos** - Sistemas SCADA en tiempo real
-• **Tubería Flexible (Coiled Tubing)** - Operaciones de precisión
-• **Línea de Acero (Wireline)** - Registros y intervenciones
-• **Inducción Mecánica** - Optimización de producción
-• **Monitoreo 24/7** - Control total de operaciones
+✓ Medición de Hidrocarburos - Sistemas SCADA en tiempo real
+✓ Tubería Flexible (Coiled Tubing) - Operaciones de precisión
+✓ Línea de Acero (Wireline) - Registros e intervenciones
+✓ Inducción Mecánica - Optimización de producción
+✓ Monitoreo 24/7 - Control total de operaciones
 
 Certificados ISO 9001, 45001 y 14001
 
@@ -54,15 +52,15 @@ Certificados ISO 9001, 45001 y 14001
           },
 
           'pumping': {
-            text: `**Bombeo y Estimulación - Alta Presión**
+            text: `BOMBEO Y ESTIMULACIÓN - ALTA PRESIÓN
 
 Servicios especializados para optimización de pozos petroleros:
 
-• **Bombeos hasta 15,000 psi** - Equipos de última generación
-• **Estimulación Química y Ácida** - Mejora de productividad
-• **Inyección de Químicos** - Tratamientos especializados
-• **Flush By** - Reacondicionamiento de pozos
-• **Unidades Mezcladoras** - Preparación de fluidos
+✓ Bombeos hasta 15,000 psi - Equipos de última generación
+✓ Estimulación Química y Ácida - Mejora de productividad
+✓ Inyección de Químicos - Tratamientos especializados
+✓ Flush By - Reacondicionamiento de pozos
+✓ Unidades Mezcladoras - Preparación de fluidos
 
 Experiencia comprobada en campos de PEMEX.
 
@@ -75,16 +73,16 @@ Experiencia comprobada en campos de PEMEX.
           },
 
           'equipment': {
-            text: `**Equipos Especializados y Servicios Auxiliares**
+            text: `EQUIPOS ESPECIALIZADOS Y SERVICIOS AUXILIARES
 
 Renta de equipos y soluciones integrales:
 
-• **Transporte de Fluidos** - Logística especializada
-• **Aceite Caliente** - Hasta 120°C
-• **Tubería y Accesorios** - Inventario completo
-• **Herramientas de Completación** - Tecnología avanzada
-• **Rehabilitación de Plantas** - Proyectos llave en mano
-• **Servicios Auxiliares** - Soporte integral
+✓ Transporte de Fluidos - Logística especializada
+✓ Aceite Caliente - Hasta 120°C
+✓ Tubería y Accesorios - Inventario completo
+✓ Herramientas de Completación - Tecnología avanzada
+✓ Rehabilitación de Plantas - Proyectos llave en mano
+✓ Servicios Auxiliares - Soporte integral
 
 ¿Requiere información sobre disponibilidad y especificaciones?`,
             options: [
@@ -94,7 +92,7 @@ Renta de equipos y soluciones integrales:
           },
 
           'quote': {
-            text: `**Solicitud de Cotización**
+            text: `SOLICITUD DE COTIZACIÓN
 
 Nuestro equipo comercial está listo para atenderle.
 
@@ -115,20 +113,20 @@ Puede contactarnos por:`,
           },
 
           'certifications': {
-            text: `**Certificaciones y Sistemas de Gestión**
+            text: `CERTIFICACIONES Y SISTEMAS DE GESTIÓN
 
 SanPetrol XXI cuenta con las certificaciones más rigurosas de la industria:
 
-🏆 **ISO 9001:2015** - Gestión de Calidad
-🏆 **ISO 45001:2018** - Seguridad y Salud Ocupacional
-🏆 **ISO 14001:2015** - Gestión Ambiental
+🏆 ISO 9001:2015 - Gestión de Calidad
+🏆 ISO 45001:2018 - Seguridad y Salud Ocupacional
+🏆 ISO 14001:2015 - Gestión Ambiental
 
 Nuestro compromiso:
-• Cero accidentes
-• Operaciones sustentables
-• Mejora continua
-• Capacitación constante del personal
-• Cumplimiento normativo PEMEX
+✓ Cero accidentes
+✓ Operaciones sustentables
+✓ Mejora continua
+✓ Capacitación constante del personal
+✓ Cumplimiento normativo PEMEX
 
 ¿Necesita documentación o información adicional?`,
             options: [
@@ -138,19 +136,19 @@ Nuestro compromiso:
           },
 
           'contact': {
-            text: `**Contacto Inmediato - SanPetrol XXI**
+            text: `CONTACTO INMEDIATO - SANPETROL XXI
 
-📍 **Ubicación:**
+📍 UBICACIÓN
 Torre Ankor - Tabasco 2000
 Cd. Industrial, Villahermosa, Tabasco
 
-📞 **Teléfono:**
+📞 TELÉFONO
 +52 993 353 4476
 
-📧 **Email:**
+📧 EMAIL
 contacto@sanpetrol.mx
 
-🕐 **Horario:**
+🕐 HORARIO
 Lunes a Viernes: 8:00 AM - 6:00 PM
 Sábado: 9:00 AM - 2:00 PM
 
